@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Abhishek Patel, CPA, PLLC | Tax Preparation, QuickBooks & Accounting</title>
+  <meta name="description" content="Explore full-service tax preparation (Forms 1040, 1065, 1120, 1120-S, 1041, 706, 990), QuickBooks setup, bookkeeping, payroll, and IRS representation.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-bar-item">
+          <i class="fa-solid fa-phone-volume text-red"></i>
+          <strong>Call or Text:</strong> <a href="tel:+18609842150">(860) 984-2150</a>
+        </span>
+        <span class="top-bar-item">
+          <i class="fa-solid fa-envelope text-red"></i>
+          <a href="mailto:apatel@apcpa.us">apatel@apcpa.us</a>
+        </span>
+        <span class="top-bar-item">
+          <i class="fa-solid fa-location-dot text-red"></i>
+          <span>Tomball, TX 77377 (Houston Area)</span>
+        </span>
+      </div>
+      <div class="top-bar-right">
+        <span class="top-badge-tx">Serving TX, CA, WA, OR, AZ & Nationwide</span>
+        <a href="https://poplme.co/hash/xGXzN12v/1/s" target="_blank" class="top-bar-item" style="color: #fca5a5;">
+          <i class="fa-solid fa-id-card"></i> Digital Business Card
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-wrapper" title="Abhishek Patel, CPA, PLLC">
+        <img src="assets/images/logo.png" alt="Abhishek Patel CPA Logo" class="brand-logo">
+        <div class="brand-text-singleline">
+          <span class="brand-title">Abhishek Patel, <span class="accent-patel">CPA</span>, PLLC</span>
+          <span class="brand-tagline">Serving with Integrity & Excellence</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="tax-center.html" class="nav-link">Tax Center</a>
+        <a href="about.html" class="nav-link">About Me</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-phone-box">
+          <span class="header-phone-label"><i class="fa-solid fa-comments"></i> Call or Text</span>
+          <a href="tel:+18609842150" class="header-phone-number">(860) 984-2150</a>
+        </div>
+        <a href="https://apcpa.imaginetime.com" target="_blank" rel="noopener noreferrer" class="btn btn-client-login">
+          <i class="fa-solid fa-lock"></i> Client Login
+        </a>
+        <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <div style="background: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)), url('assets/images/banner-mountains.jpg') center/cover no-repeat; padding: 4.5rem 0; color: #ffffff;">
+    <div class="container text-center">
+      <span class="section-eyebrow" style="background: rgba(220, 38, 38, 0.25); color: #fca5a5;">Our Capabilities</span>
+      <h1 style="font-size: 3rem; color: #ffffff; margin-bottom: 1rem;">Comprehensive CPA Services</h1>
+      <p style="color: #cbd5e1; max-width: 750px; margin: 0 auto; font-size: 1.2rem;">
+        From individual tax returns to complex corporate entities, QuickBooks implementations, and IRS defense, we provide meticulous, personalized financial solutions.
+      </p>
+    </div>
+  </div>
+
+  <!-- Services Navigation Filters -->
+  <section class="section">
+    <div class="container">
+      <div style="display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; margin-bottom: 3.5rem;">
+        <button class="service-filter-btn btn btn-outline-red active" data-filter="all">All Services</button>
+        <button class="service-filter-btn btn btn-outline-red" data-filter="tax">Tax Preparation & Planning</button>
+        <button class="service-filter-btn btn btn-outline-red" data-filter="quickbooks">QuickBooks Implementation</button>
+        <button class="service-filter-btn btn btn-outline-red" data-filter="bookkeeping">Accounting & Bookkeeping</button>
+        <button class="service-filter-btn btn btn-outline-red" data-filter="payroll">Payroll & Reconciliations</button>
+        <button class="service-filter-btn btn btn-outline-red" data-filter="irs">IRS Representation</button>
+        <button class="service-filter-btn btn btn-outline-red" data-filter="formation">Business Formations</button>
+      </div>
+
+      <!-- Service Detail Cards Container -->
+      <div style="display: flex; flex-direction: column; gap: 2.5rem;">
+
+        <!-- Section 1: Tax Preparation & Forms -->
+        <div class="service-detail-item" data-category="tax" id="tax-preparation" style="background: #ffffff; border-radius: var(--radius-lg); border: 1px solid var(--border-light); padding: 3rem; box-shadow: var(--shadow-md);">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="width: 52px; height: 52px; background: var(--primary-light); color: var(--primary); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">
+              <i class="fa-solid fa-file-invoice-dollar"></i>
+            </div>
+            <div>
+              <h2 style="font-size: 2rem; color: var(--secondary); margin: 0;">Tax Return Preparation & Strategic Planning</h2>
+              <span style="color: var(--primary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Federal & Multi-State Compliance</span>
+            </div>
+          </div>
+          <p style="margin-bottom: 1.5rem;">
+            Taxes are often the single largest annual expenditure for individuals and business owners. We combine thorough compliance with forward-looking tax planning strategies to capture every eligible deduction, credit, and depreciation opportunity.
+          </p>
+
+          <h3 style="font-size: 1.25rem; margin-bottom: 1rem; color: var(--secondary);">Tax Forms & Returns Prepared:</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 2rem;">
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">Individual Tax Returns</h4>
+              <p style="font-size: 0.95rem; margin: 0;"><strong>IRS Form 1040</strong> — W-2 income, capital gains, investments, rental real estate properties, itemized deductions, and multi-state filings.</p>
+            </div>
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">Sole Proprietorships</h4>
+              <p style="font-size: 0.95rem; margin: 0;"><strong>IRS Form Schedule C</strong> — Small business profit/loss reporting, home office deductions, mileage, and self-employment tax minimization.</p>
+            </div>
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">Partnerships & Multi-Member LLCs</h4>
+              <p style="font-size: 0.95rem; margin: 0;"><strong>IRS Form 1065 & Schedule K-1s</strong> — Partnership allocations, partner capital accounts, basis calculations, and flow-through reporting.</p>
+            </div>
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">S-Corporations</h4>
+              <p style="font-size: 0.95rem; margin: 0;"><strong>IRS Form 1120-S & Schedule K-1s</strong> — Reasonable shareholder compensation planning, flow-through tax savings, and distributions.</p>
+            </div>
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">C-Corporations</h4>
+              <p style="font-size: 0.95rem; margin: 0;"><strong>IRS Form 1120</strong> — Corporate earnings taxation, dividend treatment, net operating loss (NOL) carryforwards, and corporate credits.</p>
+            </div>
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--primary);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">Trusts, Estates & Non-Profits</h4>
+              <p style="font-size: 0.95rem; margin: 0;"><strong>IRS Form 1041</strong> (Fiduciary/Trust), <strong>Form 706</strong> (Estate Tax), <strong>Form 990</strong> (Not-For-Profit), and <strong>Form 709</strong> (Gift Tax).</p>
+            </div>
+          </div>
+          <a href="https://calendly.com/apcpaus/free-consultation" target="_blank" class="btn btn-primary">
+            <i class="fa-regular fa-calendar-check"></i> Book A Tax Review Session
+          </a>
+        </div>
+
+        <!-- Section 2: QuickBooks & Systems Implementation -->
+        <div class="service-detail-item" data-category="quickbooks" id="quickbooks" style="background: #ffffff; border-radius: var(--radius-lg); border: 1px solid var(--border-light); padding: 3rem; box-shadow: var(--shadow-md);">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="width: 52px; height: 52px; background: var(--primary-light); color: var(--primary); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div>
+              <h2 style="font-size: 2rem; color: var(--secondary); margin: 0;">QuickBooks Setup & Application Implementation</h2>
+              <span style="color: var(--primary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Intuit Certified Architecture</span>
+            </div>
+          </div>
+          <p style="margin-bottom: 1.5rem;">
+            QuickBooks is the lifeblood of small business finance, but when improperly configured, it results in inaccurate balances, erroneous tax filings, and lost deductions. We handle complete general ledger configuration and workflow engineering:
+          </p>
+          <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>General Ledger Setup:</strong> Configuring the backbone chart of accounts tailored to your industry.</li>
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>Process Automation:</strong> Establishing standardized invoicing, payment collection, and expense categorization.</li>
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>Bank Feeds & Integrations:</strong> Linking merchant processors (Stripe, Square), credit cards, and checking accounts.</li>
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>Client Troubleshooting & Training:</strong> Empowering you and your team with practical, step-by-step guidance.</li>
+          </ul>
+          <a href="https://calendly.com/apcpaus/free-consultation" target="_blank" class="btn btn-primary">
+            <i class="fa-regular fa-calendar-check"></i> Schedule QuickBooks Consultation
+          </a>
+        </div>
+
+        <!-- Section 3: Accounting & Bookkeeping Support -->
+        <div class="service-detail-item" data-category="bookkeeping" id="bookkeeping" style="background: #ffffff; border-radius: var(--radius-lg); border: 1px solid var(--border-light); padding: 3rem; box-shadow: var(--shadow-md);">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="width: 52px; height: 52px; background: var(--primary-light); color: var(--primary); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">
+              <i class="fa-solid fa-calculator"></i>
+            </div>
+            <div>
+              <h2 style="font-size: 2rem; color: var(--secondary); margin: 0;">Accounting Support, Bookkeeping & Write-up</h2>
+              <span style="color: var(--primary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Timely, Dependable Books</span>
+            </div>
+          </div>
+          <p style="margin-bottom: 1.5rem;">
+            Also commonly referred to in the industry as <em>bookkeeping</em>, <em>write-up</em>, or <em>accounting support</em>. We keep your general ledger updated and balanced each month, providing you with clear executive-level financial reporting.
+          </p>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 2rem;">
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">Financial Statements</h4>
+              <p style="font-size: 0.95rem; margin: 0;">Income Statement (P&L), Balance Sheet, and Statement of Cash Flows generated on a monthly, quarterly, or annual basis.</p>
+            </div>
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">Financial Analysis</h4>
+              <p style="font-size: 0.95rem; margin: 0;">Identifying cost trends, profit margin leaks, and budget variances to empower informed management decisions.</p>
+            </div>
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">Tax-Ready Closures</h4>
+              <p style="font-size: 0.95rem; margin: 0;">Seamless year-end closing that flows effortlessly into your corporate tax returns with zero rush or confusion.</p>
+            </div>
+          </div>
+          <a href="https://calendly.com/apcpaus/free-consultation" target="_blank" class="btn btn-primary">
+            <i class="fa-regular fa-calendar-check"></i> Get Accounting Support
+          </a>
+        </div>
+
+        <!-- Section 4: Payroll & Account Reconciliations -->
+        <div class="service-detail-item" data-category="payroll" id="payroll" style="background: #ffffff; border-radius: var(--radius-lg); border: 1px solid var(--border-light); padding: 3rem; box-shadow: var(--shadow-md);">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="width: 52px; height: 52px; background: var(--primary-light); color: var(--primary); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">
+              <i class="fa-solid fa-money-check-dollar"></i>
+            </div>
+            <div>
+              <h2 style="font-size: 2rem; color: var(--secondary); margin: 0;">Payroll Processing & Account Reconciliations</h2>
+              <span style="color: var(--primary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Accuracy & Internal Controls</span>
+            </div>
+          </div>
+          <p style="margin-bottom: 1.5rem;">
+            Core business functions that demand strict precision. We relieve you of payroll deadlines and ensure every bank transaction matches your general ledger down to the penny.
+          </p>
+          <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>Bank & Credit Card Reconciliations:</strong> Monthly matching to spot missed expenses, duplicate charges, or unauthorized activity.</li>
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>Full Payroll Processing:</strong> Direct deposit, pay stub generation, payroll deductions, and retirement contributions.</li>
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>Payroll Tax Compliance:</strong> Timely filing of Federal Forms 941, 940, state unemployment, and state withholding.</li>
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>Accounts Payable:</strong> Systematic recording and tracking of vendor invoices and cash flow scheduling.</li>
+          </ul>
+          <a href="https://calendly.com/apcpaus/free-consultation" target="_blank" class="btn btn-primary">
+            <i class="fa-regular fa-calendar-check"></i> Discuss Payroll & Reconciliations
+          </a>
+        </div>
+
+        <!-- Section 5: IRS Representation & Audit Relief -->
+        <div class="service-detail-item" data-category="irs" id="irs-representation" style="background: #ffffff; border-radius: var(--radius-lg); border: 1px solid var(--border-light); padding: 3rem; box-shadow: var(--shadow-md);">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="width: 52px; height: 52px; background: var(--primary-light); color: var(--primary); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div>
+              <h2 style="font-size: 2rem; color: var(--secondary); margin: 0;">IRS Representation & Problem Resolution</h2>
+              <span style="color: var(--primary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Licensed CPA Representation</span>
+            </div>
+          </div>
+          <p style="margin-bottom: 1.5rem;">
+            Dealing with the Internal Revenue Service (IRS) or state revenue departments can be intimidating and stressful. As a licensed CPA, Abhishek Patel possesses full representation rights to speak directly with IRS agents on your behalf.
+          </p>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 2rem;">
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">IRS Notice Defense</h4>
+              <p style="font-size: 0.95rem; margin: 0;">Deciphering CP2000, CP504, and other IRS letters, correcting errors, and submitting formal responses.</p>
+            </div>
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">Penalty Abatement</h4>
+              <p style="font-size: 0.95rem; margin: 0;">Requesting removal or reduction of penalties due to reasonable cause or first-time penalty abatement criteria.</p>
+            </div>
+            <div style="background: var(--bg-alt); padding: 1.25rem; border-radius: var(--radius-md);">
+              <h4 style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 0.35rem;">Back Tax Filings</h4>
+              <p style="font-size: 0.95rem; margin: 0;">Bringing prior unfiled tax years into full IRS compliance and negotiating structured installment plans.</p>
+            </div>
+          </div>
+          <a href="https://calendly.com/apcpaus/free-consultation" target="_blank" class="btn btn-primary">
+            <i class="fa-regular fa-calendar-check"></i> Get Immediate IRS Relief
+          </a>
+        </div>
+
+        <!-- Section 6: Business Formations & Consultation -->
+        <div class="service-detail-item" data-category="formation" id="business-formations" style="background: #ffffff; border-radius: var(--radius-lg); border: 1px solid var(--border-light); padding: 3rem; box-shadow: var(--shadow-md);">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="width: 52px; height: 52px; background: var(--primary-light); color: var(--primary); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <div>
+              <h2 style="font-size: 2rem; color: var(--secondary); margin: 0;">Business Formations & Strategic Advisory</h2>
+              <span style="color: var(--primary); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Entity Selection & Tax Structuring</span>
+            </div>
+          </div>
+          <p style="margin-bottom: 1.5rem;">
+            Starting off with the wrong legal or tax structure can cost thousands in unnecessary self-employment taxes or double taxation. We evaluate your revenue model, risk factors, and long-term goals to set up the ideal structure:
+          </p>
+          <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>Entity Comparison:</strong> Detailed analysis between Sole Proprietorship, Partnership, S-Corporation, and C-Corporation.</li>
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>EIN & State Registrations:</strong> Securing Federal Employer Identification Numbers and Texas State tax registrations.</li>
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>S-Election Filings:</strong> Timely submission of IRS Form 2553 for qualified LLCs seeking S-Corp tax status.</li>
+            <li style="display: flex; gap: 0.75rem;"><i class="fa-solid fa-check text-red"></i> <strong>Accounting Setup:</strong> Implementing QuickBooks and chart of accounts from day one.</li>
+          </ul>
+          <a href="https://calendly.com/apcpaus/free-consultation" target="_blank" class="btn btn-primary">
+            <i class="fa-regular fa-calendar-check"></i> Schedule Formation Advisory
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Consultation Button -->
+  <div class="floating-calendly-widget">
+    <a href="https://calendly.com/apcpaus/free-consultation" target="_blank" rel="noopener noreferrer" class="btn-floating-calendly" title="Schedule A Free Consultation">
+      <i class="fa-regular fa-calendar-check" style="font-size: 1.25rem;"></i>
+      <span>Schedule Free Consultation</span>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem;">
+            <img src="assets/images/logo.png" alt="Abhishek Patel CPA Logo" style="height: 50px;">
+            <div>
+              <div style="color: #ffffff; font-weight: 800; font-size: 1.15rem; white-space: nowrap;">
+                Abhishek Patel, <span style="color: #ef4444;">CPA</span>, PLLC
+              </div>
+              <small style="color: #94a3b8; text-transform: uppercase; font-size: 0.75rem;">Certified Public Accountant</small>
+            </div>
+          </div>
+          <p style="font-size: 0.95rem; color: #94a3b8; line-height: 1.6; margin-bottom: 1.25rem;">
+            Serving clients remotely nationwide from Tomball, TX. Professional tax preparation, QuickBooks implementation, and year-round business advisory.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="tax-center.html">Tax Center & Due Dates</a></li>
+            <li><a href="about.html">About Abhishek Patel, CPA</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Tools</h4>
+          <ul class="footer-links">
+            <li><a href="https://apcpa.imaginetime.com" target="_blank"><i class="fa-solid fa-lock text-red"></i> Client Portal Login</a></li>
+            <li><a href="https://calendly.com/apcpaus/free-consultation" target="_blank"><i class="fa-regular fa-calendar text-red"></i> Schedule Consultation</a></li>
+            <li><a href="https://poplme.co/hash/xGXzN12v/1/s" target="_blank"><i class="fa-solid fa-id-card text-red"></i> Digital Business Card</a></li>
+            <li><a href="tax-center.html#deadlines"><i class="fa-regular fa-clock text-red"></i> Tax Deadlines</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact & Office</h4>
+          <p style="font-size: 0.95rem; color: #cbd5e1; margin-bottom: 0.5rem;">
+            <i class="fa-solid fa-location-dot text-red"></i> 13314 Columbia Key Dr<br>Tomball, TX 77377
+          </p>
+          <p style="font-size: 0.85rem; color: #ef4444; margin-bottom: 0.75rem;">
+            * In-person meeting by appointment only
+          </p>
+          <p style="font-size: 0.95rem; color: #cbd5e1; margin-bottom: 0.5rem;">
+            <i class="fa-solid fa-phone text-red"></i> Call or Text: <a href="tel:+18609842150" style="color: #ffffff; font-weight: 700;">(860) 984-2150</a>
+          </p>
+          <p style="font-size: 0.95rem; color: #cbd5e1; margin-bottom: 1.25rem;">
+            <i class="fa-solid fa-envelope text-red"></i> <a href="mailto:apatel@apcpa.us" style="color: #ffffff;">apatel@apcpa.us</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Abhishek Patel, CPA, PLLC. Licensed in the State of Texas.
+        </div>
+        <div>
+          Serving Clients in TX, CA, WA, OR, AZ and Remotely Across the US.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
