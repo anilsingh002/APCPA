@@ -428,7 +428,7 @@ p {
       rgba(15, 23, 42, 0.78) 50%,
       rgba(15, 23, 42, 0.5) 100%
     ),
-    url('../images/hero-nature.jpg') center/cover no-repeat fixed;
+    url('/assets/images/hero-nature.jpg') center/cover no-repeat fixed;
   color: #ffffff;
   padding: 5rem 0;
 }

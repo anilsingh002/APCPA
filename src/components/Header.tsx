@@ -1,0 +1,118 @@
+'use client';
+
+import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+
+export default function Header() {
+  const pathname = usePathname();
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const navRef = useRef<HTMLElement>(null);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 40);
+    };
+    handleScroll();
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      const target = e.target as Node;
+      if (
+        menuOpen &&
+        navRef.current &&
+        toggleRef.current &&
+        !navRef.current.contains(target) &&
+        !toggleRef.current.contains(target)
+      ) {
+        setMenuOpen(false);
+      }
+    };
+    document.addEventListener('click', handleClickOutside);
+    return () => document.removeEventListener('click', handleClickOutside);
+  }, [menuOpen]);
+
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [pathname]);
+
+  const navItems = [
+    { href: '/', label: 'Home' },
+    { href: '/services', label: 'Services' },
+    { href: '/tax-center', label: 'Tax Center' },
+    { href: '/about', label: 'About Me' },
+    { href: '/contact', label: 'Contact' },
+  ];
+
+  return (
+    <header className={`main-header${scrolled ? ' scrolled' : ''}`}>
+      <div className="header-container">
+        <Link href="/" className="brand-wrapper" title="Abhishek Patel, CPA, PLLC">
+          <img
+            src="/assets/images/logo.png"
+            alt="Abhishek Patel CPA Logo"
+            className="brand-logo"
+          />
+          <div className="brand-text-singleline">
+            <span className="brand-title">
+              Abhishek Patel, <span className="accent-patel">CPA</span>, PLLC
+            </span>
+            <span className="brand-tagline">Serving with Integrity &amp; Excellence</span>
+          </div>
+        </Link>
+
+        <nav ref={navRef} className={`nav-menu${menuOpen ? ' open' : ''}`}>
+          {navItems.map((item) => {
+            const isActive = pathname === item.href;
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`nav-link${isActive ? ' active' : ''}`}
+                onClick={() => setMenuOpen(false)}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
+        </nav>
+
+        <div className="header-actions">
+          <div className="header-phone-box">
+            <span className="header-phone-label">
+              <i className="fa-solid fa-comments"></i> Call or Text
+            </span>
+            <a href="tel:+18609842150" className="header-phone-number">
+              (860) 984-2150
+            </a>
+          </div>
+
+          <a
+            href="https://apcpa.imaginetime.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-client-login"
+            title="Secure Client Portal Login"
+          >
+            <i className="fa-solid fa-lock"></i> Client Login
+          </a>
+
+          <button
+            ref={toggleRef}
+            className="mobile-toggle"
+            aria-label="Toggle Navigation"
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((prev) => !prev)}
+          >
+            {menuOpen ? '✕' : '☰'}
+          </button>
+        </div>
+      </div>
+    </header>
+  );
+}
