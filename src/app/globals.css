@@ -445,9 +445,9 @@ p {
   align-items: center;
   background: linear-gradient(
       to right,
-      rgba(15, 23, 42, 0.92) 0%,
-      rgba(15, 23, 42, 0.78) 50%,
-      rgba(15, 23, 42, 0.5) 100%
+      rgba(15, 23, 42, 0.85) 0%,
+      rgba(15, 23, 42, 0.58) 52%,
+      rgba(15, 23, 42, 0.18) 100%
     ),
     url('/assets/images/hero-nature.jpg') center/cover no-repeat fixed;
   color: #ffffff;

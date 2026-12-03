@@ -68,9 +68,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: '/assets/images/hero-nature.jpg',
-        width: 1920,
-        height: 1281,
-        alt: 'Abhishek Patel, CPA, PLLC — Tax & Accounting Services Nationwide',
+        width: 1376,
+        height: 768,
+        alt: 'Big Bend National Park Santa Elena Canyon and Rio Grande River, Texas — Abhishek Patel, CPA, PLLC',
       },
     ],
   },
