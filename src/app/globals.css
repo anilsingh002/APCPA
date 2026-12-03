@@ -9,7 +9,7 @@
   /* Brand Colors - Sophisticated Red & Midnight Slate */
   --primary: #b91c1c;         /* Rich Crimson Red */
   --primary-hover: #991b1b;   /* Deep Burgundy Red */
-  --primary-light: #fadede;   /* Soft Blush Red Wash */
+  --primary-light: #f2bebe;   /* Soft Rose-Red Wash */
   --primary-glow: rgba(185, 28, 28, 0.25);
   --primary-accent: #dc2626;  /* Vivid Crimson Accent */
   
@@ -20,22 +20,22 @@
   --gold: #d97706;            /* Warm Trust Gold */
   --gold-light: #fef3c7;
   
-  /* Decent light-red surfaces */
-  --bg-main: #fbe9e9;         /* Decent Light Red / Soft Rose */
-  --bg-alt: #f4d8d8;          /* Deeper Soft Rose */
-  --bg-card: #fff6f6;         /* Soft Rose-Tinted Card */
-  --bg-elevated: #fff6f6;
+  /* Modern light-red surfaces */
+  --bg-main: #f4d2d2;         /* Warm Soft Red */
+  --bg-alt: #ecc0c0;          /* Deeper Rose-Red Tint */
+  --bg-card: #fae3e3;         /* Soft Blush-Red Card */
+  --bg-elevated: #fae3e3;
   --bg-dark: #090e17;         /* Luxury Deep Contrast */
   --bg-dark-card: #131d2e;
   
   /* Text Colors */
-  --text-main: #1f1417;       /* Deep warm charcoal for high contrast on light red */
-  --text-muted: #523b40;      /* Warm muted charcoal */
+  --text-main: #1b0e11;       /* Deep espresso charcoal for high contrast on red surfaces */
+  --text-muted: #452c31;      /* Deep warm charcoal-plum */
   --text-light: #94a3b8;
   --text-white: #ffffff;
   
   /* Borders & Shadows */
-  --border-light: #e7c6c6;
+  --border-light: #dcadad;
   --border-red: rgba(185, 28, 28, 0.2);
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
@@ -189,7 +189,7 @@ p {
   top: 0;
   left: 0;
   width: 100%;
-  background: rgba(244, 216, 216, 0.97);
+  background: rgba(236, 192, 192, 0.97);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   z-index: 1000;
@@ -199,9 +199,9 @@ p {
 }
 
 .main-header.scrolled {
-  background: rgba(240, 208, 208, 0.98);
+  background: rgba(230, 180, 180, 0.98);
   box-shadow: 0 8px 26px rgba(15, 23, 42, 0.14);
-  border-bottom-color: rgba(185, 28, 28, 0.35);
+  border-bottom-color: rgba(185, 28, 28, 0.4);
 }
 
 .header-container {
@@ -720,7 +720,7 @@ p {
 
 .section-alt {
   background-color: var(--bg-alt);
-  background-image: radial-gradient(#deb9b9 0.75px, transparent 0.75px);
+  background-image: radial-gradient(#d29b9b 0.75px, transparent 0.75px);
   background-size: 24px 24px;
 }
 
@@ -747,13 +747,13 @@ p {
 
 .section-eyebrow {
   display: inline-block;
-  color: var(--primary-hover);
+  color: #881313;
   font-weight: 800;
   font-size: 0.95rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   margin-bottom: 0.75rem;
-  background: rgba(185, 28, 28, 0.12);
+  background: rgba(153, 27, 27, 0.14);
   padding: 0.35rem 0.9rem;
   border-radius: var(--radius-full);
 }
@@ -1217,7 +1217,7 @@ p {
   font-size: 1.05rem;
   border: 1.5px solid var(--border-light);
   border-radius: var(--radius-sm);
-  background-color: #fffafa;
+  background-color: #fdf0f0;
   color: var(--text-main);
   transition: var(--transition);
 }
