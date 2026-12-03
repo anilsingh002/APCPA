@@ -189,19 +189,19 @@ p {
   top: 0;
   left: 0;
   width: 100%;
-  background: rgba(30, 41, 59, 0.97);
+  background: rgba(195, 205, 217, 0.97);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   z-index: 1000;
-  border-bottom: 2px solid rgba(185, 28, 28, 0.55);
-  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.18);
+  border-bottom: 2px solid rgba(15, 23, 42, 0.14);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.1);
   transition: var(--transition);
 }
 
 .main-header.scrolled {
-  background: rgba(24, 34, 52, 0.98);
-  box-shadow: 0 8px 26px rgba(15, 23, 42, 0.28);
-  border-bottom-color: rgba(220, 38, 38, 0.75);
+  background: rgba(186, 198, 212, 0.98);
+  box-shadow: 0 8px 26px rgba(15, 23, 42, 0.16);
+  border-bottom-color: rgba(185, 28, 28, 0.35);
 }
 
 .header-container {
@@ -226,6 +226,7 @@ p {
   height: 68px; /* Enlarged HD logo for crisp CPA visibility */
   width: auto;
   object-fit: contain;
+  filter: drop-shadow(0 2px 6px rgba(15, 23, 42, 0.22));
   transition: var(--transition);
 }
 
@@ -237,19 +238,19 @@ p {
 .brand-title {
   font-size: 1.35rem;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--secondary);
   white-space: nowrap; /* Single line requirement */
   letter-spacing: -0.02em;
 }
 
 .brand-title span.accent-patel {
-  color: #ef4444;
+  color: var(--primary-hover);
 }
 
 .brand-tagline {
   font-size: 0.8rem;
   font-weight: 600;
-  color: #cbd5e1;
+  color: var(--secondary-light);
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
@@ -264,14 +265,14 @@ p {
 .nav-link {
   font-size: 1rem;
   font-weight: 600;
-  color: #e2e8f0;
+  color: var(--secondary);
   padding: 0.35rem 0;
   position: relative;
   white-space: nowrap;
 }
 
 .nav-link:hover, .nav-link.active {
-  color: #ffffff;
+  color: var(--primary-hover);
 }
 
 .nav-link::after {
@@ -281,7 +282,7 @@ p {
   left: 0;
   width: 0%;
   height: 2.5px;
-  background-color: #ef4444;
+  background-color: var(--primary);
   transition: width 0.2s ease;
   border-radius: 2px;
 }
@@ -310,20 +311,20 @@ p {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #fca5a5;
+  color: var(--primary-hover);
 }
 
 .header-phone-number {
   font-size: 1.15rem;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--secondary);
   white-space: nowrap;
   letter-spacing: -0.01em;
   line-height: 1.2;
 }
 
 .header-phone-number:hover {
-  color: #fca5a5;
+  color: var(--primary);
 }
 
 .header-email-link {
@@ -332,13 +333,13 @@ p {
   gap: 0.35rem;
   font-size: 0.85rem;
   font-weight: 700;
-  color: #fca5a5;
+  color: var(--primary-hover);
   white-space: nowrap;
   margin-top: 0.1rem;
 }
 
 .header-email-link:hover {
-  color: #ffffff;
+  color: var(--secondary);
   text-decoration: underline;
 }
 
@@ -362,19 +363,19 @@ p {
 
 /* Client Login Button - Point 1 & 2 (Stated clearly on top right) */
 .btn-client-login {
-  background-color: var(--primary);
+  background-color: var(--secondary);
   color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.3);
+  border-color: var(--secondary);
   font-size: 0.95rem;
   padding: 0.65rem 1.25rem;
   border-radius: var(--radius-sm);
   font-weight: 700;
-  box-shadow: var(--shadow-red);
+  box-shadow: var(--shadow-sm);
 }
 
 .btn-client-login:hover {
-  background-color: var(--primary-hover);
-  border-color: #ffffff;
+  background-color: #000000;
+  border-color: #000000;
   transform: translateY(-1px);
 }
 
@@ -428,7 +429,7 @@ p {
   background: none;
   border: none;
   font-size: 1.6rem;
-  color: #ffffff;
+  color: var(--secondary);
   cursor: pointer;
 }
 
@@ -1264,11 +1265,11 @@ p {
     top: 84px;
     left: 0;
     width: 100%;
-    background: #1e293b;
+    background: #c3cdd9;
     flex-direction: column;
     padding: 2rem 1.5rem;
     gap: 1.25rem;
-    border-bottom: 2px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 2px solid rgba(15, 23, 42, 0.14);
     box-shadow: var(--shadow-xl);
     transform: translateY(-120%);
     opacity: 0;
