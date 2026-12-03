@@ -211,7 +211,7 @@ export default function TestimonialsPage() {
             style={{
               marginTop: '3.5rem',
               textAlign: 'center',
-              background: '#ffffff',
+              background: 'var(--bg-card)',
               padding: '2.5rem',
               borderRadius: 'var(--radius-lg)',
               border: '2px solid var(--border-light)',

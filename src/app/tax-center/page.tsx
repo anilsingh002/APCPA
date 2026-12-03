@@ -58,7 +58,7 @@ export default function TaxCenterPage() {
             {/* March 15 */}
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
                 padding: '2rem',
@@ -97,7 +97,7 @@ export default function TaxCenterPage() {
             {/* April 15 */}
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
                 padding: '2rem',
@@ -136,7 +136,7 @@ export default function TaxCenterPage() {
             {/* September 15 */}
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
                 padding: '2rem',
@@ -175,7 +175,7 @@ export default function TaxCenterPage() {
             {/* October 15 */}
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
                 padding: '2rem',
@@ -232,7 +232,7 @@ export default function TaxCenterPage() {
                   width: '100%',
                   borderCollapse: 'collapse',
                   textAlign: 'left',
-                  background: '#ffffff',
+                  background: 'var(--bg-card)',
                   borderRadius: 'var(--radius-md)',
                   overflow: 'hidden',
                   boxShadow: 'var(--shadow-sm)',
@@ -253,7 +253,7 @@ export default function TaxCenterPage() {
                     <td style={{ padding: '1rem 1.25rem' }}>April 15</td>
                     <td style={{ padding: '1rem 1.25rem' }}>October 15</td>
                   </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: '#fafafa' }}>
+                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--bg-main)' }}>
                     <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>
                       Schedule C (1040)
                     </td>
@@ -267,7 +267,7 @@ export default function TaxCenterPage() {
                     <td style={{ padding: '1rem 1.25rem' }}>March 15</td>
                     <td style={{ padding: '1rem 1.25rem' }}>September 15</td>
                   </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: '#fafafa' }}>
+                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--bg-main)' }}>
                     <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 1120-S</td>
                     <td style={{ padding: '1rem 1.25rem' }}>U.S. Income Tax Return for an S-Corporation</td>
                     <td style={{ padding: '1rem 1.25rem' }}>March 15</td>
@@ -279,7 +279,7 @@ export default function TaxCenterPage() {
                     <td style={{ padding: '1rem 1.25rem' }}>April 15</td>
                     <td style={{ padding: '1rem 1.25rem' }}>October 15</td>
                   </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: '#fafafa' }}>
+                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--bg-main)' }}>
                     <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 1041</td>
                     <td style={{ padding: '1rem 1.25rem' }}>U.S. Income Tax Return for Estates and Trusts</td>
                     <td style={{ padding: '1rem 1.25rem' }}>April 15</td>
@@ -291,7 +291,7 @@ export default function TaxCenterPage() {
                     <td style={{ padding: '1rem 1.25rem' }}>9 months after date of death</td>
                     <td style={{ padding: '1rem 1.25rem' }}>6-month extension</td>
                   </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: '#fafafa' }}>
+                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--bg-main)' }}>
                     <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 990</td>
                     <td style={{ padding: '1rem 1.25rem' }}>
                       Return of Organization Exempt From Income Tax (Non-Profit)
@@ -314,7 +314,7 @@ export default function TaxCenterPage() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem' }}>
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 padding: '2rem',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
@@ -341,7 +341,7 @@ export default function TaxCenterPage() {
 
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 padding: '2rem',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
@@ -368,7 +368,7 @@ export default function TaxCenterPage() {
 
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 padding: '2rem',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',

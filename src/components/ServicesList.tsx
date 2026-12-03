@@ -51,7 +51,7 @@ export default function ServicesList() {
             id="tax-preparation"
             style={{
               display: isVisible('tax') ? 'block' : 'none',
-              background: '#ffffff',
+              background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
               padding: '3rem',
@@ -222,7 +222,7 @@ export default function ServicesList() {
             id="quickbooks"
             style={{
               display: isVisible('quickbooks') ? 'block' : 'none',
-              background: '#ffffff',
+              background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
               padding: '3rem',
@@ -321,7 +321,7 @@ export default function ServicesList() {
             id="bookkeeping"
             style={{
               display: isVisible('bookkeeping') ? 'block' : 'none',
-              background: '#ffffff',
+              background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
               padding: '3rem',
@@ -419,7 +419,7 @@ export default function ServicesList() {
             id="payroll"
             style={{
               display: isVisible('payroll') ? 'block' : 'none',
-              background: '#ffffff',
+              background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
               padding: '3rem',
@@ -517,7 +517,7 @@ export default function ServicesList() {
             id="irs-representation"
             style={{
               display: isVisible('irs') ? 'block' : 'none',
-              background: '#ffffff',
+              background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
               padding: '3rem',
@@ -613,7 +613,7 @@ export default function ServicesList() {
             id="business-formations"
             style={{
               display: isVisible('formation') ? 'block' : 'none',
-              background: '#ffffff',
+              background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
               padding: '3rem',

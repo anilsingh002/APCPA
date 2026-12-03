@@ -131,7 +131,7 @@ export default function AboutPage() {
                   style={{
                     display: 'flex',
                     gap: '1rem',
-                    background: '#ffffff',
+                    background: 'var(--bg-card)',
                     padding: '1.25rem',
                     borderRadius: 'var(--radius-md)',
                     borderLeft: '4px solid var(--primary)',
@@ -156,7 +156,7 @@ export default function AboutPage() {
                   style={{
                     display: 'flex',
                     gap: '1rem',
-                    background: '#ffffff',
+                    background: 'var(--bg-card)',
                     padding: '1.25rem',
                     borderRadius: 'var(--radius-md)',
                     borderLeft: '4px solid var(--primary)',
@@ -181,7 +181,7 @@ export default function AboutPage() {
                   style={{
                     display: 'flex',
                     gap: '1rem',
-                    background: '#ffffff',
+                    background: 'var(--bg-card)',
                     padding: '1.25rem',
                     borderRadius: 'var(--radius-md)',
                     borderLeft: '4px solid var(--primary)',

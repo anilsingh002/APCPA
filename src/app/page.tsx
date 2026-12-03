@@ -284,7 +284,7 @@ export default function HomePage() {
             style={{
               marginTop: '3.5rem',
               textAlign: 'center',
-              background: '#ffffff',
+              background: 'var(--bg-card)',
               padding: '2.5rem',
               borderRadius: 'var(--radius-lg)',
               border: '2px solid var(--border-light)',
@@ -538,7 +538,7 @@ export default function HomePage() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem' }}>
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 padding: '2rem',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
@@ -557,7 +557,7 @@ export default function HomePage() {
 
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 padding: '2rem',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
@@ -576,7 +576,7 @@ export default function HomePage() {
 
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 padding: '2rem',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
@@ -595,7 +595,7 @@ export default function HomePage() {
 
             <div
               style={{
-                background: '#ffffff',
+                background: 'var(--bg-card)',
                 padding: '2rem',
                 borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--border-light)',
