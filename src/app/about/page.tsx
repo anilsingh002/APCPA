@@ -80,6 +80,17 @@ export default function AboutPage() {
                   <i className="fa-regular fa-calendar-check"></i> Book Consultation
                 </a>
               </div>
+
+              {/* Abhishek Patel Portrait below Book Consultation */}
+              <div className="about-image-wrapper" style={{ marginTop: '2.5rem' }}>
+                <div className="about-image-accent"></div>
+                <img
+                  src="/assets/images/abhishek-patel-portrait.png"
+                  alt="Abhishek Patel, CPA"
+                  className="about-photo"
+                  style={{ maxWidth: '100%' }}
+                />
+              </div>
             </div>
 
             <div>
