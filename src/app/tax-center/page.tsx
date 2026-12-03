@@ -89,7 +89,7 @@ export default function TaxCenterPage() {
                 Filing deadline for calendar-year Partnerships (<strong>Form 1065</strong>) and S-Corporations (
                 <strong>Form 1120-S</strong>). Schedule K-1s must be distributed to owners.
               </p>
-              <small style={{ color: '#64748b', fontWeight: 600 }}>
+              <small style={{ color: 'var(--text-muted)', fontWeight: 600 }}>
                 <i className="fa-regular fa-calendar-check text-red"></i> Extension Date: September 15
               </small>
             </div>
@@ -128,7 +128,7 @@ export default function TaxCenterPage() {
                 Filing deadline for Individual Tax Returns (<strong>Form 1040</strong>), Schedule C, Estates/Trusts (
                 <strong>Form 1041</strong>), and C-Corps (<strong>Form 1120</strong>). Q1 estimated taxes due.
               </p>
-              <small style={{ color: '#64748b', fontWeight: 600 }}>
+              <small style={{ color: 'var(--text-muted)', fontWeight: 600 }}>
                 <i className="fa-regular fa-calendar-check text-red"></i> Extension Date: October 15
               </small>
             </div>
@@ -167,7 +167,7 @@ export default function TaxCenterPage() {
                 Final extended deadline to file Form 1065 and Form 1120-S with the IRS. Also due: Q3 estimated tax
                 payment for individuals and businesses.
               </p>
-              <small style={{ color: '#64748b', fontWeight: 600 }}>
+              <small style={{ color: 'var(--text-muted)', fontWeight: 600 }}>
                 <i className="fa-solid fa-flag-checkered text-red"></i> Final Extended Date
               </small>
             </div>
@@ -206,7 +206,7 @@ export default function TaxCenterPage() {
                 Final deadline to file extended individual income tax returns (<strong>Form 1040</strong>) and
                 C-Corporation returns (<strong>Form 1120</strong>).
               </p>
-              <small style={{ color: '#64748b', fontWeight: 600 }}>
+              <small style={{ color: 'var(--text-muted)', fontWeight: 600 }}>
                 <i className="fa-solid fa-flag-checkered text-red"></i> Final Extended Date
               </small>
             </div>

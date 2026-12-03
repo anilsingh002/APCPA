@@ -56,7 +56,7 @@ export default function ContactPage() {
                       (860) 984-2150
                     </a>
                   </p>
-                  <small style={{ color: '#64748b' }}>Direct line. You can call or send an SMS text anytime.</small>
+                  <small style={{ color: 'var(--text-muted)' }}>Direct line. You can call or send an SMS text anytime.</small>
                 </div>
               </div>
 
@@ -69,7 +69,7 @@ export default function ContactPage() {
                   <p>
                     <a href="mailto:apatel@apcpa.us">apatel@apcpa.us</a>
                   </p>
-                  <small style={{ color: '#64748b' }}>We promptly respond to all client emails.</small>
+                  <small style={{ color: 'var(--text-muted)' }}>We promptly respond to all client emails.</small>
                 </div>
               </div>
 
