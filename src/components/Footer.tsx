@@ -6,7 +6,15 @@ export default function Footer() {
       <div className="container">
         <div className="footer-ribbon-top">
           <Link href="/" className="footer-brand">
-            <img src="/assets/images/logo.png" alt="Abhishek Patel CPA Logo" className="footer-brand-logo" />
+            <img
+              src="/assets/images/logo.png"
+              alt="Abhishek Patel, CPA, PLLC Logo"
+              width={384}
+              height={384}
+              loading="lazy"
+              decoding="async"
+              className="footer-brand-logo"
+            />
             <span className="footer-brand-name">
               Abhishek Patel, <span style={{ color: '#ef4444' }}>CPA</span>, PLLC
             </span>

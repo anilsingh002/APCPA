@@ -46,7 +46,7 @@ export default function ServicesList() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
           {/* Section 1: Tax Preparation & Forms */}
           <div
-            className="service-detail-item"
+            className="service-detail-item service-detail-card"
             data-category="tax"
             id="tax-preparation"
             style={{
@@ -54,7 +54,6 @@ export default function ServicesList() {
               background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
-              padding: '3rem',
               boxShadow: 'var(--shadow-md)',
             }}
           >
@@ -103,7 +102,7 @@ export default function ServicesList() {
             <div
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1.25rem',
                 marginBottom: '2rem',
               }}
@@ -217,7 +216,7 @@ export default function ServicesList() {
 
           {/* Section 2: QuickBooks & Systems Implementation */}
           <div
-            className="service-detail-item"
+            className="service-detail-item service-detail-card"
             data-category="quickbooks"
             id="quickbooks"
             style={{
@@ -225,7 +224,6 @@ export default function ServicesList() {
               background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
-              padding: '3rem',
               boxShadow: 'var(--shadow-md)',
             }}
           >
@@ -270,7 +268,7 @@ export default function ServicesList() {
             <ul
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1rem',
                 marginBottom: '2rem',
               }}
@@ -316,7 +314,7 @@ export default function ServicesList() {
 
           {/* Section 3: Accounting & Bookkeeping Support */}
           <div
-            className="service-detail-item"
+            className="service-detail-item service-detail-card"
             data-category="bookkeeping"
             id="bookkeeping"
             style={{
@@ -324,7 +322,6 @@ export default function ServicesList() {
               background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
-              padding: '3rem',
               boxShadow: 'var(--shadow-md)',
             }}
           >
@@ -369,7 +366,7 @@ export default function ServicesList() {
             <div
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1.25rem',
                 marginBottom: '2rem',
               }}
@@ -414,7 +411,7 @@ export default function ServicesList() {
 
           {/* Section 4: Payroll & Account Reconciliations */}
           <div
-            className="service-detail-item"
+            className="service-detail-item service-detail-card"
             data-category="payroll"
             id="payroll"
             style={{
@@ -422,7 +419,6 @@ export default function ServicesList() {
               background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
-              padding: '3rem',
               boxShadow: 'var(--shadow-md)',
             }}
           >
@@ -466,7 +462,7 @@ export default function ServicesList() {
             <ul
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1rem',
                 marginBottom: '2rem',
               }}
@@ -512,7 +508,7 @@ export default function ServicesList() {
 
           {/* Section 5: IRS Representation & Audit Relief */}
           <div
-            className="service-detail-item"
+            className="service-detail-item service-detail-card"
             data-category="irs"
             id="irs-representation"
             style={{
@@ -520,7 +516,6 @@ export default function ServicesList() {
               background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
-              padding: '3rem',
               boxShadow: 'var(--shadow-md)',
             }}
           >
@@ -565,7 +560,7 @@ export default function ServicesList() {
             <div
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1.25rem',
                 marginBottom: '2rem',
               }}
@@ -608,7 +603,7 @@ export default function ServicesList() {
 
           {/* Section 6: Business Formations & Consultation */}
           <div
-            className="service-detail-item"
+            className="service-detail-item service-detail-card"
             data-category="formation"
             id="business-formations"
             style={{
@@ -616,7 +611,6 @@ export default function ServicesList() {
               background: 'var(--bg-card)',
               borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--border-light)',
-              padding: '3rem',
               boxShadow: 'var(--shadow-md)',
             }}
           >
@@ -661,7 +655,7 @@ export default function ServicesList() {
             <ul
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1rem',
                 marginBottom: '2rem',
               }}

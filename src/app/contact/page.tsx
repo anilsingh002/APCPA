@@ -5,6 +5,15 @@ export const metadata: Metadata = {
   title: 'Contact Us | Abhishek Patel, CPA, PLLC | Tomball, TX',
   description:
     'Contact Abhishek Patel, CPA. Call or Text (860) 984-2150, email apatel@apcpa.us, or visit 13314 Columbia Key Dr, Tomball, TX 77377. Schedule a free consultation today.',
+  alternates: {
+    canonical: '/contact',
+  },
+  openGraph: {
+    title: 'Contact Abhishek Patel, CPA, PLLC',
+    description:
+      'Call or text (860) 984-2150, email apatel@apcpa.us, or schedule a free consultation online.',
+    url: '/contact',
+  },
 };
 
 export default function ContactPage() {
@@ -12,11 +21,10 @@ export default function ContactPage() {
     <>
       {/* Banner */}
       <div
+        className="page-banner"
         style={{
           background:
             "linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)), url('/assets/images/hero-nature.jpg') center/cover no-repeat",
-          padding: '4.5rem 0',
-          color: '#ffffff',
         }}
       >
         <div className="container text-center">
@@ -26,7 +34,7 @@ export default function ContactPage() {
           >
             Reach Out Today
           </span>
-          <h1 style={{ fontSize: '3rem', color: '#ffffff', marginBottom: '1rem' }}>Contact Abhishek Patel, CPA</h1>
+          <h1 className="page-banner-title">Contact Abhishek Patel, CPA</h1>
           <p style={{ color: '#cbd5e1', maxWidth: '750px', margin: '0 auto', fontSize: '1.2rem' }}>
             We are here to answer your questions, handle your taxes, and provide strategic financial support. Contact us
             directly via phone, text, email, or online scheduling.

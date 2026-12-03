@@ -44,7 +44,7 @@
   --shadow-red: 0 10px 20px -3px rgba(185, 28, 28, 0.25);
   
   /* Typography */
-  --font-sans: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: var(--font-outfit), var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-serif: 'Cinzel', Georgia, serif;
   
   /* Transitions */
@@ -784,8 +784,37 @@ p {
    =================================================================== */
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
   gap: 2rem;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.service-detail-card {
+  padding: 3rem;
+}
+
+.tax-directory-box {
+  background: var(--bg-alt);
+  border-radius: var(--radius-lg);
+  padding: 3rem;
+  border: 1px solid var(--border-light);
+  margin-bottom: 3.5rem;
+}
+
+.page-banner {
+  padding: 4.5rem 0;
+  color: #ffffff;
+}
+
+.page-banner-title {
+  font-size: 3rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
 }
 
 .service-card {
@@ -1328,6 +1357,11 @@ p {
 }
 
 @media (max-width: 1024px) {
+  .hero-banner {
+    background-attachment: scroll;
+    min-height: auto;
+    padding: 3.75rem 0;
+  }
   .geo-states-grid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -1412,6 +1446,32 @@ p {
 }
 
 @media (max-width: 768px) {
+  .section {
+    padding: 3.75rem 0;
+  }
+  .section-header {
+    margin-bottom: 2.25rem;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
+  .section-subtitle {
+    font-size: 1.08rem;
+  }
+  .page-banner {
+    padding: 3.25rem 0;
+  }
+  .page-banner-title {
+    font-size: 2.15rem;
+  }
+  .contact-info-card,
+  .form-card {
+    padding: 1.75rem;
+  }
+  .service-detail-card,
+  .tax-directory-box {
+    padding: 1.5rem;
+  }
   .why-choose-grid {
     grid-template-columns: 1fr;
   }
@@ -1426,14 +1486,37 @@ p {
   }
 }
 
+@media (max-width: 640px) {
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+  .suburbs-list {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 576px) {
   .top-bar-inner {
     flex-direction: column;
     align-items: flex-start;
   }
   
+  .top-bar-left,
+  .top-bar-right {
+    gap: 0.5rem 1rem;
+  }
+  
+  .btn {
+    white-space: normal;
+  }
+  
   .brand-title {
     font-size: 0.95rem;
+  }
+  
+  .brand-tagline {
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
   }
   
   .brand-logo {
@@ -1445,7 +1528,31 @@ p {
     font-size: 0.85rem;
   }
   
+  .btn-floating-calendly {
+    padding: 0.65rem 1rem;
+    font-size: 0.88rem;
+  }
+  
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .header-container {
+    padding: 0.65rem 0.9rem;
+    gap: 0.5rem;
+  }
+  .brand-logo {
+    height: 38px;
+  }
+  .brand-title {
+    font-size: 0.88rem;
+  }
+  .brand-tagline {
+    display: none;
+  }
+  .header-actions {
+    gap: 0.6rem;
   }
 }

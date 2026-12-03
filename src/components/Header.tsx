@@ -56,7 +56,11 @@ export default function Header() {
         <Link href="/" className="brand-wrapper" title="Abhishek Patel, CPA, PLLC">
           <img
             src="/assets/images/logo.png"
-            alt="Abhishek Patel CPA Logo"
+            alt="Abhishek Patel, CPA, PLLC Logo"
+            width={384}
+            height={384}
+            decoding="async"
+            fetchPriority="high"
             className="brand-logo"
           />
           <div className="brand-text-singleline">

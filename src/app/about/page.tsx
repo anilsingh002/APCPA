@@ -4,6 +4,23 @@ export const metadata: Metadata = {
   title: 'About Me | Abhishek Patel, CPA, PLLC | Certified Public Accountant',
   description:
     "Meet Abhishek Patel, CPA. Licensed Texas CPA with over 12 years experience, Master's in Accounting & Taxation (MSAT), specializing in tax, QuickBooks, and business advisory.",
+  alternates: {
+    canonical: '/about',
+  },
+  openGraph: {
+    title: 'About Abhishek Patel, CPA | Abhishek Patel, CPA, PLLC',
+    description:
+      'Licensed Texas CPA (MSAT, University of Hartford) with 12+ years of experience serving clients in Tomball, TX and nationwide.',
+    url: '/about',
+    images: [
+      {
+        url: '/assets/images/abhishek-patel-portrait.jpg',
+        width: 678,
+        height: 842,
+        alt: 'Abhishek Patel, CPA, Founder of Abhishek Patel, CPA, PLLC',
+      },
+    ],
+  },
 };
 
 export default function AboutPage() {
@@ -11,11 +28,10 @@ export default function AboutPage() {
     <>
       {/* Banner */}
       <div
+        className="page-banner"
         style={{
           background:
             "linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)), url('/assets/images/nature-scenery.jpg') center/cover no-repeat",
-          padding: '4.5rem 0',
-          color: '#ffffff',
         }}
       >
         <div className="container text-center">
@@ -25,7 +41,7 @@ export default function AboutPage() {
           >
             Background &amp; Values
           </span>
-          <h1 style={{ fontSize: '3rem', color: '#ffffff', marginBottom: '1rem' }}>About Abhishek Patel, CPA</h1>
+          <h1 className="page-banner-title">About Abhishek Patel, CPA</h1>
           <p style={{ color: '#cbd5e1', maxWidth: '750px', margin: '0 auto', fontSize: '1.2rem' }}>
             Dedicated to delivering technical accounting excellence, rigorous integrity, and approachable personal
             service to every individual and business we advise.
@@ -42,7 +58,11 @@ export default function AboutPage() {
                 <div className="about-image-accent"></div>
                 <img
                   src="/assets/images/abhishek-patel.jpg"
-                  alt="Abhishek Patel, CPA"
+                  alt="Scan QR code for Abhishek Patel, CPA Digital Business Card"
+                  width={555}
+                  height={555}
+                  loading="lazy"
+                  decoding="async"
                   className="about-photo"
                   style={{ maxWidth: '100%' }}
                 />
@@ -84,8 +104,12 @@ export default function AboutPage() {
               {/* Abhishek Patel Portrait below Book Consultation */}
               <div style={{ marginTop: '2.5rem' }}>
                 <img
-                  src="/assets/images/abhishek-patel-portrait.png"
-                  alt="Abhishek Patel, CPA"
+                  src="/assets/images/abhishek-patel-portrait.jpg"
+                  alt="Abhishek Patel, CPA, Founder of Abhishek Patel, CPA, PLLC in Tomball, TX"
+                  width={678}
+                  height={842}
+                  loading="lazy"
+                  decoding="async"
                   className="about-photo"
                   style={{ maxWidth: '100%' }}
                 />

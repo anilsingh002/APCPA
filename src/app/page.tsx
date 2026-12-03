@@ -1,6 +1,16 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import TypingText from '@/components/TypingText';
 import TaxCountdown from '@/components/TaxCountdown';
+
+export const metadata: Metadata = {
+  title: 'Abhishek Patel, CPA, PLLC | Tax Preparation, Accounting & QuickBooks Services | Tomball, TX',
+  description:
+    'Abhishek Patel, CPA, PLLC provides expert individual and business tax preparation, QuickBooks setup, bookkeeping, payroll, and IRS representation remotely nationwide from Tomball, TX.',
+  alternates: {
+    canonical: '/',
+  },
+};
 
 export default function HomePage() {
   return (

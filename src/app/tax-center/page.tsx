@@ -4,6 +4,15 @@ export const metadata: Metadata = {
   title: 'Tax Center & Deadlines | Abhishek Patel, CPA, PLLC',
   description:
     'Important IRS tax filing deadlines, tax calendar, IRS forms guide (Forms 1040, 1065, 1120, 1120-S, 1041), and taxpayer resources from Abhishek Patel, CPA.',
+  alternates: {
+    canonical: '/tax-center',
+  },
+  openGraph: {
+    title: 'Tax Center & IRS Deadlines | Abhishek Patel, CPA, PLLC',
+    description:
+      'Critical IRS filing and extension dates, tax forms guide, and official IRS & Texas Comptroller links.',
+    url: '/tax-center',
+  },
 };
 
 export default function TaxCenterPage() {
@@ -11,11 +20,10 @@ export default function TaxCenterPage() {
     <>
       {/* Banner */}
       <div
+        className="page-banner"
         style={{
           background:
             "linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)), url('/assets/images/banner-mountains.jpg') center/cover no-repeat",
-          padding: '4.5rem 0',
-          color: '#ffffff',
         }}
       >
         <div className="container text-center">
@@ -25,7 +33,7 @@ export default function TaxCenterPage() {
           >
             Tax Season Central
           </span>
-          <h1 style={{ fontSize: '3rem', color: '#ffffff', marginBottom: '1rem' }}>
+          <h1 className="page-banner-title">
             Tax Deadlines &amp; Client Resources
           </h1>
           <p style={{ color: '#cbd5e1', maxWidth: '750px', margin: '0 auto', fontSize: '1.2rem' }}>
@@ -50,7 +58,7 @@ export default function TaxCenterPage() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
               gap: '1.5rem',
               marginBottom: '3.5rem',
             }}
@@ -213,15 +221,7 @@ export default function TaxCenterPage() {
           </div>
 
           {/* IRS Form Reference Directory */}
-          <div
-            style={{
-              background: 'var(--bg-alt)',
-              borderRadius: 'var(--radius-lg)',
-              padding: '3rem',
-              border: '1px solid var(--border-light)',
-              marginBottom: '3.5rem',
-            }}
-          >
+          <div className="tax-directory-box">
             <h3 style={{ fontSize: '1.8rem', marginBottom: '1.5rem', color: 'var(--secondary)' }}>
               <i className="fa-solid fa-book-bookmark text-red"></i> Guide to IRS Tax Forms &amp; Returns We Prepare
             </h3>
@@ -311,7 +311,7 @@ export default function TaxCenterPage() {
           </div>
 
           {/* Quick Helpful Links */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '1.5rem' }}>
             <div
               style={{
                 background: 'var(--bg-card)',

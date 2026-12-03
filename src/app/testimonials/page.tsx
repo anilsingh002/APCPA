@@ -4,6 +4,15 @@ export const metadata: Metadata = {
   title: 'Client Testimonials | Abhishek Patel, CPA, PLLC',
   description:
     'Read verified client testimonials and reviews for Abhishek Patel, CPA, PLLC from business owners and individuals across Texas, Oregon, Washington, and nationwide.',
+  alternates: {
+    canonical: '/testimonials',
+  },
+  openGraph: {
+    title: 'Client Testimonials | Abhishek Patel, CPA, PLLC',
+    description:
+      'Verified client reviews for Abhishek Patel, CPA, PLLC from small businesses and individuals nationwide.',
+    url: '/testimonials',
+  },
 };
 
 interface Testimonial {
@@ -82,11 +91,10 @@ export default function TestimonialsPage() {
     <>
       {/* Page Banner */}
       <div
+        className="page-banner"
         style={{
           background:
             "linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)), url('/assets/images/banner-mountains.jpg') center/cover no-repeat",
-          padding: '4.5rem 0',
-          color: '#ffffff',
         }}
       >
         <div className="container text-center">
@@ -96,7 +104,7 @@ export default function TestimonialsPage() {
           >
             Client Reviews &amp; Trust
           </span>
-          <h1 style={{ fontSize: '3rem', color: '#ffffff', marginBottom: '1rem' }}>Client Testimonials</h1>
+          <h1 className="page-banner-title">Client Testimonials</h1>
           <p style={{ color: '#cbd5e1', maxWidth: '750px', margin: '0 auto', fontSize: '1.2rem' }}>
             Read what business owners and individual clients across Texas, Oregon, Washington, and nationwide say about
             working with Abhishek Patel, CPA, PLLC.

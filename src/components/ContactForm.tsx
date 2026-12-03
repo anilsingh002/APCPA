@@ -91,7 +91,7 @@ export default function ContactForm({ variant = 'home' }: ContactFormProps) {
           />
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+        <div className="form-row-2">
           <div className="form-group">
             <label htmlFor="contact-email" className="form-label">
               {isHome ? 'Email (Required):' : 'Email Address (Required):'}
