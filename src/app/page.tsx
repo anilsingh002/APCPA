@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import TypingText from '@/components/TypingText';
 import TaxCountdown from '@/components/TaxCountdown';
-import ContactForm from '@/components/ContactForm';
 
 export default function HomePage() {
   return (
@@ -611,119 +610,6 @@ export default function HomePage() {
                 with total ease.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* =================================================================
-           CONTACT & INQUIRY FORM SECTION
-           ================================================================= */}
-      <section className="section" id="contact">
-        <div className="container">
-          <div className="section-header text-center">
-            <span className="section-eyebrow">Get In Touch</span>
-            <h2 className="section-title">Let&apos;s Discuss Your Tax &amp; Business Needs</h2>
-            <p className="section-subtitle">
-              Reach out today to ask a question, request a free consultation, or schedule a one-on-one review.
-            </p>
-          </div>
-
-          <div className="contact-grid">
-            {/* Contact Details Card */}
-            <div className="contact-info-card">
-              <h3 style={{ fontSize: '1.6rem', marginBottom: '1.75rem', color: 'var(--secondary)' }}>
-                Contact Information
-              </h3>
-
-              <div className="contact-detail-row">
-                <div className="contact-detail-icon">
-                  <i className="fa-solid fa-phone"></i>
-                </div>
-                <div className="contact-detail-body">
-                  <h4>Phone (Call or Text)</h4>
-                  <p>
-                    <a href="tel:+18609842150">(860) 984-2150</a>
-                  </p>
-                  <small style={{ color: '#64748b' }}>Fast response via phone call or SMS text</small>
-                </div>
-              </div>
-
-              <div className="contact-detail-row">
-                <div className="contact-detail-icon">
-                  <i className="fa-solid fa-envelope"></i>
-                </div>
-                <div className="contact-detail-body">
-                  <h4>Email</h4>
-                  <p>
-                    <a href="mailto:apatel@apcpa.us">apatel@apcpa.us</a>
-                  </p>
-                  <small style={{ color: '#64748b' }}>Send inquiries, questions or requests</small>
-                </div>
-              </div>
-
-              <div className="contact-detail-row">
-                <div className="contact-detail-icon">
-                  <i className="fa-solid fa-location-dot"></i>
-                </div>
-                <div className="contact-detail-body">
-                  <h4>Office Address</h4>
-                  <p>
-                    13314 Columbia Key Dr
-                    <br />
-                    Tomball, TX 77377
-                  </p>
-                  <small style={{ color: '#b91c1c', fontWeight: 600 }}>* In-person meetings by appointment only</small>
-                </div>
-              </div>
-
-              <div className="contact-detail-row">
-                <div className="contact-detail-icon">
-                  <i className="fa-solid fa-business-time"></i>
-                </div>
-                <div className="contact-detail-body">
-                  <h4>Business Hours</h4>
-                  <p style={{ fontSize: '1rem', fontWeight: 500 }}>
-                    <strong>Mon – Fri:</strong> 9:00 AM – 5:00 PM
-                    <br />
-                    <strong>Sat – Sun:</strong> 10:00 AM – 6:00 PM
-                  </p>
-                </div>
-              </div>
-
-              <div
-                style={{
-                  marginTop: '2rem',
-                  paddingTop: '1.5rem',
-                  borderTop: '1px solid var(--border-light)',
-                  display: 'flex',
-                  gap: '1rem',
-                  alignItems: 'center',
-                  flexWrap: 'wrap',
-                }}
-              >
-                <a
-                  href="https://poplme.co/hash/xGXzN12v/1/s"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-outline-red"
-                  style={{ fontSize: '0.95rem' }}
-                >
-                  <i className="fa-solid fa-id-card"></i> Digital Business Card
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/abhishek-patel-cpa-msat-81194823"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-outline-red"
-                  style={{ fontSize: '0.95rem' }}
-                >
-                  <i className="fa-brands fa-linkedin"></i> LinkedIn Profile
-                </a>
-              </div>
-            </div>
-
-            {/* Form Card */}
-            <ContactForm variant="home" />
           </div>
         </div>
       </section>
