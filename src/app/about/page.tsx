@@ -82,8 +82,7 @@ export default function AboutPage() {
               </div>
 
               {/* Abhishek Patel Portrait below Book Consultation */}
-              <div className="about-image-wrapper" style={{ marginTop: '2.5rem' }}>
-                <div className="about-image-accent"></div>
+              <div style={{ marginTop: '2.5rem' }}>
                 <img
                   src="/assets/images/abhishek-patel-portrait.png"
                   alt="Abhishek Patel, CPA"
