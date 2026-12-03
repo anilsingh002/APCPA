@@ -92,9 +92,19 @@ export default function ContactPage() {
                     <br />
                     Tomball, TX 77377
                   </p>
-                  <small style={{ color: '#b91c1c', fontWeight: 700 }}>
-                    * In-person meetings are by appointment only
-                  </small>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', marginTop: '0.25rem' }}>
+                    <small style={{ color: '#b91c1c', fontWeight: 700 }}>
+                      * In-person meetings are by appointment only
+                    </small>
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&destination=13314+Columbia+Key+Dr,+Tomball,+TX+77377"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ fontSize: '0.92rem', color: 'var(--primary)', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}
+                    >
+                      <i className="fa-solid fa-diamond-turn-right"></i> Get Google Maps Directions
+                    </a>
+                  </div>
                 </div>
               </div>
 
@@ -158,6 +168,62 @@ export default function ContactPage() {
 
             {/* Inquiry Form */}
             <ContactForm variant="contact" />
+          </div>
+
+          {/* Google Map & Directions */}
+          <div
+            style={{
+              marginTop: '3.5rem',
+              background: 'var(--bg-card)',
+              borderRadius: 'var(--radius-lg)',
+              border: '1px solid var(--border-light)',
+              boxShadow: 'var(--shadow-lg)',
+              overflow: 'hidden',
+            }}
+          >
+            <div
+              style={{
+                padding: '1.75rem 2rem',
+                borderBottom: '1px solid var(--border-light)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                flexWrap: 'wrap',
+                gap: '1rem',
+              }}
+            >
+              <div>
+                <span className="section-eyebrow" style={{ marginBottom: '0.35rem' }}>
+                  Map &amp; Directions
+                </span>
+                <h2 style={{ fontSize: '1.5rem', color: 'var(--text-main)', margin: 0 }}>
+                  13314 Columbia Key Dr, Tomball, TX 77377
+                </h2>
+                <p style={{ fontSize: '0.95rem', margin: '0.25rem 0 0', color: 'var(--text-muted)' }}>
+                  Greater Houston Area • In-person meetings by appointment only
+                </p>
+              </div>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=13314+Columbia+Key+Dr,+Tomball,+TX+77377"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-primary"
+              >
+                <i className="fa-solid fa-diamond-turn-right"></i> Get Directions on Google Maps
+              </a>
+            </div>
+            <div style={{ width: '100%', height: '380px' }}>
+              <iframe
+                title="Google Map and directions to Abhishek Patel, CPA, PLLC at 13314 Columbia Key Dr, Tomball, TX 77377"
+                src="https://maps.google.com/maps?q=13314+Columbia+Key+Dr,+Tomball,+TX+77377&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="380"
+                style={{ border: 0, display: 'block' }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+            </div>
           </div>
         </div>
       </section>

@@ -181,30 +181,30 @@ export default function TestimonialsPage() {
                   style={{
                     borderTop: '1px solid var(--border-light)',
                     paddingTop: '1.25rem',
-                    display: 'flex',
+                    display: 'grid',
+                    gridTemplateColumns: 'minmax(0, 1fr) auto',
                     alignItems: 'center',
-                    justifyContent: 'space-between',
-                    gap: '1rem',
-                    flexWrap: 'wrap',
+                    gap: '0.75rem 1rem',
                   }}
                 >
-                  <div>
-                    <h3 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.2rem' }}>
+                  <div style={{ minWidth: 0 }}>
+                    <h3 style={{ fontSize: '1.15rem', color: 'var(--text-main)', marginBottom: '0.2rem' }}>
                       {item.name}
                     </h3>
-                    <div style={{ fontSize: '0.92rem', fontWeight: 600, color: 'var(--primary)' }}>
+                    <div style={{ fontSize: '0.92rem', fontWeight: 600, color: 'var(--primary-hover)' }}>
                       {item.role ? `${item.role}, ${item.company}` : item.company}
                     </div>
                   </div>
                   <span
                     style={{
                       background: 'var(--bg-alt)',
-                      color: 'var(--text-muted)',
+                      color: 'var(--text-main)',
                       padding: '0.3rem 0.75rem',
                       borderRadius: 'var(--radius-full)',
                       fontSize: '0.82rem',
                       fontWeight: 600,
                       whiteSpace: 'nowrap',
+                      justifySelf: 'end',
                     }}
                   >
                     <i className="fa-solid fa-location-dot text-red"></i> {item.location}
