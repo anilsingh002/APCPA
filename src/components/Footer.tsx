@@ -129,6 +129,11 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/testimonials">
+                    <i className="fa-solid fa-chevron-right text-red"></i> Testimonials
+                  </Link>
+                </li>
+                <li>
                   <a href="https://apcpa.imaginetime.com" target="_blank" rel="noopener noreferrer">
                     <i className="fa-solid fa-lock text-red"></i> Client Portal Login
                   </a>
@@ -247,6 +252,9 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/contact">Contact Us</Link>
+              </li>
+              <li>
+                <Link href="/testimonials">Testimonials</Link>
               </li>
             </ul>
           </div>

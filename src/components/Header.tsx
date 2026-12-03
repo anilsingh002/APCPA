@@ -47,6 +47,7 @@ export default function Header() {
     { href: '/tax-center', label: 'Tax Center' },
     { href: '/about', label: 'About Me' },
     { href: '/contact', label: 'Contact' },
+    { href: '/testimonials', label: 'Testimonials' },
   ];
 
   return (
@@ -89,6 +90,9 @@ export default function Header() {
             </span>
             <a href="tel:+18609842150" className="header-phone-number">
               (860) 984-2150
+            </a>
+            <a href="mailto:apatel@apcpa.us" className="header-email-link">
+              <i className="fa-solid fa-envelope"></i> apatel@apcpa.us
             </a>
           </div>
 

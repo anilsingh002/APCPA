@@ -3,6 +3,7 @@ export default function TopBar() {
     <div className="top-bar">
       <div className="container top-bar-inner">
         <div className="top-bar-left">
+          <span className="top-badge-tx">Serving clients remotely Nationwide</span>
           <span className="top-bar-item">
             <i className="fa-solid fa-phone-volume text-red"></i>
             <strong>Call or Text:</strong>{' '}
@@ -18,7 +19,6 @@ export default function TopBar() {
           </span>
         </div>
         <div className="top-bar-right">
-          <span className="top-badge-tx">Serving TX, CA, WA, OR, AZ &amp; Nationwide</span>
           <a
             href="https://poplme.co/hash/xGXzN12v/1/s"
             target="_blank"

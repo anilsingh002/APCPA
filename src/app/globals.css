@@ -207,8 +207,9 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.85rem 1.5rem;
-  max-width: 1300px;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  max-width: 1380px;
   margin: 0 auto;
 }
 
@@ -216,12 +217,12 @@ p {
 .brand-wrapper {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.9rem;
   flex-shrink: 0;
 }
 
 .brand-logo {
-  height: 58px; /* Enlarged logo as requested in Point 12 */
+  height: 68px; /* Enlarged HD logo for crisp CPA visibility */
   width: auto;
   object-fit: contain;
   transition: var(--transition);
@@ -256,15 +257,16 @@ p {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 1.75rem;
+  gap: 1.35rem;
 }
 
 .nav-link {
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--secondary);
   padding: 0.35rem 0;
   position: relative;
+  white-space: nowrap;
 }
 
 .nav-link:hover, .nav-link.active {
@@ -311,15 +313,32 @@ p {
 }
 
 .header-phone-number {
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   font-weight: 800;
   color: var(--secondary);
   white-space: nowrap;
   letter-spacing: -0.01em;
+  line-height: 1.2;
 }
 
 .header-phone-number:hover {
   color: var(--primary);
+}
+
+.header-email-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--primary);
+  white-space: nowrap;
+  margin-top: 0.1rem;
+}
+
+.header-email-link:hover {
+  color: var(--secondary);
+  text-decoration: underline;
 }
 
 /* Buttons */
@@ -1201,6 +1220,21 @@ p {
 /* ===================================================================
    RESPONSIVE BREAKPOINTS
    =================================================================== */
+@media (max-width: 1220px) {
+  .brand-title {
+    font-size: 1.15rem;
+  }
+  .brand-logo {
+    height: 60px;
+  }
+  .nav-menu {
+    gap: 1rem;
+  }
+  .nav-link {
+    font-size: 0.95rem;
+  }
+}
+
 @media (max-width: 1024px) {
   .hero-title {
     font-size: 2.75rem;
@@ -1219,14 +1253,14 @@ p {
   }
 }
 
-@media (max-width: 868px) {
+@media (max-width: 1024px) {
   .mobile-toggle {
     display: block;
   }
   
   .nav-menu {
     position: fixed;
-    top: 76px;
+    top: 84px;
     left: 0;
     width: 100%;
     background: #ffffff;
