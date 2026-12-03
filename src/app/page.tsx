@@ -57,9 +57,6 @@ export default function HomePage() {
               <span className="trust-chip">
                 <i className="fa-solid fa-laptop-code"></i> QuickBooks Setup Specialist
               </span>
-              <span className="trust-chip">
-                <i className="fa-solid fa-lock"></i> 256-Bit Encrypted Client Portal
-              </span>
             </div>
           </div>
         </div>
@@ -431,96 +428,6 @@ export default function HomePage() {
       </section>
 
       {/* =================================================================
-           MEET ABHISHEK PATEL, CPA
-           ================================================================= */}
-      <section className="section" id="about">
-        <div className="container">
-          <div className="about-preview-grid">
-            {/* Photo with warm accent backdrop */}
-            <div className="about-image-wrapper">
-              <div className="about-image-accent"></div>
-              <img src="/assets/images/abhishek-patel.jpg" alt="Abhishek Patel, CPA" className="about-photo" />
-            </div>
-
-            {/* Biography & Qualifications */}
-            <div className="about-bio-content">
-              <span className="section-eyebrow">Personal Attention • CPA Expertise</span>
-              <h2 className="section-title">Meet Abhishek Patel, CPA</h2>
-              <h3 style={{ fontSize: '1.25rem', color: 'var(--primary)', fontWeight: 700, marginBottom: '1.25rem' }}>
-                Founder &amp; Certified Public Accountant
-              </h3>
-
-              <p style={{ marginBottom: '1.25rem' }}>
-                I am a Certified Public Accountant licensed in the state of Texas with{' '}
-                <strong>over 12 years of hands-on experience</strong> in corporate accounting, financial analysis,
-                multi-state taxation, and enterprise finance application implementation.
-              </p>
-
-              <p style={{ marginBottom: '1.5rem' }}>
-                I earned my Bachelor’s in Accounting with a minor in Mathematics from{' '}
-                <strong>Eastern Connecticut State University</strong> and my Master’s in Accounting &amp; Taxation
-                (MSAT) from the <strong>University of Hartford</strong>. My career has focused on helping business
-                owners navigate the complexities of IRS tax laws and build robust, reliable accounting systems that
-                foster sustainable growth.
-              </p>
-
-              <p style={{ marginBottom: '2rem' }}>
-                I currently reside in Tomball (Houston area), Texas with my wonderful wife and two kids. When you work
-                with my firm, you deal directly with me—not an inexperienced junior associate. Every tax return,
-                financial statement, and general ledger configuration receives my direct, meticulous scrutiny.
-              </p>
-
-              <div className="credentials-bar">
-                <div className="credential-item">
-                  <div className="cred-icon">
-                    <i className="fa-solid fa-award"></i>
-                  </div>
-                  <div className="cred-text">
-                    <h4>Licensed Texas CPA</h4>
-                    <p>State Board of Public Accountancy</p>
-                  </div>
-                </div>
-
-                <div className="credential-item">
-                  <div className="cred-icon">
-                    <i className="fa-solid fa-graduation-cap"></i>
-                  </div>
-                  <div className="cred-text">
-                    <h4>MSAT Degree</h4>
-                    <p>University of Hartford</p>
-                  </div>
-                </div>
-
-                <div className="credential-item">
-                  <div className="cred-icon">
-                    <i className="fa-solid fa-clock-rotate-left"></i>
-                  </div>
-                  <div className="cred-text">
-                    <h4>12+ Years Experience</h4>
-                    <p>Tax, Accounting &amp; Systems</p>
-                  </div>
-                </div>
-              </div>
-
-              <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-                <Link href="/about" className="btn btn-outline-red">
-                  Read Full Biography <i className="fa-solid fa-arrow-right"></i>
-                </Link>
-                <a
-                  href="https://calendly.com/apcpaus/free-consultation"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary"
-                >
-                  <i className="fa-regular fa-calendar-check"></i> Book A Consultation
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* =================================================================
            WHY CHOOSE US & ADVANTAGES
            ================================================================= */}
       <section className="section section-alt">
@@ -534,7 +441,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem' }}>
+          <div className="why-choose-grid">
             <div
               style={{
                 background: 'var(--bg-card)',

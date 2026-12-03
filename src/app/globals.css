@@ -1156,67 +1156,113 @@ p {
 }
 
 /* ===================================================================
-   FOOTER (Point 5, 14, 18, 35)
+   WHY CHOOSE US 2x2 GRID
+   =================================================================== */
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+/* ===================================================================
+   FOOTER RIBBON
    =================================================================== */
 .site-footer {
   background-color: var(--secondary);
   color: #cbd5e1;
-  padding-top: 5rem;
-  padding-bottom: 2.5rem;
-  border-top: 4px solid var(--primary);
+  padding: 1.15rem 0;
+  border-top: 3px solid var(--primary);
 }
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr 1.25fr;
-  gap: 3rem;
-  margin-bottom: 3.5rem;
+.footer-ribbon-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.5rem;
+  padding-bottom: 0.75rem;
 }
 
-.footer-col h4 {
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.footer-brand-logo {
+  height: 34px;
+  width: auto;
+}
+
+.footer-brand-name {
   color: #ffffff;
-  font-size: 1.2rem;
-  font-weight: 700;
-  margin-bottom: 1.35rem;
-  position: relative;
-  padding-bottom: 0.5rem;
-}
-
-.footer-col h4::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 32px;
-  height: 2.5px;
-  background-color: var(--primary);
-}
-
-.footer-links li {
-  margin-bottom: 0.75rem;
-}
-
-.footer-links a {
-  color: #94a3b8;
+  font-weight: 800;
   font-size: 1rem;
-  font-weight: 500;
+  white-space: nowrap;
 }
 
-.footer-links a:hover {
+.footer-ribbon-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.15rem;
+}
+
+.footer-ribbon-links a {
+  color: #cbd5e1;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.footer-ribbon-links a:hover {
   color: #ffffff;
-  padding-left: 5px;
+}
+
+.footer-ribbon-contact {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.footer-ribbon-contact a {
+  color: #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+
+.footer-ribbon-contact a:hover {
+  color: #ffffff;
+}
+
+.footer-social-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  justify-content: center;
+  font-size: 0.8rem;
+}
+
+.footer-social-icon:hover {
+  background: var(--primary);
 }
 
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 0.65rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 1rem;
-  font-size: 0.92rem;
-  color: #64748b;
+  gap: 0.5rem 1.25rem;
+  font-size: 0.82rem;
+  color: #94a3b8;
 }
 
 /* ===================================================================
@@ -1312,6 +1358,12 @@ p {
   .btn-floating-calendly {
     padding: 0.75rem 1.2rem;
     font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .why-choose-grid {
+    grid-template-columns: 1fr;
   }
 }
 
