@@ -189,18 +189,18 @@ p {
   top: 0;
   left: 0;
   width: 100%;
-  background: rgba(195, 205, 217, 0.97);
+  background: rgba(244, 216, 216, 0.97);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   z-index: 1000;
-  border-bottom: 2px solid rgba(15, 23, 42, 0.14);
-  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.1);
+  border-bottom: 2px solid var(--border-light);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
   transition: var(--transition);
 }
 
 .main-header.scrolled {
-  background: rgba(186, 198, 212, 0.98);
-  box-shadow: 0 8px 26px rgba(15, 23, 42, 0.16);
+  background: rgba(240, 208, 208, 0.98);
+  box-shadow: 0 8px 26px rgba(15, 23, 42, 0.14);
   border-bottom-color: rgba(185, 28, 28, 0.35);
 }
 
@@ -238,7 +238,7 @@ p {
 .brand-title {
   font-size: 1.35rem;
   font-weight: 800;
-  color: var(--secondary);
+  color: var(--text-main);
   white-space: nowrap; /* Single line requirement */
   letter-spacing: -0.02em;
 }
@@ -250,7 +250,7 @@ p {
 .brand-tagline {
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--secondary-light);
+  color: var(--text-muted);
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
@@ -265,7 +265,7 @@ p {
 .nav-link {
   font-size: 1rem;
   font-weight: 600;
-  color: var(--secondary);
+  color: var(--text-main);
   padding: 0.35rem 0;
   position: relative;
   white-space: nowrap;
@@ -317,7 +317,7 @@ p {
 .header-phone-number {
   font-size: 1.15rem;
   font-weight: 800;
-  color: var(--secondary);
+  color: var(--text-main);
   white-space: nowrap;
   letter-spacing: -0.01em;
   line-height: 1.2;
@@ -429,7 +429,7 @@ p {
   background: none;
   border: none;
   font-size: 1.6rem;
-  color: var(--secondary);
+  color: var(--text-main);
   cursor: pointer;
 }
 
@@ -1265,11 +1265,11 @@ p {
     top: 84px;
     left: 0;
     width: 100%;
-    background: #c3cdd9;
+    background: var(--bg-alt);
     flex-direction: column;
     padding: 2rem 1.5rem;
     gap: 1.25rem;
-    border-bottom: 2px solid rgba(15, 23, 42, 0.14);
+    border-bottom: 2px solid var(--border-light);
     box-shadow: var(--shadow-xl);
     transform: translateY(-120%);
     opacity: 0;
