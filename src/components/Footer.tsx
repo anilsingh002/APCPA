@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer-bottom">
           <div>
-            &copy; 2026 Abhishek Patel, CPA, PLLC • 13314 Columbia Key Dr, Tomball, TX 77377 (By appointment only)
+            &copy; 2026 Abhishek Patel, CPA, PLLC
           </div>
           <div>Licensed in Texas • Serving Clients Nationwide</div>
         </div>
