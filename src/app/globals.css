@@ -245,9 +245,6 @@ p {
 
 .brand-title span.accent-patel {
   color: var(--primary);
-  font-size: 1.32em;
-  font-weight: 900;
-  letter-spacing: 0.01em;
 }
 
 .brand-tagline {
