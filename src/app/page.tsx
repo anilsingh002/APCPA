@@ -57,6 +57,156 @@ export default function HomePage() {
       <TaxCountdown />
 
       {/* =================================================================
+           GEOGRAPHIC REACH & CLIENTELE SERVED
+           ================================================================= */}
+      <section className="section section-dark">
+        <div className="container">
+          <div className="geographic-box">
+            <div className="geo-header">
+              <span
+                className="section-eyebrow"
+                style={{ background: 'rgba(239, 68, 68, 0.2)', color: '#fca5a5' }}
+              >
+                <i className="fa-solid fa-globe"></i> Virtual &amp; Local CPA Services
+              </span>
+              <h2 className="section-title" style={{ color: '#ffffff', marginTop: '0.5rem' }}>
+                Serving Clients Remotely All Over The Country From Tomball, TX
+              </h2>
+              <p style={{ color: '#cbd5e1', fontSize: '1.15rem', maxWidth: '820px', margin: '0.75rem auto 0' }}>
+                Modern technology allows us to provide seamless, secure, high-touch CPA advisory to individuals and
+                businesses wherever you are located. Our clients are currently spread across multiple states, supported
+                by secure portals and virtual appointments.
+              </p>
+            </div>
+
+            {/* Current Active States */}
+            <div className="geo-coverage-block">
+              <h4 className="geo-subheading">
+                <i className="fa-solid fa-location-crosshairs text-red"></i> Active Client Coverage
+              </h4>
+              <div className="geo-states-grid">
+                <div className="state-badge-card">
+                  <span className="state-code">TX</span>
+                  <span className="state-name">Texas (HQ)</span>
+                </div>
+                <div className="state-badge-card">
+                  <span className="state-code">CA</span>
+                  <span className="state-name">California</span>
+                </div>
+                <div className="state-badge-card">
+                  <span className="state-code">WA</span>
+                  <span className="state-name">Washington</span>
+                </div>
+                <div className="state-badge-card">
+                  <span className="state-code">OR</span>
+                  <span className="state-name">Oregon</span>
+                </div>
+                <div className="state-badge-card">
+                  <span className="state-code">AZ</span>
+                  <span className="state-name">Arizona</span>
+                </div>
+                <div
+                  className="state-badge-card"
+                  style={{ borderColor: 'rgba(239, 68, 68, 0.6)', background: 'rgba(185, 28, 28, 0.25)' }}
+                >
+                  <span className="state-code">
+                    <i className="fa-solid fa-plus"></i>
+                  </span>
+                  <span className="state-name">All 50 US States</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Bottom Two-Column Grid: Local Suburbs + Industries */}
+            <div className="geo-columns-grid">
+              {/* Greater Houston Local Suburbs */}
+              <div className="geo-subpanel">
+                <h4 className="geo-panel-title">
+                  <i className="fa-solid fa-map-pin text-red"></i> Greater Houston Communities We Serve
+                </h4>
+                <p style={{ color: '#94a3b8', fontSize: '0.95rem', marginBottom: '1.15rem' }}>
+                  Serving local clients from our Tomball office (in-person meetings by appointment):
+                </p>
+                <div className="suburbs-list">
+                  <span className="suburb-pill">Tomball</span>
+                  <span className="suburb-pill">The Woodlands</span>
+                  <span className="suburb-pill">Spring</span>
+                  <span className="suburb-pill">Cypress</span>
+                  <span className="suburb-pill">Magnolia</span>
+                  <span className="suburb-pill">Pinehurst</span>
+                  <span className="suburb-pill">Katy</span>
+                  <span className="suburb-pill">Waller</span>
+                  <span className="suburb-pill">Hockley</span>
+                  <span className="suburb-pill">Houston Metro</span>
+                </div>
+              </div>
+
+              {/* Diverse Clientele */}
+              <div className="geo-subpanel">
+                <h4 className="geo-panel-title">
+                  <i className="fa-solid fa-briefcase text-red"></i> Diverse Industries &amp; Professions We Advise
+                </h4>
+                <p style={{ color: '#94a3b8', fontSize: '0.95rem', marginBottom: '1.15rem' }}>
+                  Whether you are a real estate investor, independent medical practitioner, contractor, or creative
+                  professional, we understand your industry&apos;s specific tax codes:
+                </p>
+                <div className="clientele-tags">
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Rental Property Landlords
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Physicians &amp; Dentists
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Architects &amp; Engineers
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Attorneys &amp; Legal Offices
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> General Contractors &amp; Builders
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Remodelers &amp; Carpenters
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Handymen &amp; Mechanics
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Manufacturers &amp; Fabricators
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Insurance Agents
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Financial Advisors
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Hotels &amp; Hospitality
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Retailers &amp; E-Commerce
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Not-for-Profit Organizations
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Consultants &amp; Sales Professionals
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Service Members &amp; First Responders
+                  </span>
+                  <span className="clientele-tag">
+                    <i className="fa-solid fa-check text-red"></i> Creative Artists &amp; Retirees
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =================================================================
            CORE SERVICES SECTION
            ================================================================= */}
       <section className="section section-alt" id="services">
@@ -267,159 +417,9 @@ export default function HomePage() {
       </section>
 
       {/* =================================================================
-           GEOGRAPHIC REACH & CLIENTELE SERVED
-           ================================================================= */}
-      <section className="section section-dark">
-        <div className="container">
-          <div className="geographic-box">
-            <div className="geo-header">
-              <span
-                className="section-eyebrow"
-                style={{ background: 'rgba(239, 68, 68, 0.2)', color: '#fca5a5' }}
-              >
-                <i className="fa-solid fa-globe"></i> Virtual &amp; Local CPA Services
-              </span>
-              <h2 className="section-title" style={{ color: '#ffffff', marginTop: '0.5rem' }}>
-                Serving Clients Remotely All Over The Country From Tomball, TX
-              </h2>
-              <p style={{ color: '#cbd5e1', fontSize: '1.15rem', maxWidth: '820px', margin: '0.75rem auto 0' }}>
-                Modern technology allows us to provide seamless, secure, high-touch CPA advisory to individuals and
-                businesses wherever you are located. Our clients are currently spread across multiple states, supported
-                by secure portals and virtual appointments.
-              </p>
-            </div>
-
-            {/* Current Active States */}
-            <div className="geo-coverage-block">
-              <h4 className="geo-subheading">
-                <i className="fa-solid fa-location-crosshairs text-red"></i> Active Client Coverage
-              </h4>
-              <div className="geo-states-grid">
-                <div className="state-badge-card">
-                  <span className="state-code">TX</span>
-                  <span className="state-name">Texas (HQ)</span>
-                </div>
-                <div className="state-badge-card">
-                  <span className="state-code">CA</span>
-                  <span className="state-name">California</span>
-                </div>
-                <div className="state-badge-card">
-                  <span className="state-code">WA</span>
-                  <span className="state-name">Washington</span>
-                </div>
-                <div className="state-badge-card">
-                  <span className="state-code">OR</span>
-                  <span className="state-name">Oregon</span>
-                </div>
-                <div className="state-badge-card">
-                  <span className="state-code">AZ</span>
-                  <span className="state-name">Arizona</span>
-                </div>
-                <div
-                  className="state-badge-card"
-                  style={{ borderColor: 'rgba(239, 68, 68, 0.6)', background: 'rgba(185, 28, 28, 0.25)' }}
-                >
-                  <span className="state-code">
-                    <i className="fa-solid fa-plus"></i>
-                  </span>
-                  <span className="state-name">All 50 US States</span>
-                </div>
-              </div>
-            </div>
-
-            {/* Bottom Two-Column Grid: Local Suburbs + Industries */}
-            <div className="geo-columns-grid">
-              {/* Greater Houston Local Suburbs */}
-              <div className="geo-subpanel">
-                <h4 className="geo-panel-title">
-                  <i className="fa-solid fa-map-pin text-red"></i> Greater Houston Communities We Serve
-                </h4>
-                <p style={{ color: '#94a3b8', fontSize: '0.95rem', marginBottom: '1.15rem' }}>
-                  Serving local clients from our Tomball office (in-person meetings by appointment):
-                </p>
-                <div className="suburbs-list">
-                  <span className="suburb-pill">Tomball</span>
-                  <span className="suburb-pill">The Woodlands</span>
-                  <span className="suburb-pill">Spring</span>
-                  <span className="suburb-pill">Cypress</span>
-                  <span className="suburb-pill">Magnolia</span>
-                  <span className="suburb-pill">Pinehurst</span>
-                  <span className="suburb-pill">Katy</span>
-                  <span className="suburb-pill">Waller</span>
-                  <span className="suburb-pill">Hockley</span>
-                  <span className="suburb-pill">Houston Metro</span>
-                </div>
-              </div>
-
-              {/* Diverse Clientele */}
-              <div className="geo-subpanel">
-                <h4 className="geo-panel-title">
-                  <i className="fa-solid fa-briefcase text-red"></i> Diverse Industries &amp; Professions We Advise
-                </h4>
-                <p style={{ color: '#94a3b8', fontSize: '0.95rem', marginBottom: '1.15rem' }}>
-                  Whether you are a real estate investor, independent medical practitioner, contractor, or creative
-                  professional, we understand your industry&apos;s specific tax codes:
-                </p>
-                <div className="clientele-tags">
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Rental Property Landlords
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Physicians &amp; Dentists
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Architects &amp; Engineers
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Attorneys &amp; Legal Offices
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> General Contractors &amp; Builders
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Remodelers &amp; Carpenters
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Handymen &amp; Mechanics
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Manufacturers &amp; Fabricators
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Insurance Agents
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Financial Advisors
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Hotels &amp; Hospitality
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Retailers &amp; E-Commerce
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Not-for-Profit Organizations
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Consultants &amp; Sales Professionals
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Service Members &amp; First Responders
-                  </span>
-                  <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Creative Artists &amp; Retirees
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* =================================================================
            WHY CHOOSE US & ADVANTAGES
            ================================================================= */}
-      <section className="section section-alt">
+      <section className="section">
         <div className="container">
           <div className="section-header text-center">
             <span className="section-eyebrow">The CPA Difference</span>
