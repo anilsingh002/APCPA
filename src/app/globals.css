@@ -244,7 +244,10 @@ p {
 }
 
 .brand-title span.accent-patel {
-  color: var(--primary-hover);
+  color: var(--primary);
+  font-size: 1.18em;
+  font-weight: 900;
+  letter-spacing: 0.01em;
 }
 
 .brand-tagline {
