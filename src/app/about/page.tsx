@@ -87,21 +87,12 @@ export default function AboutPage() {
                   <i className="fa-solid fa-envelope text-red"></i> <strong>Email:</strong>{' '}
                   <a href="mailto:apatel@apcpa.us">apatel@apcpa.us</a>
                 </p>
-                <p style={{ fontSize: '1rem', marginBottom: '1rem' }}>
+                <p style={{ fontSize: '1rem', marginBottom: 0 }}>
                   <i className="fa-solid fa-location-dot text-red"></i> 13314 Columbia Key Dr, Tomball, TX 77377
                 </p>
-                <a
-                  href="https://calendly.com/apcpaus/free-consultation"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary"
-                  style={{ width: '100%' }}
-                >
-                  <i className="fa-regular fa-calendar-check"></i> Book Consultation
-                </a>
               </div>
 
-              {/* Abhishek Patel Portrait below Book Consultation */}
+              {/* Abhishek Patel Portrait below Direct Contact */}
               <div style={{ marginTop: '2.5rem' }}>
                 <img
                   src="/assets/images/abhishek-patel-portrait.jpg"
@@ -160,7 +151,7 @@ export default function AboutPage() {
                 The Principles That Guide My Practice
               </h3>
 
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '1rem', marginBottom: '2.5rem' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '1rem' }}>
                 <div
                   style={{
                     display: 'flex',
@@ -236,15 +227,6 @@ export default function AboutPage() {
                   </div>
                 </div>
               </div>
-
-              <a
-                href="https://calendly.com/apcpaus/free-consultation"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary btn-lg"
-              >
-                <i className="fa-regular fa-calendar-check"></i> Schedule Free Consultation with Abhishek Patel
-              </a>
             </div>
           </div>
         </div>

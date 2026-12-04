@@ -263,7 +263,7 @@ p {
 }
 
 .nav-link {
-  font-size: 1rem;
+  font-size: 1.08rem;
   font-weight: 600;
   color: var(--text-main);
   padding: 0.35rem 0;
@@ -925,7 +925,7 @@ p {
 
 /* ===================================================================
    GEOGRAPHIC REACH / CLIENTELE SERVED (Points 18, 19, 20, 34)
-   "Serving clients remotely all over the country from Tomball, TX"
+   "Serving clients all over the country from Tomball, TX"
    States: TX, OR, WA, CA, AZ & Suburbs
    =================================================================== */
 .geographic-box {
@@ -1350,7 +1350,7 @@ p {
     gap: 1rem;
   }
   .nav-link {
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
 }
 

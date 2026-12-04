@@ -6,7 +6,7 @@ export default function Footer() {
           <div>
             &copy; 2026 Abhishek Patel, CPA, PLLC • 13314 Columbia Key Dr, Tomball, TX 77377 (By appointment only)
           </div>
-          <div>Licensed in Texas • Serving Clients Remotely Nationwide</div>
+          <div>Licensed in Texas • Serving Clients Nationwide</div>
         </div>
       </div>
     </footer>

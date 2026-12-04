@@ -6,7 +6,7 @@ import TaxCountdown from '@/components/TaxCountdown';
 export const metadata: Metadata = {
   title: 'Abhishek Patel, CPA, PLLC | Tax Preparation, Accounting & QuickBooks Services | Tomball, TX',
   description:
-    'Abhishek Patel, CPA, PLLC provides expert individual and business tax preparation, QuickBooks setup, bookkeeping, payroll, and IRS representation remotely nationwide from Tomball, TX.',
+    'Abhishek Patel, CPA, PLLC provides expert individual and business tax preparation, QuickBooks setup, bookkeeping, payroll, and IRS representation nationwide from Tomball, TX.',
   alternates: {
     canonical: '/',
   },
@@ -22,7 +22,7 @@ export default function HomePage() {
         <div className="container">
           <div className="hero-content">
             <div className="hero-tagline-badge">
-              <i className="fa-solid fa-certificate text-red"></i> Licensed Texas CPA • Serving Client Nationwide from Tomball TX
+              <i className="fa-solid fa-certificate text-red"></i> Licensed Texas CPA • Serving Client Nationwide from Tomball, TX
             </div>
 
             <h1 className="hero-title">
@@ -70,7 +70,7 @@ export default function HomePage() {
                 <i className="fa-solid fa-globe"></i> Virtual &amp; Local CPA Services
               </span>
               <h2 className="section-title" style={{ color: '#ffffff', marginTop: '0.5rem' }}>
-                Serving Clients Remotely All Over The Country From Tomball, TX
+                Serving Clients All Over The Country From Tomball, TX
               </h2>
               <p style={{ color: '#cbd5e1', fontSize: '1.15rem', maxWidth: '820px', margin: '0.75rem auto 0' }}>
                 Modern technology allows us to provide seamless, secure, high-touch CPA advisory to individuals and

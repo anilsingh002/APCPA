@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'Abhishek Patel, CPA, PLLC provides expert tax preparation (Forms 1040, 1065, 1120, 1120-S), IRS representation, QuickBooks setup, payroll, and accounting services remotely nationwide from Tomball, TX.',
+    'Abhishek Patel, CPA, PLLC provides expert tax preparation (Forms 1040, 1065, 1120, 1120-S), IRS representation, QuickBooks setup, payroll, and accounting services nationwide from Tomball, TX.',
   keywords: [
     'Abhishek Patel CPA',
     'APCPA',
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     siteName: 'Abhishek Patel, CPA, PLLC',
     title: 'Abhishek Patel, CPA, PLLC | Tax Preparation, Accounting & QuickBooks Services',
     description:
-      'Licensed Texas CPA providing proactive tax preparation, IRS representation, QuickBooks setup, and accounting services remotely nationwide from Tomball, TX.',
+      'Licensed Texas CPA providing proactive tax preparation, IRS representation, QuickBooks setup, and accounting services nationwide from Tomball, TX.',
     images: [
       {
         url: '/assets/images/hero-nature.jpg',
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Abhishek Patel, CPA, PLLC | Tax, Accounting & QuickBooks CPA',
     description:
-      'Expert tax preparation, QuickBooks setup, payroll, and IRS representation remotely nationwide from Tomball, TX.',
+      'Expert tax preparation, QuickBooks setup, payroll, and IRS representation nationwide from Tomball, TX.',
     images: ['/assets/images/hero-nature.jpg'],
   },
 };
@@ -90,7 +90,7 @@ const jsonLd = {
   logo: `${siteUrl}/assets/images/logo.png`,
   image: `${siteUrl}/assets/images/abhishek-patel-portrait.jpg`,
   description:
-    'Full-service Certified Public Accountant firm in Tomball, TX providing individual and business tax preparation, QuickBooks setup, bookkeeping, payroll, business formation, and IRS representation remotely nationwide.',
+    'Full-service Certified Public Accountant firm in Tomball, TX providing individual and business tax preparation, QuickBooks setup, bookkeeping, payroll, business formation, and IRS representation nationwide.',
   telephone: '+1-860-984-2150',
   email: 'apatel@apcpa.us',
   priceRange: '$$',

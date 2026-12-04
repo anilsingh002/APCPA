@@ -104,7 +104,6 @@ export default function ServicesList() {
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1.25rem',
-                marginBottom: '2rem',
               }}
             >
               <div
@@ -204,14 +203,6 @@ export default function ServicesList() {
                 </p>
               </div>
             </div>
-            <a
-              href="https://calendly.com/apcpaus/free-consultation"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              <i className="fa-regular fa-calendar-check"></i> Book A Tax Review Session
-            </a>
           </div>
 
           {/* Section 2: QuickBooks & Systems Implementation */}
@@ -270,7 +261,6 @@ export default function ServicesList() {
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1rem',
-                marginBottom: '2rem',
               }}
             >
               <li style={{ display: 'flex', gap: '0.75rem' }}>
@@ -302,14 +292,6 @@ export default function ServicesList() {
                 </span>
               </li>
             </ul>
-            <a
-              href="https://calendly.com/apcpaus/free-consultation"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              <i className="fa-regular fa-calendar-check"></i> Schedule QuickBooks Consultation
-            </a>
           </div>
 
           {/* Section 3: Accounting & Bookkeeping Support */}
@@ -368,7 +350,6 @@ export default function ServicesList() {
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1.25rem',
-                marginBottom: '2rem',
               }}
             >
               <div style={{ background: 'var(--bg-alt)', padding: '1.25rem', borderRadius: 'var(--radius-md)' }}>
@@ -399,14 +380,6 @@ export default function ServicesList() {
                 </p>
               </div>
             </div>
-            <a
-              href="https://calendly.com/apcpaus/free-consultation"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              <i className="fa-regular fa-calendar-check"></i> Get Accounting Support
-            </a>
           </div>
 
           {/* Section 4: Payroll & Account Reconciliations */}
@@ -464,7 +437,6 @@ export default function ServicesList() {
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1rem',
-                marginBottom: '2rem',
               }}
             >
               <li style={{ display: 'flex', gap: '0.75rem' }}>
@@ -496,14 +468,6 @@ export default function ServicesList() {
                 </span>
               </li>
             </ul>
-            <a
-              href="https://calendly.com/apcpaus/free-consultation"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              <i className="fa-regular fa-calendar-check"></i> Discuss Payroll &amp; Reconciliations
-            </a>
           </div>
 
           {/* Section 5: IRS Representation & Audit Relief */}
@@ -562,7 +526,6 @@ export default function ServicesList() {
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1.25rem',
-                marginBottom: '2rem',
               }}
             >
               <div style={{ background: 'var(--bg-alt)', padding: '1.25rem', borderRadius: 'var(--radius-md)' }}>
@@ -591,14 +554,6 @@ export default function ServicesList() {
                 </p>
               </div>
             </div>
-            <a
-              href="https://calendly.com/apcpaus/free-consultation"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              <i className="fa-regular fa-calendar-check"></i> Get Immediate IRS Relief
-            </a>
           </div>
 
           {/* Section 6: Business Formations & Consultation */}
@@ -657,7 +612,6 @@ export default function ServicesList() {
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                 gap: '1rem',
-                marginBottom: '2rem',
               }}
             >
               <li style={{ display: 'flex', gap: '0.75rem' }}>
@@ -688,14 +642,6 @@ export default function ServicesList() {
                 </span>
               </li>
             </ul>
-            <a
-              href="https://calendly.com/apcpaus/free-consultation"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              <i className="fa-regular fa-calendar-check"></i> Schedule Formation Advisory
-            </a>
           </div>
         </div>
       </div>

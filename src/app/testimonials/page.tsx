@@ -72,7 +72,7 @@ const TESTIMONIALS: Testimonial[] = [
     company: 'Pamela Marthaller, Inc.',
     location: 'Salem, OR',
     paragraphs: [
-      'When our long time Accountant sold her practice to an out-of-state accountant, we were understandably skeptical, but Abhishek Patel quickly earned our trust. He has been prompt, professional, and consistently clear in explaining all transactions – even while working remotely. His attention to detail and flawless execution have truly put our minds at ease. We’re so happy with his ability and the level of service he provides. It’s been a smooth transition and we couldn’t be more pleased.',
+      'When our long time Accountant sold her practice to an out-of-state accountant, we were understandably skeptical, but Abhishek Patel quickly earned our trust. He has been prompt, professional, and consistently clear in explaining all transactions. His attention to detail and flawless execution have truly put our minds at ease. We’re so happy with his ability and the level of service he provides. It’s been a smooth transition and we couldn’t be more pleased.',
     ],
   },
   {
@@ -117,7 +117,7 @@ export default function TestimonialsPage() {
         <div className="container">
           <div className="section-header text-center">
             <span className="section-eyebrow">5-Star Client Experiences</span>
-            <h2 className="section-title">Trusted Locally &amp; Remotely Nationwide</h2>
+            <h2 className="section-title">Trusted Locally &amp; Nationwide</h2>
             <p className="section-subtitle">
               Our commitment to responsiveness, accuracy, and genuine personal care earns long-term client partnerships.
             </p>
@@ -212,40 +212,6 @@ export default function TestimonialsPage() {
                 </div>
               </article>
             ))}
-          </div>
-
-          {/* CTA Box */}
-          <div
-            style={{
-              marginTop: '3.5rem',
-              textAlign: 'center',
-              background: 'var(--bg-card)',
-              padding: '2.5rem',
-              borderRadius: 'var(--radius-lg)',
-              border: '2px solid var(--border-light)',
-              boxShadow: 'var(--shadow-md)',
-            }}
-          >
-            <h3 style={{ fontSize: '1.8rem', marginBottom: '0.75rem' }}>
-              Ready to experience stress-free tax and accounting support?
-            </h3>
-            <p style={{ marginBottom: '1.5rem', maxWidth: '680px', marginLeft: 'auto', marginRight: 'auto' }}>
-              Schedule a free consultation directly with Abhishek Patel, CPA, or call/text us to discuss how we can
-              support your personal or business finances.
-            </p>
-            <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a
-                href="https://calendly.com/apcpaus/free-consultation"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary btn-lg"
-              >
-                <i className="fa-regular fa-calendar-check"></i> Schedule Free Consultation
-              </a>
-              <a href="tel:+18609842150" className="btn btn-outline-red btn-lg">
-                <i className="fa-solid fa-phone"></i> Call or Text (860) 984-2150
-              </a>
-            </div>
           </div>
         </div>
       </section>
