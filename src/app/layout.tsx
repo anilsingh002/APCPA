@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import '@fontsource-variable/outfit';
 import '@fontsource-variable/inter';
-import TopBar from '@/components/TopBar';
 import Header from '@/components/Header';
 import FloatingCalendly from '@/components/FloatingCalendly';
 import Footer from '@/components/Footer';
@@ -159,7 +158,6 @@ export default function RootLayout({
         />
       </head>
       <body>
-        <TopBar />
         <Header />
         <main>{children}</main>
         <FloatingCalendly />

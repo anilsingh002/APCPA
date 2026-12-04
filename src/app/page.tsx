@@ -22,7 +22,7 @@ export default function HomePage() {
         <div className="container">
           <div className="hero-content">
             <div className="hero-tagline-badge">
-              <i className="fa-solid fa-certificate text-red"></i> Licensed Texas CPA • Nationwide Virtual Services
+              <i className="fa-solid fa-certificate text-red"></i> Licensed Texas CPA • Serving Client Nationwide from Tomball TX
             </div>
 
             <h1 className="hero-title">
@@ -35,27 +35,6 @@ export default function HomePage() {
               From complex business returns to proactive year-round tax planning and QuickBooks implementation, we
               deliver personalized financial guidance that saves you money and eliminates tax stress.
             </p>
-
-            <div className="hero-cta-group">
-              <a
-                href="https://calendly.com/apcpaus/free-consultation"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary btn-lg"
-              >
-                <i className="fa-regular fa-calendar-days"></i> Schedule A Free Consultation
-              </a>
-
-              <a href="tel:+18609842150" className="hero-phone-callout">
-                <div className="hero-phone-icon">
-                  <i className="fa-solid fa-phone"></i>
-                </div>
-                <div className="hero-phone-text">
-                  <span className="hero-phone-sub">Call or Text Anytime</span>
-                  <span className="hero-phone-num">(860) 984-2150</span>
-                </div>
-              </a>
-            </div>
 
             <div className="hero-trust-chips">
               <span className="trust-chip">
@@ -282,40 +261,6 @@ export default function HomePage() {
               <Link href="/services#business-formations" className="service-link">
                 Explore Business Setup <i className="fa-solid fa-chevron-right"></i>
               </Link>
-            </div>
-          </div>
-
-          {/* Quick Consultation Link Box */}
-          <div
-            style={{
-              marginTop: '3.5rem',
-              textAlign: 'center',
-              background: 'var(--bg-card)',
-              padding: '2.5rem',
-              borderRadius: 'var(--radius-lg)',
-              border: '2px solid var(--border-light)',
-              boxShadow: 'var(--shadow-md)',
-            }}
-          >
-            <h3 style={{ fontSize: '1.8rem', marginBottom: '0.75rem' }}>
-              Need personalized guidance on your taxes or accounting?
-            </h3>
-            <p style={{ marginBottom: '1.5rem', maxWidth: '680px', marginLeft: 'auto', marginRight: 'auto' }}>
-              Schedule a one-on-one virtual consultation directly with Abhishek Patel, CPA. We will review your current
-              situation and identify immediate tax-saving opportunities.
-            </p>
-            <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a
-                href="https://calendly.com/apcpaus/free-consultation"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary btn-lg"
-              >
-                <i className="fa-regular fa-calendar-check"></i> Schedule Free Consultation
-              </a>
-              <a href="tel:+18609842150" className="btn btn-outline-red btn-lg">
-                <i className="fa-solid fa-phone"></i> Call or Text (860) 984-2150
-              </a>
             </div>
           </div>
         </div>
