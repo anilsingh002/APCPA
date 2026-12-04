@@ -54,6 +54,7 @@ export default function AboutPage() {
         <div className="container">
           <div className="about-preview-grid" style={{ alignItems: 'flex-start' }}>
             <div>
+              <span className="section-eyebrow">Digital Business Card</span>
               <div className="about-image-wrapper">
                 <div className="about-image-accent"></div>
                 <img
