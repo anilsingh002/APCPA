@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import ContactForm from '@/components/ContactForm';
 
 export const metadata: Metadata = {
   title: 'Contact Us | Abhishek Patel, CPA, PLLC | Tomball, TX',
@@ -45,14 +44,16 @@ export default function ContactPage() {
       {/* Contact & Booking Section */}
       <section className="section">
         <div className="container">
-          <div className="contact-grid">
-            {/* Contact Information */}
-            <div className="contact-info-card">
+          {/* Contact Information */}
+          <div className="contact-info-card">
+            <div style={{ marginBottom: '2rem' }}>
               <span className="section-eyebrow">Get In Touch</span>
-              <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', marginBottom: '1.5rem' }}>
+              <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
                 Office &amp; Direct Contact
               </h2>
+            </div>
 
+            <div className="contact-details-grid">
               <div className="contact-detail-row">
                 <div className="contact-detail-icon">
                   <i className="fa-solid fa-phone"></i>
@@ -121,53 +122,37 @@ export default function ContactPage() {
                   </p>
                 </div>
               </div>
-
-              {/* Digital Card and Calendly Links */}
-              <div
-                style={{
-                  marginTop: '2rem',
-                  paddingTop: '2rem',
-                  borderTop: '1px solid var(--border-light)',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: '1rem',
-                }}
-              >
-                <a
-                  href="https://calendly.com/apcpaus/free-consultation"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary btn-lg"
-                  style={{ width: '100%' }}
-                >
-                  <i className="fa-regular fa-calendar-check"></i> Book Online Consultation (Calendly)
-                </a>
-
-                <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-                  <a
-                    href="https://poplme.co/hash/xGXzN12v/1/s"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn btn-outline-red"
-                    style={{ flex: 1, textAlign: 'center' }}
-                  >
-                    <i className="fa-solid fa-id-card"></i> Digital Business Card
-                  </a>
-                  <a
-                    href="https://www.linkedin.com/in/abhishek-patel-cpa-msat-81194823"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn btn-outline-red"
-                    style={{ flex: 1, textAlign: 'center' }}
-                  >
-                    <i className="fa-brands fa-linkedin"></i> LinkedIn
-                  </a>
-                </div>
-              </div>
             </div>
 
-            {/* Inquiry Form */}
-            <ContactForm variant="contact" />
+            {/* Digital Card and Calendly Links */}
+            <div className="contact-actions-row">
+              <a
+                href="https://calendly.com/apcpaus/free-consultation"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-primary btn-lg"
+              >
+                <i className="fa-regular fa-calendar-check"></i> Book Online Consultation (Calendly)
+              </a>
+
+              <a
+                href="https://poplme.co/hash/xGXzN12v/1/s"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline-red btn-lg"
+              >
+                <i className="fa-solid fa-id-card"></i> Digital Business Card
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/abhishek-patel-cpa-msat-81194823"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline-red btn-lg"
+              >
+                <i className="fa-brands fa-linkedin"></i> LinkedIn
+              </a>
+            </div>
           </div>
 
           {/* Google Map & Directions */}

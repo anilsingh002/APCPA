@@ -68,31 +68,7 @@ export default function AboutPage() {
                 />
               </div>
 
-              {/* Quick Contact Box below photo */}
-              <div
-                style={{
-                  marginTop: '3rem',
-                  background: 'var(--bg-alt)',
-                  padding: '2rem',
-                  borderRadius: 'var(--radius-lg)',
-                  border: '1px solid var(--border-light)',
-                }}
-              >
-                <h4 style={{ fontSize: '1.2rem', color: 'var(--secondary)', marginBottom: '1rem' }}>Direct Contact</h4>
-                <p style={{ fontSize: '1rem', marginBottom: '0.5rem' }}>
-                  <i className="fa-solid fa-phone text-red"></i> <strong>Call / Text:</strong>{' '}
-                  <a href="tel:+18609842150">(860) 984-2150</a>
-                </p>
-                <p style={{ fontSize: '1rem', marginBottom: '0.5rem' }}>
-                  <i className="fa-solid fa-envelope text-red"></i> <strong>Email:</strong>{' '}
-                  <a href="mailto:apatel@apcpa.us">apatel@apcpa.us</a>
-                </p>
-                <p style={{ fontSize: '1rem', marginBottom: 0 }}>
-                  <i className="fa-solid fa-location-dot text-red"></i> 13314 Columbia Key Dr, Tomball, TX 77377
-                </p>
-              </div>
-
-              {/* Abhishek Patel Portrait below Direct Contact */}
+              {/* Abhishek Patel Portrait */}
               <div style={{ marginTop: '2.5rem' }}>
                 <img
                   src="/assets/images/abhishek-patel-portrait.jpg"

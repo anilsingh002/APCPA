@@ -1152,11 +1152,33 @@ p {
   box-shadow: var(--shadow-lg);
 }
 
+.contact-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
 .contact-detail-row {
   display: flex;
   gap: 1.25rem;
-  margin-bottom: 2rem;
   align-items: flex-start;
+  background: var(--bg-alt);
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+}
+
+.contact-actions-row {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.contact-actions-row .btn {
+  flex: 1 1 220px;
 }
 
 .contact-detail-icon {
@@ -1465,6 +1487,9 @@ p {
   .contact-info-card,
   .form-card {
     padding: 1.75rem;
+  }
+  .contact-details-grid {
+    grid-template-columns: 1fr;
   }
   .service-detail-card,
   .tax-directory-box {
