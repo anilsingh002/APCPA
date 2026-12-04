@@ -52,25 +52,27 @@ export default function AboutPage() {
       {/* Bio Section */}
       <section className="section">
         <div className="container">
-          <div className="about-preview-grid" style={{ alignItems: 'flex-start' }}>
-            <div>
-              <span className="section-eyebrow">Digital Business Card</span>
-              <div className="about-image-wrapper">
-                <div className="about-image-accent"></div>
-                <img
-                  src="/assets/images/abhishek-patel.jpg"
-                  alt="Scan QR code for Abhishek Patel, CPA Digital Business Card"
-                  width={555}
-                  height={555}
-                  loading="lazy"
-                  decoding="async"
-                  className="about-photo"
-                  style={{ maxWidth: '100%' }}
-                />
+          <div className="about-preview-grid" style={{ alignItems: 'stretch' }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
+              <div>
+                <span className="section-eyebrow">Digital Business Card</span>
+                <div className="about-image-wrapper">
+                  <div className="about-image-accent"></div>
+                  <img
+                    src="/assets/images/abhishek-patel.jpg"
+                    alt="Scan QR code for Abhishek Patel, CPA Digital Business Card"
+                    width={555}
+                    height={555}
+                    loading="lazy"
+                    decoding="async"
+                    className="about-photo"
+                    style={{ maxWidth: '100%' }}
+                  />
+                </div>
               </div>
 
               {/* Abhishek Patel Portrait */}
-              <div style={{ marginTop: '2.5rem' }}>
+              <div style={{ marginTop: 'auto' }}>
                 <img
                   src="/assets/images/abhishek-patel-portrait.jpg"
                   alt="Abhishek Patel, CPA, Founder of Abhishek Patel, CPA, PLLC in Tomball, TX"
@@ -84,7 +86,7 @@ export default function AboutPage() {
               </div>
             </div>
 
-            <div>
+            <div style={{ display: 'flex', flexDirection: 'column' }}>
               <span className="section-eyebrow">Professional Biography</span>
               <h2 className="section-title">Serving With Integrity &amp; Excellence</h2>
 
@@ -124,83 +126,85 @@ export default function AboutPage() {
                 nationwide.
               </p>
 
-              <h3 style={{ fontSize: '1.4rem', color: 'var(--secondary)', marginBottom: '1rem' }}>
-                The Principles That Guide My Practice
-              </h3>
+              <div style={{ marginTop: 'auto' }}>
+                <h3 style={{ fontSize: '1.4rem', color: 'var(--secondary)', marginBottom: '1rem' }}>
+                  The Principles That Guide My Practice
+                </h3>
 
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '1rem' }}>
-                <div
-                  style={{
-                    display: 'flex',
-                    gap: '1rem',
-                    background: 'var(--bg-card)',
-                    padding: '1.25rem',
-                    borderRadius: 'var(--radius-md)',
-                    borderLeft: '4px solid var(--primary)',
-                    boxShadow: 'var(--shadow-sm)',
-                  }}
-                >
-                  <div style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>
-                    <i className="fa-solid fa-handshake"></i>
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '1rem' }}>
+                  <div
+                    style={{
+                      display: 'flex',
+                      gap: '1rem',
+                      background: 'var(--bg-card)',
+                      padding: '1.25rem',
+                      borderRadius: 'var(--radius-md)',
+                      borderLeft: '4px solid var(--primary)',
+                      boxShadow: 'var(--shadow-sm)',
+                    }}
+                  >
+                    <div style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>
+                      <i className="fa-solid fa-handshake"></i>
+                    </div>
+                    <div>
+                      <h4 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.25rem' }}>
+                        Uncompromising Integrity
+                      </h4>
+                      <p style={{ fontSize: '0.95rem', margin: 0 }}>
+                        We hold ourselves to the highest ethical and professional standards established by the Texas State
+                        Board of Public Accountancy and the AICPA.
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <h4 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.25rem' }}>
-                      Uncompromising Integrity
-                    </h4>
-                    <p style={{ fontSize: '0.95rem', margin: 0 }}>
-                      We hold ourselves to the highest ethical and professional standards established by the Texas State
-                      Board of Public Accountancy and the AICPA.
-                    </p>
-                  </div>
-                </div>
 
-                <div
-                  style={{
-                    display: 'flex',
-                    gap: '1rem',
-                    background: 'var(--bg-card)',
-                    padding: '1.25rem',
-                    borderRadius: 'var(--radius-md)',
-                    borderLeft: '4px solid var(--primary)',
-                    boxShadow: 'var(--shadow-sm)',
-                  }}
-                >
-                  <div style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>
-                    <i className="fa-solid fa-bullseye"></i>
+                  <div
+                    style={{
+                      display: 'flex',
+                      gap: '1rem',
+                      background: 'var(--bg-card)',
+                      padding: '1.25rem',
+                      borderRadius: 'var(--radius-md)',
+                      borderLeft: '4px solid var(--primary)',
+                      boxShadow: 'var(--shadow-sm)',
+                    }}
+                  >
+                    <div style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>
+                      <i className="fa-solid fa-bullseye"></i>
+                    </div>
+                    <div>
+                      <h4 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.25rem' }}>
+                        Excellence in Execution
+                      </h4>
+                      <p style={{ fontSize: '0.95rem', margin: 0 }}>
+                        Every tax calculation, schedule, and reconciliation is verified for accuracy so you can file with
+                        complete peace of mind.
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <h4 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.25rem' }}>
-                      Excellence in Execution
-                    </h4>
-                    <p style={{ fontSize: '0.95rem', margin: 0 }}>
-                      Every tax calculation, schedule, and reconciliation is verified for accuracy so you can file with
-                      complete peace of mind.
-                    </p>
-                  </div>
-                </div>
 
-                <div
-                  style={{
-                    display: 'flex',
-                    gap: '1rem',
-                    background: 'var(--bg-card)',
-                    padding: '1.25rem',
-                    borderRadius: 'var(--radius-md)',
-                    borderLeft: '4px solid var(--primary)',
-                    boxShadow: 'var(--shadow-sm)',
-                  }}
-                >
-                  <div style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>
-                    <i className="fa-solid fa-user-check"></i>
-                  </div>
-                  <div>
-                    <h4 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.25rem' }}>
-                      Direct, Responsive Communication
-                    </h4>
-                    <p style={{ fontSize: '0.95rem', margin: 0 }}>
-                      You have direct access to your CPA via call, text, email, or video meet. When you have an urgent
-                      question, you get a timely, authoritative answer.
-                    </p>
+                  <div
+                    style={{
+                      display: 'flex',
+                      gap: '1rem',
+                      background: 'var(--bg-card)',
+                      padding: '1.25rem',
+                      borderRadius: 'var(--radius-md)',
+                      borderLeft: '4px solid var(--primary)',
+                      boxShadow: 'var(--shadow-sm)',
+                    }}
+                  >
+                    <div style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>
+                      <i className="fa-solid fa-user-check"></i>
+                    </div>
+                    <div>
+                      <h4 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.25rem' }}>
+                        Direct, Responsive Communication
+                      </h4>
+                      <p style={{ fontSize: '0.95rem', margin: 0 }}>
+                        You have direct access to your CPA via call, text, email, or video meet. When you have an urgent
+                        question, you get a timely, authoritative answer.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>

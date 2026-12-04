@@ -93,18 +93,10 @@ export default function ContactPage() {
                     <br />
                     Tomball, TX 77377
                   </p>
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', marginTop: '0.25rem' }}>
+                  <div style={{ marginTop: '0.25rem' }}>
                     <small style={{ color: '#b91c1c', fontWeight: 700 }}>
                       * In-person meetings are by appointment only
                     </small>
-                    <a
-                      href="https://www.google.com/maps/dir/?api=1&destination=13314+Columbia+Key+Dr,+Tomball,+TX+77377"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      style={{ fontSize: '0.92rem', color: 'var(--primary)', fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}
-                    >
-                      <i className="fa-solid fa-diamond-turn-right"></i> Get Google Maps Directions
-                    </a>
                   </div>
                 </div>
               </div>
@@ -124,17 +116,8 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Digital Card and Calendly Links */}
+            {/* Digital Card and LinkedIn Links */}
             <div className="contact-actions-row">
-              <a
-                href="https://calendly.com/apcpaus/free-consultation"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary btn-lg"
-              >
-                <i className="fa-regular fa-calendar-check"></i> Book Online Consultation (Calendly)
-              </a>
-
               <a
                 href="https://poplme.co/hash/xGXzN12v/1/s"
                 target="_blank"
