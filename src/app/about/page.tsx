@@ -50,13 +50,7 @@ export default function AboutPage() {
     <>
       <JsonLd data={aboutJsonLd} />
       {/* Banner */}
-      <div
-        className="page-banner"
-        style={{
-          background:
-            "linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)), url('/assets/images/nature-scenery.jpg') center/cover no-repeat",
-        }}
-      >
+      <div className="page-banner page-banner--nature">
         <div className="container text-center">
           <span
             className="section-eyebrow"
@@ -81,31 +75,37 @@ export default function AboutPage() {
                 <span className="section-eyebrow">Digital Business Card</span>
                 <div className="about-image-wrapper">
                   <div className="about-image-accent"></div>
-                  <img
-                    src="/assets/images/abhishek-patel.jpg"
-                    alt="Scan QR code for Abhishek Patel, CPA Digital Business Card"
-                    width={555}
-                    height={555}
-                    loading="lazy"
-                    decoding="async"
-                    className="about-photo"
-                    style={{ maxWidth: '100%' }}
-                  />
+                  <picture>
+                    <source srcSet="/assets/images/abhishek-patel.webp" type="image/webp" />
+                    <img
+                      src="/assets/images/abhishek-patel.jpg"
+                      alt="Scan QR code for Abhishek Patel, CPA Digital Business Card"
+                      width={555}
+                      height={555}
+                      decoding="async"
+                      fetchPriority="high"
+                      className="about-photo"
+                      style={{ maxWidth: '100%' }}
+                    />
+                  </picture>
                 </div>
               </div>
 
               {/* Abhishek Patel Portrait */}
               <div style={{ marginTop: 'auto' }}>
-                <img
-                  src="/assets/images/abhishek-patel-portrait.jpg"
-                  alt="Abhishek Patel, CPA, Founder of Abhishek Patel, CPA, PLLC in Tomball, TX"
-                  width={678}
-                  height={842}
-                  loading="lazy"
-                  decoding="async"
-                  className="about-photo"
-                  style={{ maxWidth: '100%' }}
-                />
+                <picture>
+                  <source srcSet="/assets/images/abhishek-patel-portrait.webp" type="image/webp" />
+                  <img
+                    src="/assets/images/abhishek-patel-portrait.jpg"
+                    alt="Abhishek Patel, CPA, Founder of Abhishek Patel, CPA, PLLC in Tomball, TX"
+                    width={678}
+                    height={842}
+                    loading="lazy"
+                    decoding="async"
+                    className="about-photo"
+                    style={{ maxWidth: '100%' }}
+                  />
+                </picture>
               </div>
             </div>
 

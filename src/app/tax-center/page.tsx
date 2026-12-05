@@ -64,13 +64,7 @@ export default function TaxCenterPage() {
     <>
       <JsonLd data={taxCenterJsonLd} />
       {/* Banner */}
-      <div
-        className="page-banner"
-        style={{
-          background:
-            "linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)), url('/assets/images/banner-mountains.jpg') center/cover no-repeat",
-        }}
-      >
+      <div className="page-banner page-banner--mountains-deep">
         <div className="container text-center">
           <span
             className="section-eyebrow"

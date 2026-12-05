@@ -127,13 +127,7 @@ export default function TestimonialsPage() {
     <>
       <JsonLd data={testimonialsJsonLd} />
       {/* Page Banner */}
-      <div
-        className="page-banner"
-        style={{
-          background:
-            "linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)), url('/assets/images/banner-mountains.jpg') center/cover no-repeat",
-        }}
-      >
+      <div className="page-banner page-banner--mountains">
         <div className="container text-center">
           <span
             className="section-eyebrow"

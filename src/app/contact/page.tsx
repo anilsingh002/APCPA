@@ -41,13 +41,7 @@ export default function ContactPage() {
     <>
       <JsonLd data={contactJsonLd} />
       {/* Banner */}
-      <div
-        className="page-banner"
-        style={{
-          background:
-            "linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)), url('/assets/images/hero-nature.jpg') center/cover no-repeat",
-        }}
-      >
+      <div className="page-banner page-banner--hero">
         <div className="container text-center">
           <span
             className="section-eyebrow"
@@ -171,17 +165,7 @@ export default function ContactPage() {
               overflow: 'hidden',
             }}
           >
-            <div
-              style={{
-                padding: '1.75rem 2rem',
-                borderBottom: '1px solid var(--border-light)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                flexWrap: 'wrap',
-                gap: '1rem',
-              }}
-            >
+            <div className="contact-map-header">
               <div>
                 <span className="section-eyebrow" style={{ marginBottom: '0.35rem' }}>
                   Map &amp; Directions
@@ -202,7 +186,7 @@ export default function ContactPage() {
                 <i className="fa-solid fa-diamond-turn-right"></i> Get Directions on Google Maps
               </a>
             </div>
-            <div style={{ width: '100%', height: '380px' }}>
+            <div className="contact-map-frame">
               <iframe
                 title="Google Map and directions to Abhishek Patel, CPA, PLLC at 13314 Columbia Key Dr, Tomball, TX 77377"
                 src="https://maps.google.com/maps?q=13314+Columbia+Key+Dr,+Tomball,+TX+77377&t=&z=14&ie=UTF8&iwloc=&output=embed"

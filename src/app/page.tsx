@@ -64,6 +64,22 @@ const homeJsonLd = {
 export default function HomePage() {
   return (
     <>
+      <link
+        rel="preload"
+        as="image"
+        href="/assets/images/hero-nature.webp"
+        type="image/webp"
+        media="(min-width: 769px)"
+        fetchPriority="high"
+      />
+      <link
+        rel="preload"
+        as="image"
+        href="/assets/images/hero-nature-mobile.webp"
+        type="image/webp"
+        media="(max-width: 768px)"
+        fetchPriority="high"
+      />
       <JsonLd data={homeJsonLd} />
       {/* =================================================================
            HERO BANNER - THE BIG PICTURE

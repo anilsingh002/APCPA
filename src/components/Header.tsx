@@ -54,15 +54,18 @@ export default function Header() {
     <header className={`main-header${scrolled ? ' scrolled' : ''}`}>
       <div className="header-container">
         <Link href="/" className="brand-wrapper" title="Abhishek Patel, CPA, PLLC">
-          <img
-            src="/assets/images/logo.png"
-            alt="Abhishek Patel, CPA, PLLC Logo"
-            width={384}
-            height={384}
-            decoding="async"
-            fetchPriority="high"
-            className="brand-logo"
-          />
+          <picture>
+            <source srcSet="/assets/images/logo-header.webp" type="image/webp" />
+            <img
+              src="/assets/images/logo.png"
+              alt="Abhishek Patel, CPA, PLLC Logo"
+              width={384}
+              height={384}
+              decoding="async"
+              fetchPriority="high"
+              className="brand-logo"
+            />
+          </picture>
           <div className="brand-text-singleline">
             <span className="brand-title">
               Abhishek Patel, <span className="accent-patel">CPA</span>, PLLC

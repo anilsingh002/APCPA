@@ -67,6 +67,7 @@ html {
   scroll-behavior: smooth;
   font-size: 16px;
   color-scheme: light;
+  overflow-x: clip;
 }
 
 body {
@@ -76,7 +77,7 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img {
@@ -431,6 +432,11 @@ p {
   font-size: 1.6rem;
   color: var(--text-main);
   cursor: pointer;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
 }
 
 /* ===================================================================
@@ -443,13 +449,28 @@ p {
   min-height: 85vh;
   display: flex;
   align-items: center;
-  background: linear-gradient(
+  background-color: var(--secondary);
+  background-image: linear-gradient(
       to right,
       rgba(15, 23, 42, 0.85) 0%,
       rgba(15, 23, 42, 0.58) 52%,
       rgba(15, 23, 42, 0.18) 100%
     ),
-    url('/assets/images/hero-nature.jpg') center/cover no-repeat fixed;
+    url('/assets/images/hero-nature.jpg');
+  background-image: linear-gradient(
+      to right,
+      rgba(15, 23, 42, 0.85) 0%,
+      rgba(15, 23, 42, 0.58) 52%,
+      rgba(15, 23, 42, 0.18) 100%
+    ),
+    image-set(
+      url('/assets/images/hero-nature.webp') type('image/webp'),
+      url('/assets/images/hero-nature.jpg') type('image/jpeg')
+    );
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   color: #ffffff;
   padding: 5rem 0;
 }
@@ -662,6 +683,7 @@ p {
   display: flex;
   align-items: center;
   gap: 1rem;
+  flex-wrap: wrap;
 }
 
 .deadline-badge {
@@ -688,6 +710,7 @@ p {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  flex-wrap: wrap;
 }
 
 .countdown-box {
@@ -809,6 +832,50 @@ p {
 .page-banner {
   padding: 4.5rem 0;
   color: #ffffff;
+  background-color: var(--secondary);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.page-banner--mountains {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
+    url('/assets/images/banner-mountains.jpg');
+  background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
+    image-set(
+      url('/assets/images/banner-mountains.webp') type('image/webp'),
+      url('/assets/images/banner-mountains.jpg') type('image/jpeg')
+    );
+}
+
+.page-banner--mountains-deep {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
+    url('/assets/images/banner-mountains.jpg');
+  background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
+    image-set(
+      url('/assets/images/banner-mountains.webp') type('image/webp'),
+      url('/assets/images/banner-mountains.jpg') type('image/jpeg')
+    );
+}
+
+.page-banner--nature {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
+    url('/assets/images/nature-scenery.jpg');
+  background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
+    image-set(
+      url('/assets/images/nature-scenery.webp') type('image/webp'),
+      url('/assets/images/nature-scenery.jpg') type('image/jpeg')
+    );
+}
+
+.page-banner--hero {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
+    url('/assets/images/hero-nature.jpg');
+  background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
+    image-set(
+      url('/assets/images/hero-nature.webp') type('image/webp'),
+      url('/assets/images/hero-nature.jpg') type('image/jpeg')
+    );
 }
 
 .page-banner-title {
@@ -1194,6 +1261,11 @@ p {
   flex-shrink: 0;
 }
 
+.contact-detail-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .contact-detail-body h4 {
   font-size: 1.1rem;
   font-weight: 700;
@@ -1209,6 +1281,21 @@ p {
 
 .contact-detail-body a:hover {
   color: var(--primary);
+}
+
+.contact-map-header {
+  padding: 1.75rem 2rem;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.contact-map-frame {
+  width: 100%;
+  height: 380px;
 }
 
 /* Form Styling */
@@ -1407,24 +1494,28 @@ p {
 
 @media (max-width: 1024px) {
   .mobile-toggle {
-    display: block;
+    display: inline-flex;
   }
   
   .nav-menu {
     position: fixed;
-    top: 84px;
+    top: 100%;
     left: 0;
     width: 100%;
     background: var(--bg-alt);
     flex-direction: column;
-    padding: 2rem 1.5rem;
-    gap: 1.25rem;
+    padding: 1.5rem 1.5rem 2rem;
+    gap: 0.75rem;
     border-bottom: 2px solid var(--border-light);
     box-shadow: var(--shadow-xl);
     transform: translateY(-120%);
     opacity: 0;
     pointer-events: none;
     transition: var(--transition);
+  }
+
+  .nav-menu .nav-link {
+    padding: 0.5rem 0.75rem;
   }
   
   .nav-menu.open {
@@ -1466,8 +1557,54 @@ p {
 }
 
 @media (max-width: 768px) {
+  .hero-banner {
+    background-image: linear-gradient(
+        to right,
+        rgba(15, 23, 42, 0.85) 0%,
+        rgba(15, 23, 42, 0.58) 52%,
+        rgba(15, 23, 42, 0.18) 100%
+      ),
+      image-set(
+        url('/assets/images/hero-nature-mobile.webp') type('image/webp'),
+        url('/assets/images/hero-nature.jpg') type('image/jpeg')
+      );
+  }
+  .page-banner--mountains {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
+      image-set(
+        url('/assets/images/banner-mountains-mobile.webp') type('image/webp'),
+        url('/assets/images/banner-mountains.jpg') type('image/jpeg')
+      );
+  }
+  .page-banner--mountains-deep {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
+      image-set(
+        url('/assets/images/banner-mountains-mobile.webp') type('image/webp'),
+        url('/assets/images/banner-mountains.jpg') type('image/jpeg')
+      );
+  }
+  .page-banner--nature {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
+      image-set(
+        url('/assets/images/nature-scenery-mobile.webp') type('image/webp'),
+        url('/assets/images/nature-scenery.jpg') type('image/jpeg')
+      );
+  }
+  .page-banner--hero {
+    background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
+      image-set(
+        url('/assets/images/hero-nature-mobile.webp') type('image/webp'),
+        url('/assets/images/hero-nature.jpg') type('image/jpeg')
+      );
+  }
+  .dynamic-text-wrapper {
+    min-height: 4.5rem;
+  }
   .section {
     padding: 3.75rem 0;
+  }
+  .site-footer {
+    padding-bottom: 4.75rem;
   }
   .section-header {
     margin-bottom: 2.25rem;
@@ -1532,6 +1669,49 @@ p {
   .btn {
     white-space: normal;
   }
+
+  .hero-banner {
+    padding: 2.75rem 0;
+  }
+
+  .hero-tagline-badge {
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    padding: 0.35rem 0.85rem;
+  }
+
+  .hero-title {
+    font-size: 1.95rem;
+  }
+
+  .dynamic-text-wrapper {
+    font-size: 1.35rem;
+    min-height: 4.2rem;
+  }
+
+  .service-filter-btn {
+    padding: 0.55rem 0.9rem;
+    font-size: 0.88rem;
+  }
+
+  .contact-detail-row {
+    padding: 1.15rem;
+    gap: 0.9rem;
+  }
+
+  .contact-detail-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 1.15rem;
+  }
+
+  .contact-map-header {
+    padding: 1.25rem;
+  }
+
+  .contact-map-frame {
+    height: 300px;
+  }
   
   .brand-title {
     font-size: 0.95rem;
@@ -1566,16 +1746,42 @@ p {
     padding: 0.65rem 0.9rem;
     gap: 0.5rem;
   }
+  .brand-wrapper {
+    gap: 0.5rem;
+    min-width: 0;
+  }
   .brand-logo {
     height: 44px;
   }
   .brand-title {
-    font-size: 0.88rem;
+    font-size: 0.82rem;
   }
   .brand-tagline {
     display: none;
   }
   .header-actions {
-    gap: 0.6rem;
+    gap: 0.5rem;
+  }
+  .btn-client-login {
+    padding: 0.42rem 0.65rem;
+    font-size: 0.8rem;
+  }
+  .btn-floating-calendly {
+    max-width: calc(100vw - 2rem);
+    padding: 0.6rem 0.9rem;
+    font-size: 0.84rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn-floating-calendly,
+  .typing-cursor {
+    animation: none;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
   }
 }
