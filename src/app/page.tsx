@@ -1,20 +1,70 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import TypingText from '@/components/TypingText';
 import TaxCountdown from '@/components/TaxCountdown';
+import JsonLd from '@/components/JsonLd';
+import {
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  buildPageMetadata,
+  ORGANIZATION_ID,
+  SITE_URL,
+  WEBSITE_ID,
+} from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'Abhishek Patel, CPA, PLLC | Tax Preparation, Accounting & QuickBooks Services | Tomball, TX',
   description:
     'Abhishek Patel, CPA, PLLC provides expert individual and business tax preparation, QuickBooks setup, bookkeeping, payroll, and IRS representation nationwide from Tomball, TX.',
-  alternates: {
-    canonical: '/',
-  },
+  path: '/',
+});
+
+const homeJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${SITE_URL}/#webpage`,
+      url: SITE_URL,
+      name: 'Abhishek Patel, CPA, PLLC | Tax Preparation, Accounting & QuickBooks Services | Tomball, TX',
+      isPartOf: { '@id': WEBSITE_ID },
+      about: { '@id': ORGANIZATION_ID },
+      inLanguage: 'en-US',
+    },
+    buildBreadcrumbJsonLd([{ name: 'Home', path: '/' }]),
+    buildFaqJsonLd('/', [
+      {
+        question: 'What tax and accounting services does Abhishek Patel, CPA, PLLC provide?',
+        answer:
+          'Abhishek Patel, CPA, PLLC provides federal and multi-state tax preparation and planning (Forms 1040, Schedule C, 1065, 1120-S, 1120, 1041, 706, 990, and 709), QuickBooks Online and Desktop implementation, monthly and quarterly bookkeeping, payroll processing and filings (Forms 941 and 940), IRS audit representation, and LLC/S-Corp/C-Corp business formation.',
+      },
+      {
+        question: 'Where is Abhishek Patel, CPA, PLLC located and which areas do you serve?',
+        answer:
+          'The firm is located at 13314 Columbia Key Dr, Tomball, TX 77377 (in-person meetings by appointment) and serves Greater Houston communities including Tomball, The Woodlands, Spring, Cypress, Magnolia, Pinehurst, Katy, Waller, and Hockley, as well as clients across Texas, California, Washington, Oregon, Arizona, and all 50 US states virtually.',
+      },
+      {
+        question: 'Can Abhishek Patel, CPA represent clients before the IRS?',
+        answer:
+          'Yes. As a licensed Texas Certified Public Accountant (CPA), Abhishek Patel holds unrestricted representation rights before the IRS for audit defense, IRS notice and letter resolution, penalty abatement requests, back tax filings, and installment agreements.',
+      },
+      {
+        question: 'What are Abhishek Patel’s CPA credentials and experience?',
+        answer:
+          'Abhishek Patel is a licensed Texas CPA with over 12 years of experience in financial accounting, corporate analysis, multi-state tax planning, and QuickBooks implementation. He holds a Master’s in Accounting & Taxation (MSAT) from the University of Hartford and a Bachelor’s in Accounting from Eastern Connecticut State University.',
+      },
+      {
+        question: 'How do I contact or schedule a consultation with Abhishek Patel, CPA?',
+        answer:
+          'You can call or text (860) 984-2150, email apatel@apcpa.us, or schedule a free consultation online via Calendly. Business hours are Monday through Friday 9:00 AM–5:00 PM and Saturday through Sunday 10:00 AM–6:00 PM.',
+      },
+    ]),
+  ],
 };
 
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={homeJsonLd} />
       {/* =================================================================
            HERO BANNER - THE BIG PICTURE
            ================================================================= */}

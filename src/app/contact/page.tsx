@@ -1,23 +1,45 @@
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  ORGANIZATION_ID,
+  SITE_URL,
+  WEBSITE_ID,
+} from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'Contact Us | Abhishek Patel, CPA, PLLC | Tomball, TX',
   description:
     'Contact Abhishek Patel, CPA. Call or Text (860) 984-2150, email apatel@apcpa.us, or visit 13314 Columbia Key Dr, Tomball, TX 77377. Schedule a free consultation today.',
-  alternates: {
-    canonical: '/contact',
-  },
-  openGraph: {
-    title: 'Contact Abhishek Patel, CPA, PLLC',
-    description:
-      'Call or text (860) 984-2150, email apatel@apcpa.us, or schedule a free consultation online.',
-    url: '/contact',
-  },
+  path: '/contact',
+  ogTitle: 'Contact Abhishek Patel, CPA, PLLC',
+  ogDescription:
+    'Call or text (860) 984-2150, email apatel@apcpa.us, or schedule a free consultation online.',
+});
+
+const contactJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ContactPage',
+      '@id': `${SITE_URL}/contact/#webpage`,
+      url: `${SITE_URL}/contact`,
+      name: 'Contact Abhishek Patel, CPA | Abhishek Patel, CPA, PLLC',
+      isPartOf: { '@id': WEBSITE_ID },
+      mainEntity: { '@id': ORGANIZATION_ID },
+      inLanguage: 'en-US',
+    },
+    buildBreadcrumbJsonLd([
+      { name: 'Home', path: '/' },
+      { name: 'Contact', path: '/contact' },
+    ]),
+  ],
 };
 
 export default function ContactPage() {
   return (
     <>
+      <JsonLd data={contactJsonLd} />
       {/* Banner */}
       <div
         className="page-banner"

@@ -1,42 +1,41 @@
 import type { MetadataRoute } from 'next';
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://apcpa.us';
+import { SITE_URL } from '@/lib/seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   return [
     {
-      url: siteUrl,
+      url: SITE_URL,
       lastModified,
       changeFrequency: 'weekly',
       priority: 1,
     },
     {
-      url: `${siteUrl}/services`,
+      url: `${SITE_URL}/services`,
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/tax-center`,
+      url: `${SITE_URL}/tax-center`,
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.85,
     },
     {
-      url: `${siteUrl}/about`,
+      url: `${SITE_URL}/about`,
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/contact`,
+      url: `${SITE_URL}/contact`,
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.85,
     },
     {
-      url: `${siteUrl}/testimonials`,
+      url: `${SITE_URL}/testimonials`,
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.8,

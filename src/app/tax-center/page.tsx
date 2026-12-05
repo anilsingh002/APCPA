@@ -1,23 +1,68 @@
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import {
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  buildPageMetadata,
+  ORGANIZATION_ID,
+  SITE_URL,
+  WEBSITE_ID,
+} from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'Tax Center & Deadlines | Abhishek Patel, CPA, PLLC',
   description:
     'Important IRS tax filing deadlines, tax calendar, IRS forms guide (Forms 1040, 1065, 1120, 1120-S, 1041), and taxpayer resources from Abhishek Patel, CPA.',
-  alternates: {
-    canonical: '/tax-center',
-  },
-  openGraph: {
-    title: 'Tax Center & IRS Deadlines | Abhishek Patel, CPA, PLLC',
-    description:
-      'Critical IRS filing and extension dates, tax forms guide, and official IRS & Texas Comptroller links.',
-    url: '/tax-center',
-  },
+  path: '/tax-center',
+  ogTitle: 'Tax Center & IRS Deadlines | Abhishek Patel, CPA, PLLC',
+  ogDescription:
+    'Critical IRS filing and extension dates, tax forms guide, and official IRS & Texas Comptroller links.',
+});
+
+const taxCenterJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${SITE_URL}/tax-center/#webpage`,
+      url: `${SITE_URL}/tax-center`,
+      name: 'Tax Deadlines & Client Resources | Abhishek Patel, CPA, PLLC',
+      isPartOf: { '@id': WEBSITE_ID },
+      about: { '@id': ORGANIZATION_ID },
+      inLanguage: 'en-US',
+    },
+    buildBreadcrumbJsonLd([
+      { name: 'Home', path: '/' },
+      { name: 'Tax Center', path: '/tax-center' },
+    ]),
+    buildFaqJsonLd('/tax-center', [
+      {
+        question: 'When are Partnerships (Form 1065) and S-Corporations (Form 1120-S) due?',
+        answer:
+          'Calendar-year Partnerships (IRS Form 1065) and S-Corporations (IRS Form 1120-S) are due March 15, with an extended filing deadline of September 15.',
+      },
+      {
+        question: 'When are Individual (Form 1040), Schedule C, Trust (Form 1041), and C-Corporation (Form 1120) tax returns due?',
+        answer:
+          'Individual tax returns (Form 1040), Schedule C sole proprietorships, Estates and Trusts (Form 1041), C-Corporations (Form 1120), and Gift Tax returns (Form 709) are due April 15. With a timely extension, Forms 1040, Schedule C, 1120, and 709 are due October 15, and Form 1041 is due September 30.',
+      },
+      {
+        question: 'When are IRS Form 706 (Estate Tax) and Form 990 (Non-Profit) due?',
+        answer:
+          'IRS Form 706 (Estate Tax) is due 9 months after the date of death with a 6-month extension available. IRS Form 990 (Non-Profit) is due on the 15th day of the 5th month after the organization’s tax year-end with a 6-month extension available.',
+      },
+      {
+        question: 'Where can I check my IRS tax refund status or pay federal taxes online?',
+        answer:
+          'You can check your federal refund status via the official IRS Where’s My Refund tracker at irs.gov/refunds, make federal payments through IRS Direct Pay at irs.gov/payments, and manage Texas franchise and sales taxes at comptroller.texas.gov.',
+      },
+    ]),
+  ],
 };
 
 export default function TaxCenterPage() {
   return (
     <>
+      <JsonLd data={taxCenterJsonLd} />
       {/* Banner */}
       <div
         className="page-banner"

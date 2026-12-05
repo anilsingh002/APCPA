@@ -1,31 +1,54 @@
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  ORGANIZATION_ID,
+  PERSON_ID,
+  SITE_URL,
+  WEBSITE_ID,
+} from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'About Me | Abhishek Patel, CPA, PLLC | Certified Public Accountant',
   description:
     "Meet Abhishek Patel, CPA. Licensed Texas CPA with over 12 years experience, Master's in Accounting & Taxation (MSAT), specializing in tax, QuickBooks, and business advisory.",
-  alternates: {
-    canonical: '/about',
+  path: '/about',
+  ogTitle: 'About Abhishek Patel, CPA | Abhishek Patel, CPA, PLLC',
+  ogDescription:
+    'Licensed Texas CPA (MSAT, University of Hartford) with 12+ years of experience serving clients in Tomball, TX and nationwide.',
+  ogType: 'profile',
+  image: {
+    url: '/assets/images/abhishek-patel-portrait.jpg',
+    width: 678,
+    height: 842,
+    alt: 'Abhishek Patel, CPA, Founder of Abhishek Patel, CPA, PLLC',
   },
-  openGraph: {
-    title: 'About Abhishek Patel, CPA | Abhishek Patel, CPA, PLLC',
-    description:
-      'Licensed Texas CPA (MSAT, University of Hartford) with 12+ years of experience serving clients in Tomball, TX and nationwide.',
-    url: '/about',
-    images: [
-      {
-        url: '/assets/images/abhishek-patel-portrait.jpg',
-        width: 678,
-        height: 842,
-        alt: 'Abhishek Patel, CPA, Founder of Abhishek Patel, CPA, PLLC',
-      },
-    ],
-  },
+});
+
+const aboutJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ProfilePage',
+      '@id': `${SITE_URL}/about/#webpage`,
+      url: `${SITE_URL}/about`,
+      name: 'About Abhishek Patel, CPA | Abhishek Patel, CPA, PLLC',
+      isPartOf: { '@id': WEBSITE_ID },
+      mainEntity: { '@id': PERSON_ID },
+      about: { '@id': ORGANIZATION_ID },
+      inLanguage: 'en-US',
+    },
+    buildBreadcrumbJsonLd([
+      { name: 'Home', path: '/' },
+      { name: 'About Me', path: '/about' },
+    ]),
+  ],
 };
 
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={aboutJsonLd} />
       {/* Banner */}
       <div
         className="page-banner"

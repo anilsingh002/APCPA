@@ -1,19 +1,21 @@
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  ORGANIZATION_ID,
+  SITE_URL,
+  WEBSITE_ID,
+} from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: 'Client Testimonials | Abhishek Patel, CPA, PLLC',
   description:
     'Read verified client testimonials and reviews for Abhishek Patel, CPA, PLLC from business owners and individuals across Texas, Oregon, Washington, and nationwide.',
-  alternates: {
-    canonical: '/testimonials',
-  },
-  openGraph: {
-    title: 'Client Testimonials | Abhishek Patel, CPA, PLLC',
-    description:
-      'Verified client reviews for Abhishek Patel, CPA, PLLC from small businesses and individuals nationwide.',
-    url: '/testimonials',
-  },
-};
+  path: '/testimonials',
+  ogTitle: 'Client Testimonials | Abhishek Patel, CPA, PLLC',
+  ogDescription:
+    'Verified client reviews for Abhishek Patel, CPA, PLLC from small businesses and individuals nationwide.',
+});
 
 interface Testimonial {
   name: string;
@@ -86,9 +88,44 @@ const TESTIMONIALS: Testimonial[] = [
   },
 ];
 
+const testimonialsJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${SITE_URL}/testimonials/#webpage`,
+      url: `${SITE_URL}/testimonials`,
+      name: 'Client Testimonials | Abhishek Patel, CPA, PLLC',
+      isPartOf: { '@id': WEBSITE_ID },
+      about: { '@id': ORGANIZATION_ID },
+      inLanguage: 'en-US',
+    },
+    buildBreadcrumbJsonLd([
+      { name: 'Home', path: '/' },
+      { name: 'Testimonials', path: '/testimonials' },
+    ]),
+    ...TESTIMONIALS.map((item, idx) => ({
+      '@type': 'Review',
+      '@id': `${SITE_URL}/testimonials/#review-${idx + 1}`,
+      itemReviewed: { '@id': ORGANIZATION_ID },
+      author: {
+        '@type': 'Person',
+        name: item.name,
+      },
+      reviewRating: {
+        '@type': 'Rating',
+        ratingValue: 5,
+        bestRating: 5,
+      },
+      reviewBody: item.paragraphs.join(' '),
+    })),
+  ],
+};
+
 export default function TestimonialsPage() {
   return (
     <>
+      <JsonLd data={testimonialsJsonLd} />
       {/* Page Banner */}
       <div
         className="page-banner"

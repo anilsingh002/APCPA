@@ -17,6 +17,19 @@ const nextConfig = {
         ],
       },
       {
+        source: '/llms(-full)?\\.txt',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=3600, stale-while-revalidate=86400',
+          },
+          {
+            key: 'Content-Type',
+            value: 'text/plain; charset=utf-8',
+          },
+        ],
+      },
+      {
         source: '/:path*',
         headers: [
           {
@@ -81,6 +94,11 @@ const nextConfig = {
       {
         source: '/contact.html',
         destination: '/contact',
+        permanent: true,
+      },
+      {
+        source: '/testimonials.html',
+        destination: '/testimonials',
         permanent: true,
       },
     ];
