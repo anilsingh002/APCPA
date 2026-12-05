@@ -12,6 +12,13 @@ export const metadata = buildPageMetadata({
   description:
     'Contact Abhishek Patel, CPA. Call or Text (860) 984-2150, email apatel@apcpa.us, or visit 13314 Columbia Key Dr, Tomball, TX 77377. Schedule a free consultation today.',
   path: '/contact',
+  keywords: [
+    'Contact Abhishek Patel CPA',
+    'Tomball TX CPA Office',
+    '860-984-2150 CPA',
+    'apatel@apcpa.us',
+    'CPA Near The Woodlands Cypress Spring',
+  ],
   ogTitle: 'Contact Abhishek Patel, CPA, PLLC',
   ogDescription:
     'Call or text (860) 984-2150, email apatel@apcpa.us, or schedule a free consultation online.',
@@ -75,7 +82,7 @@ export default function ContactPage() {
                   <i className="fa-solid fa-phone"></i>
                 </div>
                 <div className="contact-detail-body">
-                  <h4>Phone (Call or Text)</h4>
+                  <h3>Phone (Call or Text)</h3>
                   <p>
                     <a href="tel:+18609842150" style={{ fontSize: '1.35rem', color: 'var(--primary)' }}>
                       (860) 984-2150
@@ -90,7 +97,7 @@ export default function ContactPage() {
                   <i className="fa-solid fa-envelope"></i>
                 </div>
                 <div className="contact-detail-body">
-                  <h4>Email Address</h4>
+                  <h3>Email Address</h3>
                   <p>
                     <a href="mailto:apatel@apcpa.us">apatel@apcpa.us</a>
                   </p>
@@ -103,7 +110,7 @@ export default function ContactPage() {
                   <i className="fa-solid fa-location-dot"></i>
                 </div>
                 <div className="contact-detail-body">
-                  <h4>Office Address</h4>
+                  <h3>Office Address</h3>
                   <p>
                     13314 Columbia Key Dr
                     <br />
@@ -122,7 +129,7 @@ export default function ContactPage() {
                   <i className="fa-solid fa-clock"></i>
                 </div>
                 <div className="contact-detail-body">
-                  <h4>Business Hours</h4>
+                  <h3>Business Hours</h3>
                   <p style={{ fontSize: '1.05rem', fontWeight: 600 }}>
                     Monday – Friday: 9:00 AM – 5:00 PM
                     <br />

@@ -17,6 +17,15 @@ const nextConfig = {
         ],
       },
       {
+        source: '/(favicon|apple-icon)\\.png',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=2592000, stale-while-revalidate=31536000',
+          },
+        ],
+      },
+      {
         source: '/llms(-full)?\\.txt',
         headers: [
           {
@@ -99,6 +108,16 @@ const nextConfig = {
       {
         source: '/testimonials.html',
         destination: '/testimonials',
+        permanent: true,
+      },
+      {
+        source: '/home',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/about-me',
+        destination: '/about',
         permanent: true,
       },
     ];

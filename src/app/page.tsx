@@ -12,10 +12,18 @@ import {
 } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Abhishek Patel, CPA, PLLC | Tax Preparation, Accounting & QuickBooks Services | Tomball, TX',
+  title: 'Abhishek Patel, CPA, PLLC | CPA, Tax & QuickBooks | Tomball, TX',
   description:
-    'Abhishek Patel, CPA, PLLC provides expert individual and business tax preparation, QuickBooks setup, bookkeeping, payroll, and IRS representation nationwide from Tomball, TX.',
+    'Licensed Texas CPA in Tomball, TX providing individual & business tax preparation, QuickBooks setup, bookkeeping, payroll, and IRS representation nationwide.',
   path: '/',
+  keywords: [
+    'CPA Tomball TX',
+    'Abhishek Patel CPA',
+    'Tax Preparation Tomball TX',
+    'QuickBooks Setup Specialist',
+    'Small Business CPA Houston',
+    'IRS Representation CPA',
+  ],
 });
 
 const homeJsonLd = {

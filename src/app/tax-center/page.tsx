@@ -13,6 +13,15 @@ export const metadata = buildPageMetadata({
   description:
     'Important IRS tax filing deadlines, tax calendar, IRS forms guide (Forms 1040, 1065, 1120, 1120-S, 1041), and taxpayer resources from Abhishek Patel, CPA.',
   path: '/tax-center',
+  keywords: [
+    'IRS Tax Deadlines',
+    'March 15 S-Corp Deadline',
+    'April 15 Form 1040 Deadline',
+    'Tax Extension Dates September 15 October 15',
+    'IRS Forms Guide',
+    'Texas Comptroller Portal',
+    'IRS Direct Pay',
+  ],
   ogTitle: 'Tax Center & IRS Deadlines | Abhishek Patel, CPA, PLLC',
   ogDescription:
     'Critical IRS filing and extension dates, tax forms guide, and official IRS & Texas Comptroller links.',
@@ -275,6 +284,7 @@ export default function TaxCenterPage() {
 
             <div style={{ overflowX: 'auto' }}>
               <table
+                aria-label="IRS Tax Forms, Standard Filing Due Dates, and Extended Dates"
                 style={{
                   width: '100%',
                   borderCollapse: 'collapse',
@@ -287,10 +297,10 @@ export default function TaxCenterPage() {
               >
                 <thead>
                   <tr style={{ background: 'var(--secondary)', color: '#ffffff' }}>
-                    <th style={{ padding: '1rem 1.25rem' }}>IRS Form</th>
-                    <th style={{ padding: '1rem 1.25rem' }}>Entity / Purpose</th>
-                    <th style={{ padding: '1rem 1.25rem' }}>Standard Due Date</th>
-                    <th style={{ padding: '1rem 1.25rem' }}>Extended Date</th>
+                    <th scope="col" style={{ padding: '1rem 1.25rem' }}>IRS Form</th>
+                    <th scope="col" style={{ padding: '1rem 1.25rem' }}>Entity / Purpose</th>
+                    <th scope="col" style={{ padding: '1rem 1.25rem' }}>Standard Due Date</th>
+                    <th scope="col" style={{ padding: '1rem 1.25rem' }}>Extended Date</th>
                   </tr>
                 </thead>
                 <tbody>

@@ -8,7 +8,7 @@ export default function FloatingCalendly() {
         className="btn-floating-calendly"
         title="Schedule A Free Consultation"
       >
-        <i className="fa-regular fa-calendar-check" style={{ fontSize: '1.25rem' }}></i>
+        <i className="fa-regular fa-calendar-check" aria-hidden="true" style={{ fontSize: '1.25rem' }}></i>
         <span>Schedule Free Consultation</span>
       </a>
     </div>

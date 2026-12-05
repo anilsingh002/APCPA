@@ -11,8 +11,16 @@ import {
 export const metadata = buildPageMetadata({
   title: 'About Me | Abhishek Patel, CPA, PLLC | Certified Public Accountant',
   description:
-    "Meet Abhishek Patel, CPA. Licensed Texas CPA with over 12 years experience, Master's in Accounting & Taxation (MSAT), specializing in tax, QuickBooks, and business advisory.",
+    'Meet Abhishek Patel, CPA, MSAT — licensed Texas CPA with 12+ years of experience in tax planning, QuickBooks implementation, and business advisory in Tomball, TX.',
   path: '/about',
+  keywords: [
+    'Abhishek Patel CPA',
+    'Abhishek Patel MSAT',
+    'Tomball TX CPA',
+    'Texas Certified Public Accountant',
+    'University of Hartford MSAT',
+    'Greater Houston CPA',
+  ],
   ogTitle: 'About Abhishek Patel, CPA | Abhishek Patel, CPA, PLLC',
   ogDescription:
     'Licensed Texas CPA (MSAT, University of Hartford) with 12+ years of experience serving clients in Tomball, TX and nationwide.',

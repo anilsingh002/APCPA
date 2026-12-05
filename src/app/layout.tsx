@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'Abhishek Patel, CPA, PLLC provides expert tax preparation (Forms 1040, 1065, 1120, 1120-S), IRS representation, QuickBooks setup, payroll, and accounting services nationwide from Tomball, TX.',
+    'Licensed Texas CPA in Tomball, TX providing individual & business tax preparation, QuickBooks setup, bookkeeping, payroll, and IRS representation nationwide.',
   keywords: [
     'Abhishek Patel CPA',
     'APCPA',
@@ -64,8 +64,11 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: '/assets/images/logo.png',
-    apple: '/assets/images/logo.png',
+    icon: [
+      { url: '/favicon.png', sizes: '64x64', type: 'image/png' },
+      { url: '/assets/images/logo.png', sizes: '384x384', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
   },
   openGraph: {
     type: 'website',
@@ -288,7 +291,7 @@ export default function RootLayout({
       </head>
       <body>
         <Header />
-        <main>{children}</main>
+        <main id="main-content">{children}</main>
         <FloatingCalendly />
         <Footer />
       </body>

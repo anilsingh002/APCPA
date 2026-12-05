@@ -12,6 +12,12 @@ export const metadata = buildPageMetadata({
   description:
     'Read verified client testimonials and reviews for Abhishek Patel, CPA, PLLC from business owners and individuals across Texas, Oregon, Washington, and nationwide.',
   path: '/testimonials',
+  keywords: [
+    'Abhishek Patel CPA Reviews',
+    'APCPA Client Testimonials',
+    'Tomball TX CPA Reviews',
+    'Small Business Accountant Reviews Texas Oregon Washington',
+  ],
   ogTitle: 'Client Testimonials | Abhishek Patel, CPA, PLLC',
   ogDescription:
     'Verified client reviews for Abhishek Patel, CPA, PLLC from small businesses and individuals nationwide.',

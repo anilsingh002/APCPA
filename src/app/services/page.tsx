@@ -10,10 +10,19 @@ import {
 } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Services | Abhishek Patel, CPA, PLLC | Tax Preparation, QuickBooks & Accounting',
+  title: 'Tax Preparation, QuickBooks & CPA Services | Abhishek Patel, CPA',
   description:
     'Explore full-service tax preparation (Forms 1040, 1065, 1120, 1120-S, 1041, 706, 990), QuickBooks setup, bookkeeping, payroll, and IRS representation.',
   path: '/services',
+  keywords: [
+    'Tax Return Preparation Tomball TX',
+    'Form 1040 1065 1120S CPA',
+    'QuickBooks Setup & Training',
+    'Small Business Bookkeeping Texas',
+    'Payroll Processing CPA',
+    'IRS Audit Representation',
+    'LLC S-Corp Formation Texas',
+  ],
   ogTitle: 'CPA Services | Abhishek Patel, CPA, PLLC',
   ogDescription:
     'Individual & business tax preparation, QuickBooks setup, bookkeeping, payroll, business formation, and IRS representation.',

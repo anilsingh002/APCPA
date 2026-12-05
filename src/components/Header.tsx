@@ -74,13 +74,19 @@ export default function Header() {
           </div>
         </Link>
 
-        <nav ref={navRef} className={`nav-menu${menuOpen ? ' open' : ''}`}>
+        <nav
+          id="primary-navigation"
+          ref={navRef}
+          aria-label="Primary Navigation"
+          className={`nav-menu${menuOpen ? ' open' : ''}`}
+        >
           {navItems.map((item) => {
             const isActive = pathname === item.href;
             return (
               <Link
                 key={item.href}
                 href={item.href}
+                aria-current={isActive ? 'page' : undefined}
                 className={`nav-link${isActive ? ' active' : ''}`}
                 onClick={() => setMenuOpen(false)}
               >
@@ -93,13 +99,13 @@ export default function Header() {
         <div className="header-actions">
           <div className="header-phone-box">
             <span className="header-phone-label">
-              <i className="fa-solid fa-comments"></i> Call or Text
+              <i className="fa-solid fa-comments" aria-hidden="true"></i> Call or Text
             </span>
             <a href="tel:+18609842150" className="header-phone-number">
               (860) 984-2150
             </a>
             <a href="mailto:apatel@apcpa.us" className="header-email-link">
-              <i className="fa-solid fa-envelope"></i> apatel@apcpa.us
+              <i className="fa-solid fa-envelope" aria-hidden="true"></i> apatel@apcpa.us
             </a>
           </div>
 
@@ -110,7 +116,7 @@ export default function Header() {
             className="btn btn-client-login"
             title="Secure Client Portal Login"
           >
-            <i className="fa-solid fa-lock"></i> Client Login
+            <i className="fa-solid fa-lock" aria-hidden="true"></i> Client Login
           </a>
 
           <button
@@ -118,6 +124,7 @@ export default function Header() {
             className="mobile-toggle"
             aria-label="Toggle Navigation"
             aria-expanded={menuOpen}
+            aria-controls="primary-navigation"
             onClick={() => setMenuOpen((prev) => !prev)}
           >
             {menuOpen ? '✕' : '☰'}
