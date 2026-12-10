@@ -467,7 +467,7 @@ export default function HomePage() {
                   <i className="fa-solid fa-check-circle"></i> Audit-Ready Monthly Reconciliation Reports
                 </li>
               </ul>
-              <Link href="/services#payroll" className="service-link">
+              <Link href="/services#reconciliations" className="service-link">
                 Explore Reconciliations <i className="fa-solid fa-chevron-right"></i>
               </Link>
             </div>

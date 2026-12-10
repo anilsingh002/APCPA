@@ -66,7 +66,7 @@ const servicesJsonLd = {
           position: 2,
           item: {
             '@type': 'Service',
-            name: 'QuickBooks Setup & Application Implementation',
+            name: 'Miscellaneous Accounting Applications/Systems Implementation & QuickBooks Setup',
             description:
               'QuickBooks Online and Desktop setup, general ledger and chart of accounts configuration, workflow automation, bank integrations, and client training.',
             provider: { '@id': ORGANIZATION_ID },
@@ -78,7 +78,7 @@ const servicesJsonLd = {
           position: 3,
           item: {
             '@type': 'Service',
-            name: 'Accounting Support, Bookkeeping & Write-up',
+            name: 'Accounting Support',
             description:
               'Monthly and quarterly bookkeeping, financial statements (P&L, Balance Sheet, Cash Flows), financial analysis, and tax-ready year-end closures.',
             provider: { '@id': ORGANIZATION_ID },
@@ -90,9 +90,9 @@ const servicesJsonLd = {
           position: 4,
           item: {
             '@type': 'Service',
-            name: 'Payroll Processing & Account Reconciliations',
+            name: 'Payroll Processing',
             description:
-              'Full payroll processing, Forms 941 and 940 compliance, W-2 and 1099 year-end filings, bank and credit card reconciliations, and accounts payable.',
+              'Full payroll processing, Forms 941 and 940 compliance, and W-2 and 1099 year-end filings.',
             provider: { '@id': ORGANIZATION_ID },
             url: `${SITE_URL}/services#payroll`,
           },
@@ -100,6 +100,18 @@ const servicesJsonLd = {
         {
           '@type': 'ListItem',
           position: 5,
+          item: {
+            '@type': 'Service',
+            name: 'Account Reconciliations',
+            description:
+              'Bank and credit card reconciliations, general ledger verification, and accounts payable management.',
+            provider: { '@id': ORGANIZATION_ID },
+            url: `${SITE_URL}/services#reconciliations`,
+          },
+        },
+        {
+          '@type': 'ListItem',
+          position: 6,
           item: {
             '@type': 'Service',
             name: 'IRS Representation & Problem Resolution',
@@ -111,7 +123,7 @@ const servicesJsonLd = {
         },
         {
           '@type': 'ListItem',
-          position: 6,
+          position: 7,
           item: {
             '@type': 'Service',
             name: 'Business Formations & Strategic Advisory',

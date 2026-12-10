@@ -6,8 +6,9 @@ const FILTERS = [
   { id: 'all', label: 'All Services' },
   { id: 'tax', label: 'Tax Preparation & Planning' },
   { id: 'quickbooks', label: 'QuickBooks Implementation' },
-  { id: 'bookkeeping', label: 'Accounting & Bookkeeping' },
-  { id: 'payroll', label: 'Payroll & Reconciliations' },
+  { id: 'bookkeeping', label: 'Accounting/Bookkeeping' },
+  { id: 'payroll', label: 'Payroll Processing' },
+  { id: 'reconciliations', label: 'Account Reconciliations' },
   { id: 'irs', label: 'IRS Representation' },
   { id: 'formation', label: 'Business Formations' },
 ];
@@ -236,23 +237,12 @@ export default function ServicesList() {
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
-                  QuickBooks Setup &amp; Application Implementation
+                  Miscellaneous Accounting Applications/Systems Implementation &amp; QuickBooks Setup
                 </h2>
-                <span
-                  style={{
-                    color: 'var(--primary)',
-                    fontWeight: 700,
-                    textTransform: 'uppercase',
-                    fontSize: '0.85rem',
-                    letterSpacing: '0.05em',
-                  }}
-                >
-                  Intuit Certified Architecture
-                </span>
               </div>
             </div>
             <p style={{ marginBottom: '1.5rem' }}>
-              QuickBooks is the lifeblood of small business finance, but when improperly configured, it results in
+              QuickBooks is a key part of small business accounting, but when improperly configured, it results in
               inaccurate balances, erroneous tax filings, and lost deductions. We handle complete general ledger
               configuration and workflow engineering:
             </p>
@@ -325,7 +315,7 @@ export default function ServicesList() {
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
-                  Accounting Support, Bookkeeping &amp; Write-up
+                  Accounting Support
                 </h2>
                 <span
                   style={{
@@ -382,7 +372,7 @@ export default function ServicesList() {
             </div>
           </div>
 
-          {/* Section 4: Payroll & Account Reconciliations */}
+          {/* Section 4: Payroll Processing */}
           <div
             className="service-detail-item service-detail-card"
             data-category="payroll"
@@ -413,7 +403,88 @@ export default function ServicesList() {
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
-                  Payroll Processing &amp; Account Reconciliations
+                  Payroll Processing
+                </h2>
+                <span
+                  style={{
+                    color: 'var(--primary)',
+                    fontWeight: 700,
+                    textTransform: 'uppercase',
+                    fontSize: '0.85rem',
+                    letterSpacing: '0.05em',
+                  }}
+                >
+                  Timely &amp; Compliant Payroll
+                </span>
+              </div>
+            </div>
+            <p style={{ marginBottom: '1.5rem' }}>
+              Core payroll functions that demand strict precision. We relieve you of payroll deadlines and ensure your
+              pay runs, withholdings, and tax filings stay accurate and on schedule.
+            </p>
+            <ul
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
+                gap: '1rem',
+              }}
+            >
+              <li style={{ display: 'flex', gap: '0.75rem' }}>
+                <i className="fa-solid fa-check text-red"></i>{' '}
+                <span>
+                  <strong>Full Payroll Processing:</strong> Direct deposit, pay stub generation, payroll deductions,
+                  and retirement contributions.
+                </span>
+              </li>
+              <li style={{ display: 'flex', gap: '0.75rem' }}>
+                <i className="fa-solid fa-check text-red"></i>{' '}
+                <span>
+                  <strong>Payroll Tax Compliance:</strong> Timely filing of Federal Forms 941, 940, state unemployment,
+                  and state withholding.
+                </span>
+              </li>
+              <li style={{ display: 'flex', gap: '0.75rem' }}>
+                <i className="fa-solid fa-check text-red"></i>{' '}
+                <span>
+                  <strong>Year-End W-2 &amp; 1099 Filings:</strong> Preparation and timely filing of employee W-2s and
+                  contractor 1099s.
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          {/* Section 5: Account Reconciliations */}
+          <div
+            className="service-detail-item service-detail-card"
+            data-category="reconciliations"
+            id="reconciliations"
+            style={{
+              display: isVisible('reconciliations') ? 'block' : 'none',
+              background: 'var(--bg-card)',
+              borderRadius: 'var(--radius-lg)',
+              border: '1px solid var(--border-light)',
+              boxShadow: 'var(--shadow-md)',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1.5rem' }}>
+              <div
+                style={{
+                  width: '52px',
+                  height: '52px',
+                  background: 'var(--primary-light)',
+                  color: 'var(--primary)',
+                  borderRadius: 'var(--radius-md)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  fontSize: '1.5rem',
+                }}
+              >
+                <i className="fa-solid fa-scale-balanced"></i>
+              </div>
+              <div>
+                <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
+                  Account Reconciliations
                 </h2>
                 <span
                   style={{
@@ -429,8 +500,8 @@ export default function ServicesList() {
               </div>
             </div>
             <p style={{ marginBottom: '1.5rem' }}>
-              Core business functions that demand strict precision. We relieve you of payroll deadlines and ensure
-              every bank transaction matches your general ledger down to the penny.
+              Meticulous reconciliations to ensure every bank and credit card transaction matches your general ledger
+              down to the penny, protecting your business from discrepancies and fraud.
             </p>
             <ul
               style={{
@@ -449,22 +520,15 @@ export default function ServicesList() {
               <li style={{ display: 'flex', gap: '0.75rem' }}>
                 <i className="fa-solid fa-check text-red"></i>{' '}
                 <span>
-                  <strong>Full Payroll Processing:</strong> Direct deposit, pay stub generation, payroll deductions,
-                  and retirement contributions.
-                </span>
-              </li>
-              <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
-                <span>
-                  <strong>Payroll Tax Compliance:</strong> Timely filing of Federal Forms 941, 940, state unemployment,
-                  and state withholding.
-                </span>
-              </li>
-              <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
-                <span>
                   <strong>Accounts Payable:</strong> Systematic recording and tracking of vendor invoices and cash flow
                   scheduling.
+                </span>
+              </li>
+              <li style={{ display: 'flex', gap: '0.75rem' }}>
+                <i className="fa-solid fa-check text-red"></i>{' '}
+                <span>
+                  <strong>General Ledger Verification:</strong> Ongoing balance sheet tie-outs and discrepancy
+                  resolution for clean, audit-ready records.
                 </span>
               </li>
             </ul>

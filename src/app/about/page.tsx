@@ -123,7 +123,7 @@ export default function AboutPage() {
 
               <p style={{ marginBottom: '1.25rem' }}>
                 I am a <strong>Certified Public Accountant (CPA)</strong> licensed in the State of Texas with{' '}
-                <strong>over 12 years of extensive experience</strong> in financial accounting, corporate analysis,
+                <strong>over 12 years of extensive experience</strong> in accounting, Financial statement analysis,
                 multi-state tax planning, and enterprise finance application implementation.
               </p>
 

@@ -58,8 +58,8 @@ export default function ContactPage() {
           </span>
           <h1 className="page-banner-title">Contact Abhishek Patel, CPA</h1>
           <p style={{ color: '#cbd5e1', maxWidth: '750px', margin: '0 auto', fontSize: '1.2rem' }}>
-            We are here to answer your questions, handle your taxes, and provide strategic financial support. Contact us
-            directly via phone, text, email, or online scheduling.
+            We are here to answer your questions, handle your taxes, and give you strategic support for smarter business
+            decisions. Contact us directly via phone, text, email, or online scheduling.
           </p>
         </div>
       </div>
@@ -70,7 +70,6 @@ export default function ContactPage() {
           {/* Contact Information */}
           <div className="contact-info-card">
             <div style={{ marginBottom: '2rem' }}>
-              <span className="section-eyebrow">Get In Touch</span>
               <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
                 Office &amp; Direct Contact
               </h2>
@@ -129,7 +128,7 @@ export default function ContactPage() {
                   <i className="fa-solid fa-clock"></i>
                 </div>
                 <div className="contact-detail-body">
-                  <h3>Business Hours</h3>
+                  <h3>Business Hours (Time Zone - CST)</h3>
                   <p style={{ fontSize: '1.05rem', fontWeight: 600 }}>
                     Monday – Friday: 9:00 AM – 5:00 PM
                     <br />
