@@ -1025,7 +1025,7 @@ p {
 
 .geo-states-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 0.9rem;
 }
 
@@ -1457,9 +1457,6 @@ p {
     min-height: auto;
     padding: 3.75rem 0;
   }
-  .geo-states-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
   .geo-columns-grid {
     grid-template-columns: 1fr;
   }
@@ -1544,6 +1541,12 @@ p {
   }
 }
 
+@media (max-width: 900px) {
+  .geo-states-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 768px) {
   .hero-banner,
   .page-banner--hero {
@@ -1607,9 +1610,6 @@ p {
   }
   .geographic-box {
     padding: 2rem 1.25rem;
-  }
-  .geo-states-grid {
-    grid-template-columns: repeat(2, 1fr);
   }
   .clientele-tags {
     grid-template-columns: 1fr;

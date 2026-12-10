@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 
 export default function TaxCountdown() {
+  const [labelPrefix, setLabelPrefix] = useState('Upcoming Filing Deadline:');
   const [targetName, setTargetName] = useState(
     'April 15 (Individual Form 1040 & C-Corp Form 1120)'
   );
@@ -19,6 +20,7 @@ export default function TaxCountdown() {
     const oct15 = new Date(currentYear, 9, 15, 23, 59, 59);
 
     let targetDate: Date;
+    let nextLabelPrefix = 'Upcoming Filing Deadline:';
     let nextTargetName: string;
 
     if (now < march15) {
@@ -35,9 +37,11 @@ export default function TaxCountdown() {
       nextTargetName = 'October 15 (Extended Individual Tax Returns)';
     } else {
       targetDate = new Date(currentYear + 1, 2, 15, 23, 59, 59);
+      nextLabelPrefix = 'Upcoming Filing Deadline For Form 1065 & Form 1120-S:';
       nextTargetName = 'March 15 (Next Tax Season)';
     }
 
+    setLabelPrefix(nextLabelPrefix);
     setTargetName(nextTargetName);
 
     function updateTimer() {
@@ -72,7 +76,7 @@ export default function TaxCountdown() {
               <i className="fa-regular fa-clock"></i> Tax Alert
             </span>
             <div className="deadline-title" id="cd-label">
-              Upcoming Filing Deadline: <strong>{targetName}</strong>
+              {labelPrefix} <strong>{targetName}</strong>
             </div>
           </div>
           <div className="deadline-countdown">

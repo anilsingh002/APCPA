@@ -96,7 +96,7 @@ export default function HomePage() {
         <div className="container">
           <div className="hero-content">
             <div className="hero-tagline-badge">
-              <i className="fa-solid fa-certificate text-red"></i> Licensed Texas CPA • Serving Client Nationwide from Tomball, TX
+              <i className="fa-solid fa-certificate text-red"></i> Licensed CPA • Serving Client Nationwide from Tomball, TX
             </div>
 
             <h1 className="hero-title">
@@ -106,8 +106,9 @@ export default function HomePage() {
             <TypingText />
 
             <p className="hero-subtitle">
-              From complex business returns to proactive year-round tax planning and QuickBooks implementation, we
-              deliver personalized financial guidance that saves you money and eliminates tax stress.
+              From complex business returns and year-round tax planning to payroll processing and QuickBooks
+              implementation, we deliver personalized financial guidance that saves you money, keeps you compliant, and
+              eliminates tax stress.
             </p>
 
             <div className="hero-trust-chips">
@@ -118,7 +119,7 @@ export default function HomePage() {
                 <i className="fa-solid fa-graduation-cap"></i> MS in Accounting &amp; Taxation
               </span>
               <span className="trust-chip">
-                <i className="fa-solid fa-laptop-code"></i> QuickBooks Setup Specialist
+                <i className="fa-solid fa-laptop-code"></i> QuickBooks Setup
               </span>
             </div>
           </div>
@@ -149,7 +150,7 @@ export default function HomePage() {
               <p style={{ color: '#cbd5e1', fontSize: '1.15rem', maxWidth: '820px', margin: '0.75rem auto 0' }}>
                 Modern technology allows us to provide seamless, secure, high-touch CPA advisory to individuals and
                 businesses wherever you are located. Our clients are currently spread across multiple states, supported
-                by secure portals and virtual appointments.
+                by secure portal and virtual appointment.
               </p>
             </div>
 
@@ -178,6 +179,22 @@ export default function HomePage() {
                 <div className="state-badge-card">
                   <span className="state-code">AZ</span>
                   <span className="state-name">Arizona</span>
+                </div>
+                <div className="state-badge-card">
+                  <span className="state-code">LA</span>
+                  <span className="state-name">Louisiana</span>
+                </div>
+                <div className="state-badge-card">
+                  <span className="state-code">VA</span>
+                  <span className="state-name">Virginia</span>
+                </div>
+                <div className="state-badge-card">
+                  <span className="state-code">NY</span>
+                  <span className="state-name">New York</span>
+                </div>
+                <div className="state-badge-card">
+                  <span className="state-code">KS</span>
+                  <span className="state-name">Kansas</span>
                 </div>
                 <div
                   className="state-badge-card"
@@ -327,12 +344,12 @@ export default function HomePage() {
               </Link>
             </div>
 
-            {/* Service 2: QuickBooks Setup & Software Implementation */}
+            {/* Service 2: QuickBooks & Other Accounting Systems Implementation */}
             <div className="service-card">
               <div className="service-icon-box">
                 <i className="fa-solid fa-laptop-code"></i>
               </div>
-              <h3 className="service-title">QuickBooks &amp; Systems Implementation</h3>
+              <h3 className="service-title">QuickBooks &amp; Other Accounting Systems Implementation</h3>
               <p className="service-desc">
                 Full-cycle configuration of Intuit QuickBooks. We set up your business general ledger, customize chart
                 of accounts, and build streamlined workflows.
@@ -359,12 +376,12 @@ export default function HomePage() {
               </Link>
             </div>
 
-            {/* Service 3: Accounting & Bookkeeping Support */}
+            {/* Service 3: Accounting Support */}
             <div className="service-card">
               <div className="service-icon-box">
                 <i className="fa-solid fa-calculator"></i>
               </div>
-              <h3 className="service-title">Accounting, Bookkeeping &amp; Write-up</h3>
+              <h3 className="service-title">Accounting Support</h3>
               <p className="service-desc">
                 Accurate, reliable bookkeeping and financial write-up so you always know where your business stands
                 without spending hours on paperwork.
@@ -391,28 +408,28 @@ export default function HomePage() {
               </Link>
             </div>
 
-            {/* Service 4: Payroll & Account Reconciliations */}
+            {/* Service 4: Payroll Processing */}
             <div className="service-card">
               <div className="service-icon-box">
                 <i className="fa-solid fa-money-check-dollar"></i>
               </div>
-              <h3 className="service-title">Payroll &amp; Account Reconciliations</h3>
+              <h3 className="service-title">Payroll Processing</h3>
               <p className="service-desc">
-                Independent, dedicated payroll processing and meticulous reconciliations of bank and credit card
-                accounts to prevent discrepancies and fraud.
+                Independent, dedicated payroll processing and payroll tax compliance so your team is paid accurately
+                and on time without administrative stress.
               </p>
               <ul className="service-features-list">
                 <li>
                   <i className="fa-solid fa-check-circle"></i> On-Time Payroll Processing &amp; Direct Deposit
                 </li>
                 <li>
+                  <i className="fa-solid fa-check-circle"></i> Pay Stubs &amp; Payroll Deductions Management
+                </li>
+                <li>
                   <i className="fa-solid fa-check-circle"></i> Payroll Tax Filings (941, 940, State)
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Bank &amp; Credit Card Reconciliations
-                </li>
-                <li>
-                  <i className="fa-solid fa-check-circle"></i> Accounts Payable &amp; Vendor Management
+                  <i className="fa-solid fa-check-circle"></i> Federal &amp; State Unemployment Compliance
                 </li>
                 <li>
                   <i className="fa-solid fa-check-circle"></i> 1099 &amp; W-2 Year-End Filings
@@ -420,6 +437,38 @@ export default function HomePage() {
               </ul>
               <Link href="/services#payroll" className="service-link">
                 Explore Payroll Support <i className="fa-solid fa-chevron-right"></i>
+              </Link>
+            </div>
+
+            {/* Service 5: Account Reconciliations */}
+            <div className="service-card">
+              <div className="service-icon-box">
+                <i className="fa-solid fa-scale-balanced"></i>
+              </div>
+              <h3 className="service-title">Account Reconciliations</h3>
+              <p className="service-desc">
+                Meticulous monthly reconciliations of bank, credit card, and balance sheet accounts to keep your books
+                accurate and prevent discrepancies or fraud.
+              </p>
+              <ul className="service-features-list">
+                <li>
+                  <i className="fa-solid fa-check-circle"></i> Bank &amp; Credit Card Reconciliations
+                </li>
+                <li>
+                  <i className="fa-solid fa-check-circle"></i> General Ledger Transaction Matching
+                </li>
+                <li>
+                  <i className="fa-solid fa-check-circle"></i> Duplicate Charge &amp; Discrepancy Detection
+                </li>
+                <li>
+                  <i className="fa-solid fa-check-circle"></i> Accounts Payable &amp; Vendor Management
+                </li>
+                <li>
+                  <i className="fa-solid fa-check-circle"></i> Audit-Ready Monthly Reconciliation Reports
+                </li>
+              </ul>
+              <Link href="/services#payroll" className="service-link">
+                Explore Reconciliations <i className="fa-solid fa-chevron-right"></i>
               </Link>
             </div>
 

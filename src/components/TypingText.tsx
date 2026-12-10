@@ -3,8 +3,7 @@
 import { useEffect, useState } from 'react';
 
 const PHRASES = [
-  'Serving Clients Nationwide from Tomball, TX',
-  'Proactive Tax Preparation for Individuals & Small Businesses',
+  'Proactive Tax Planning for Individuals & Small Businesses',
   'QuickBooks Setup, Configuration & Bookkeeping Support',
   'IRS Representation, Audit Support & Penalty Relief',
   'Financial Analysis, Payroll & Year-Round Accounting',
