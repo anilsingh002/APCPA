@@ -156,7 +156,7 @@ export default function TestimonialsPage() {
             <span className="section-eyebrow">5-Star Client Experiences</span>
             <h2 className="section-title">Trusted Locally &amp; Nationwide</h2>
             <p className="section-subtitle">
-              Our commitment to responsiveness, accuracy, and genuine personal care earns long-term client partnerships.
+              Our commitment to responsiveness, accuracy, and genuine personal care earns long-term client partnership.
             </p>
           </div>
 
