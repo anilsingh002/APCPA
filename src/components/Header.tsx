@@ -97,18 +97,6 @@ export default function Header() {
         </nav>
 
         <div className="header-actions">
-          <div className="header-phone-box">
-            <span className="header-phone-label">
-              <i className="fa-solid fa-comments" aria-hidden="true"></i> Call or Text
-            </span>
-            <a href="tel:+18609842150" className="header-phone-number">
-              (860) 984-2150
-            </a>
-            <a href="mailto:apatel@apcpa.us" className="header-email-link">
-              <i className="fa-solid fa-envelope" aria-hidden="true"></i> apatel@apcpa.us
-            </a>
-          </div>
-
           <a
             href="https://apcpa.imaginetime.com"
             target="_blank"
@@ -129,6 +117,23 @@ export default function Header() {
           >
             {menuOpen ? '✕' : '☰'}
           </button>
+        </div>
+      </div>
+
+      <div className="header-contact-bar">
+        <div className="header-contact-inner">
+          <a href="tel:+18609842150" className="header-contact-item header-contact-phone">
+            <i className="fa-solid fa-comments" aria-hidden="true"></i>
+            <span className="header-contact-label">Call or Text:</span>
+            <span className="header-contact-value">(860) 984-2150</span>
+          </a>
+          <span className="header-contact-divider" aria-hidden="true">
+            •
+          </span>
+          <a href="mailto:apatel@apcpa.us" className="header-contact-item header-contact-email">
+            <i className="fa-solid fa-envelope" aria-hidden="true"></i>
+            <span>apatel@apcpa.us</span>
+          </a>
         </div>
       </div>
     </header>

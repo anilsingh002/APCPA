@@ -216,7 +216,7 @@ p {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.75rem 1.5rem;
+  padding: 0.6rem 1.5rem;
   max-width: 1440px;
   margin: 0 auto;
 }
@@ -298,56 +298,75 @@ p {
   width: 100%;
 }
 
-/* Header Action Right (Phone, Consultation & Client Login) */
+/* Header Action Right (Client Login) */
 .header-actions {
   display: flex;
   align-items: center;
   gap: 1.1rem;
 }
 
-/* Prominent Phone number in face (Point 1 & 13) */
-.header-phone-box {
+/* Second-Line Header Contact Bar (Call or Text Phone & Email) */
+.header-contact-bar {
+  border-top: 1px solid rgba(185, 28, 28, 0.2);
+  background: rgba(255, 255, 255, 0.28);
+  padding: 0.45rem 1.5rem;
+}
+
+.header-contact-inner {
+  max-width: 1440px;
+  margin: 0 auto;
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  text-align: right;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
 }
 
-.header-phone-label {
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--primary-hover);
-}
-
-.header-phone-number {
+.header-contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font-size: 1.3rem;
-  font-weight: 800;
-  color: var(--text-main);
+  font-weight: 700;
   white-space: nowrap;
-  letter-spacing: -0.01em;
-  line-height: 1.2;
+  line-height: 1.3;
 }
 
-.header-phone-number:hover {
+.header-contact-item i {
   color: var(--primary);
 }
 
-.header-email-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-size: 1rem;
-  font-weight: 700;
+.header-contact-label {
   color: var(--primary-hover);
-  white-space: nowrap;
-  margin-top: 0.15rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 1.12rem;
 }
 
-.header-email-link:hover {
+.header-contact-value {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--text-main);
+  letter-spacing: -0.01em;
+}
+
+.header-contact-phone:hover .header-contact-value {
+  color: var(--primary);
+}
+
+.header-contact-email {
+  color: var(--primary-hover);
+}
+
+.header-contact-email:hover {
   color: var(--secondary);
   text-decoration: underline;
+}
+
+.header-contact-divider {
+  color: rgba(185, 28, 28, 0.45);
+  font-size: 1.25rem;
+  font-weight: 700;
 }
 
 /* Buttons */
@@ -1438,7 +1457,7 @@ p {
    =================================================================== */
 @media (max-width: 1320px) {
   .brand-title {
-    font-size: 1.2rem;
+    font-size: 1.22rem;
   }
   .brand-logo {
     height: 70px;
@@ -1447,48 +1466,33 @@ p {
     gap: 0.95rem;
   }
   .nav-link {
-    font-size: 1.1rem;
-  }
-  .header-phone-number {
-    font-size: 1.2rem;
-  }
-  .header-email-link {
-    font-size: 0.94rem;
+    font-size: 1.12rem;
   }
   .btn-client-login {
-    font-size: 1.02rem;
-    padding: 0.65rem 1.15rem;
+    font-size: 1.04rem;
+    padding: 0.65rem 1.2rem;
   }
 }
 
 @media (max-width: 1150px) {
   .brand-title {
-    font-size: 1.1rem;
-  }
-  .brand-logo {
-    height: 60px;
-  }
-  .nav-menu {
-    gap: 0.75rem;
-  }
-  .nav-link {
-    font-size: 1.02rem;
-  }
-  .header-actions {
-    gap: 0.75rem;
-  }
-  .header-phone-label {
-    font-size: 0.78rem;
-  }
-  .header-phone-number {
     font-size: 1.12rem;
   }
-  .header-email-link {
-    font-size: 0.88rem;
+  .brand-logo {
+    height: 62px;
+  }
+  .nav-menu {
+    gap: 0.78rem;
+  }
+  .nav-link {
+    font-size: 1.04rem;
+  }
+  .header-actions {
+    gap: 0.85rem;
   }
   .btn-client-login {
-    font-size: 0.96rem;
-    padding: 0.58rem 1rem;
+    font-size: 0.98rem;
+    padding: 0.6rem 1.05rem;
   }
 }
 
@@ -1549,10 +1553,6 @@ p {
     transform: translateY(0);
     opacity: 1;
     pointer-events: auto;
-  }
-  
-  .header-actions .header-phone-box {
-    display: none; /* Accessible in top bar & hero */
   }
   
   .brand-title {
@@ -1655,6 +1655,24 @@ p {
   }
   .clientele-tags {
     grid-template-columns: 1fr;
+  }
+  .header-contact-bar {
+    padding: 0.4rem 1rem;
+  }
+  .header-contact-inner {
+    gap: 0.35rem 1rem;
+  }
+  .header-contact-item {
+    font-size: 1.05rem;
+  }
+  .header-contact-label {
+    font-size: 0.95rem;
+  }
+  .header-contact-value {
+    font-size: 1.12rem;
+  }
+  .header-contact-divider {
+    display: none;
   }
 }
 
@@ -1782,6 +1800,15 @@ p {
     max-width: calc(100vw - 2rem);
     padding: 0.6rem 0.9rem;
     font-size: 0.84rem;
+  }
+  .header-contact-item {
+    font-size: 0.95rem;
+  }
+  .header-contact-label {
+    font-size: 0.85rem;
+  }
+  .header-contact-value {
+    font-size: 1.02rem;
   }
 }
 
