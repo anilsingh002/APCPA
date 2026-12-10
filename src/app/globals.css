@@ -217,7 +217,7 @@ p {
   justify-content: space-between;
   gap: 1rem;
   padding: 0.75rem 1.5rem;
-  max-width: 1380px;
+  max-width: 1440px;
   margin: 0 auto;
 }
 
@@ -266,11 +266,11 @@ p {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 1.35rem;
+  gap: 1.15rem;
 }
 
 .nav-link {
-  font-size: 1.08rem;
+  font-size: 1.2rem;
   font-weight: 600;
   color: var(--text-main);
   padding: 0.35rem 0;
@@ -302,7 +302,7 @@ p {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1.1rem;
 }
 
 /* Prominent Phone number in face (Point 1 & 13) */
@@ -314,7 +314,7 @@ p {
 }
 
 .header-phone-label {
-  font-size: 0.75rem;
+  font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -322,7 +322,7 @@ p {
 }
 
 .header-phone-number {
-  font-size: 1.15rem;
+  font-size: 1.3rem;
   font-weight: 800;
   color: var(--text-main);
   white-space: nowrap;
@@ -338,11 +338,11 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-size: 0.85rem;
+  font-size: 1rem;
   font-weight: 700;
   color: var(--primary-hover);
   white-space: nowrap;
-  margin-top: 0.1rem;
+  margin-top: 0.15rem;
 }
 
 .header-email-link:hover {
@@ -373,8 +373,8 @@ p {
   background-color: var(--secondary);
   color: #ffffff;
   border-color: var(--secondary);
-  font-size: 0.95rem;
-  padding: 0.65rem 1.25rem;
+  font-size: 1.1rem;
+  padding: 0.7rem 1.35rem;
   border-radius: var(--radius-sm);
   font-weight: 700;
   box-shadow: var(--shadow-sm);
@@ -1436,18 +1436,59 @@ p {
 /* ===================================================================
    RESPONSIVE BREAKPOINTS
    =================================================================== */
-@media (max-width: 1220px) {
+@media (max-width: 1320px) {
   .brand-title {
-    font-size: 1.15rem;
+    font-size: 1.2rem;
   }
   .brand-logo {
-    height: 68px;
+    height: 70px;
   }
   .nav-menu {
-    gap: 1rem;
+    gap: 0.95rem;
   }
   .nav-link {
-    font-size: 1rem;
+    font-size: 1.1rem;
+  }
+  .header-phone-number {
+    font-size: 1.2rem;
+  }
+  .header-email-link {
+    font-size: 0.94rem;
+  }
+  .btn-client-login {
+    font-size: 1.02rem;
+    padding: 0.65rem 1.15rem;
+  }
+}
+
+@media (max-width: 1150px) {
+  .brand-title {
+    font-size: 1.1rem;
+  }
+  .brand-logo {
+    height: 60px;
+  }
+  .nav-menu {
+    gap: 0.75rem;
+  }
+  .nav-link {
+    font-size: 1.02rem;
+  }
+  .header-actions {
+    gap: 0.75rem;
+  }
+  .header-phone-label {
+    font-size: 0.78rem;
+  }
+  .header-phone-number {
+    font-size: 1.12rem;
+  }
+  .header-email-link {
+    font-size: 0.88rem;
+  }
+  .btn-client-login {
+    font-size: 0.96rem;
+    padding: 0.58rem 1rem;
   }
 }
 
@@ -1500,6 +1541,7 @@ p {
   }
 
   .nav-menu .nav-link {
+    font-size: 1.15rem;
     padding: 0.5rem 0.75rem;
   }
   
@@ -1697,8 +1739,8 @@ p {
   }
   
   .btn-client-login {
-    padding: 0.45rem 0.85rem;
-    font-size: 0.85rem;
+    padding: 0.5rem 0.95rem;
+    font-size: 0.95rem;
   }
   
   .btn-floating-calendly {
@@ -1733,8 +1775,8 @@ p {
     gap: 0.5rem;
   }
   .btn-client-login {
-    padding: 0.42rem 0.65rem;
-    font-size: 0.8rem;
+    padding: 0.45rem 0.72rem;
+    font-size: 0.88rem;
   }
   .btn-floating-calendly {
     max-width: calc(100vw - 2rem);
