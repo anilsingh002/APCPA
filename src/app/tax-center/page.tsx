@@ -73,7 +73,7 @@ export default function TaxCenterPage() {
     <>
       <JsonLd data={taxCenterJsonLd} />
       {/* Banner */}
-      <div className="page-banner page-banner--mountains-deep">
+      <div className="page-banner page-banner--mountains">
         <div className="container text-center">
           <span
             className="section-eyebrow"

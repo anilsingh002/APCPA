@@ -54,6 +54,12 @@
   --radius-md: 10px;
   --radius-lg: 16px;
   --radius-full: 9999px;
+  --banner-overlay: linear-gradient(
+    to right,
+    rgba(15, 23, 42, 0.85) 0%,
+    rgba(15, 23, 42, 0.58) 52%,
+    rgba(15, 23, 42, 0.18) 100%
+  );
 }
 
 /* Base & Reset */
@@ -450,19 +456,8 @@ p {
   display: flex;
   align-items: center;
   background-color: var(--secondary);
-  background-image: linear-gradient(
-      to right,
-      rgba(15, 23, 42, 0.85) 0%,
-      rgba(15, 23, 42, 0.58) 52%,
-      rgba(15, 23, 42, 0.18) 100%
-    ),
-    url('/assets/images/hero-nature.jpg');
-  background-image: linear-gradient(
-      to right,
-      rgba(15, 23, 42, 0.85) 0%,
-      rgba(15, 23, 42, 0.58) 52%,
-      rgba(15, 23, 42, 0.18) 100%
-    ),
+  background-image: var(--banner-overlay), url('/assets/images/hero-nature.jpg');
+  background-image: var(--banner-overlay),
     image-set(
       url('/assets/images/hero-nature.webp') type('image/webp'),
       url('/assets/images/hero-nature.jpg') type('image/jpeg')
@@ -839,19 +834,8 @@ p {
 }
 
 .page-banner--mountains {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
-    url('/assets/images/banner-mountains.jpg');
-  background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
-    image-set(
-      url('/assets/images/banner-mountains.webp') type('image/webp'),
-      url('/assets/images/banner-mountains.jpg') type('image/jpeg')
-    );
-}
-
-.page-banner--mountains-deep {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
-    url('/assets/images/banner-mountains.jpg');
-  background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
+  background-image: var(--banner-overlay), url('/assets/images/banner-mountains.jpg');
+  background-image: var(--banner-overlay),
     image-set(
       url('/assets/images/banner-mountains.webp') type('image/webp'),
       url('/assets/images/banner-mountains.jpg') type('image/jpeg')
@@ -859,9 +843,8 @@ p {
 }
 
 .page-banner--nature {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
-    url('/assets/images/nature-scenery.jpg');
-  background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
+  background-image: var(--banner-overlay), url('/assets/images/nature-scenery.jpg');
+  background-image: var(--banner-overlay),
     image-set(
       url('/assets/images/nature-scenery.webp') type('image/webp'),
       url('/assets/images/nature-scenery.jpg') type('image/jpeg')
@@ -869,9 +852,8 @@ p {
 }
 
 .page-banner--hero {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
-    url('/assets/images/hero-nature.jpg');
-  background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
+  background-image: var(--banner-overlay), url('/assets/images/hero-nature.jpg');
+  background-image: var(--banner-overlay),
     image-set(
       url('/assets/images/hero-nature.webp') type('image/webp'),
       url('/assets/images/hero-nature.jpg') type('image/jpeg')
@@ -882,6 +864,11 @@ p {
   font-size: 3rem;
   color: #ffffff;
   margin-bottom: 1rem;
+  text-shadow: 0 2px 10px rgba(15, 23, 42, 0.65);
+}
+
+.page-banner p {
+  text-shadow: 0 1px 8px rgba(15, 23, 42, 0.7);
 }
 
 .service-card {
@@ -1558,44 +1545,26 @@ p {
 }
 
 @media (max-width: 768px) {
-  .hero-banner {
-    background-image: linear-gradient(
-        to right,
-        rgba(15, 23, 42, 0.85) 0%,
-        rgba(15, 23, 42, 0.58) 52%,
-        rgba(15, 23, 42, 0.18) 100%
-      ),
+  .hero-banner,
+  .page-banner--hero {
+    background-image: var(--banner-overlay),
       image-set(
         url('/assets/images/hero-nature-mobile.webp') type('image/webp'),
         url('/assets/images/hero-nature.jpg') type('image/jpeg')
       );
   }
   .page-banner--mountains {
-    background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
-      image-set(
-        url('/assets/images/banner-mountains-mobile.webp') type('image/webp'),
-        url('/assets/images/banner-mountains.jpg') type('image/jpeg')
-      );
-  }
-  .page-banner--mountains-deep {
-    background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
+    background-image: var(--banner-overlay),
       image-set(
         url('/assets/images/banner-mountains-mobile.webp') type('image/webp'),
         url('/assets/images/banner-mountains.jpg') type('image/jpeg')
       );
   }
   .page-banner--nature {
-    background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.85)),
+    background-image: var(--banner-overlay),
       image-set(
         url('/assets/images/nature-scenery-mobile.webp') type('image/webp'),
         url('/assets/images/nature-scenery.jpg') type('image/jpeg')
-      );
-  }
-  .page-banner--hero {
-    background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85)),
-      image-set(
-        url('/assets/images/hero-nature-mobile.webp') type('image/webp'),
-        url('/assets/images/hero-nature.jpg') type('image/jpeg')
       );
   }
   .dynamic-text-wrapper {
