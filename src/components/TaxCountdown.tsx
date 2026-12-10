@@ -100,8 +100,7 @@ export default function TaxCountdown() {
             </div>
             <Link
               href="/tax-center"
-              className="btn btn-outline-white"
-              style={{ padding: '0.45rem 1rem', fontSize: '0.9rem', marginLeft: '0.5rem' }}
+              className="btn btn-outline-white deadline-view-btn"
             >
               View Deadlines <i className="fa-solid fa-arrow-right"></i>
             </Link>

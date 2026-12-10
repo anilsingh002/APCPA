@@ -680,40 +680,48 @@ p {
 .tax-deadline-ribbon {
   background: linear-gradient(90deg, #1e293b 0%, #0f172a 100%);
   color: #ffffff;
-  padding: 1rem 0;
+  padding: 0.9rem 0;
   border-top: 3px solid var(--primary);
   border-bottom: 1px solid var(--border-light);
+}
+
+.tax-deadline-ribbon .container {
+  max-width: 1440px;
 }
 
 .deadline-content {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.5rem;
-  flex-wrap: wrap;
+  gap: 1rem;
+  flex-wrap: nowrap;
 }
 
 .deadline-info {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  flex-wrap: wrap;
+  gap: 0.75rem;
+  flex-wrap: nowrap;
+  min-width: 0;
 }
 
 .deadline-badge {
   background: var(--primary);
   color: #fff;
   font-weight: 800;
-  padding: 0.35rem 0.85rem;
+  padding: 0.32rem 0.75rem;
   border-radius: var(--radius-sm);
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .deadline-title {
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .deadline-title strong {
@@ -723,19 +731,20 @@ p {
 .deadline-countdown {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  flex-wrap: wrap;
+  gap: 0.55rem;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
 }
 
 .countdown-box {
   background: rgba(255, 255, 255, 0.1);
-  padding: 0.35rem 0.75rem;
+  padding: 0.32rem 0.65rem;
   border-radius: var(--radius-sm);
   text-align: center;
 }
 
 .countdown-val {
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   font-weight: 800;
   color: #fff;
   line-height: 1;
@@ -745,6 +754,14 @@ p {
   font-size: 0.65rem;
   text-transform: uppercase;
   color: #94a3b8;
+}
+
+.deadline-view-btn {
+  padding: 0.42rem 0.95rem;
+  font-size: 0.88rem;
+  margin-left: 0.25rem;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* ===================================================================
@@ -819,10 +836,18 @@ p {
 /* ===================================================================
    SERVICES GRID (Points 22, 23, 25, 26)
    =================================================================== */
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+.services-grid,
+.testimonials-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 2rem;
+}
+
+.services-grid .service-card,
+.testimonials-grid .service-card {
+  flex: 0 1 calc((100% - 4rem) / 3);
+  min-width: min(100%, 340px);
 }
 
 .form-row-2 {
@@ -1478,6 +1503,17 @@ p {
 }
 
 @media (max-width: 1150px) {
+  .services-grid .service-card,
+  .testimonials-grid .service-card {
+    flex: 0 1 calc((100% - 2rem) / 2);
+  }
+  .deadline-title {
+    font-size: 0.88rem;
+  }
+  .deadline-view-btn {
+    padding: 0.38rem 0.75rem;
+    font-size: 0.84rem;
+  }
   .brand-title {
     font-size: 1.2rem;
   }
@@ -1503,6 +1539,15 @@ p {
 }
 
 @media (max-width: 1024px) {
+  .deadline-content,
+  .deadline-info,
+  .deadline-countdown {
+    flex-wrap: wrap;
+  }
+  .deadline-title {
+    white-space: normal;
+    font-size: 1rem;
+  }
   .hero-banner {
     background-attachment: scroll;
     min-height: auto;
@@ -1599,6 +1644,11 @@ p {
 }
 
 @media (max-width: 768px) {
+  .services-grid .service-card,
+  .testimonials-grid .service-card {
+    flex: 0 1 100%;
+    min-width: 0;
+  }
   .hero-banner,
   .page-banner--hero {
     background-image: var(--banner-overlay),

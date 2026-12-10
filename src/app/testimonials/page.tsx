@@ -160,13 +160,7 @@ export default function TestimonialsPage() {
             </p>
           </div>
 
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 360px), 1fr))',
-              gap: '2rem',
-            }}
-          >
+          <div className="testimonials-grid">
             {TESTIMONIALS.map((item) => (
               <article
                 key={item.name}
