@@ -282,85 +282,75 @@ export default function TaxCenterPage() {
               <i className="fa-solid fa-book-bookmark text-red"></i> Guide to IRS Tax Forms &amp; Returns We Prepare
             </h3>
 
-            <div style={{ overflowX: 'auto' }}>
+            <div className="tax-forms-table-wrap">
               <table
+                className="tax-forms-table"
                 aria-label="IRS Tax Forms, Standard Filing Due Dates, and Extended Dates"
-                style={{
-                  width: '100%',
-                  borderCollapse: 'collapse',
-                  textAlign: 'left',
-                  background: 'var(--bg-card)',
-                  borderRadius: 'var(--radius-md)',
-                  overflow: 'hidden',
-                  boxShadow: 'var(--shadow-sm)',
-                }}
               >
                 <thead>
-                  <tr style={{ background: 'var(--secondary)', color: '#ffffff' }}>
-                    <th scope="col" style={{ padding: '1rem 1.25rem' }}>IRS Form</th>
-                    <th scope="col" style={{ padding: '1rem 1.25rem' }}>Entity / Purpose</th>
-                    <th scope="col" style={{ padding: '1rem 1.25rem' }}>Standard Due Date</th>
-                    <th scope="col" style={{ padding: '1rem 1.25rem' }}>Extended Date</th>
+                  <tr>
+                    <th scope="col">IRS Form</th>
+                    <th scope="col">Entity / Purpose</th>
+                    <th scope="col">Standard Due Date</th>
+                    <th scope="col">Extended Date</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)' }}>
-                    <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 1040</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>U.S. Individual Income Tax Return</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>April 15</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>October 15</td>
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--bg-main)' }}>
-                    <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>
-                      Schedule C (1040)
-                    </td>
-                    <td style={{ padding: '1rem 1.25rem' }}>Sole Proprietorship Profit or Loss from Business</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>April 15</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>October 15</td>
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)' }}>
-                    <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 1065</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>U.S. Return of Partnership Income (LLCs / Partnerships)</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>March 15</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>September 15</td>
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--bg-main)' }}>
-                    <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 1120-S</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>U.S. Income Tax Return for an S-Corporation</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>March 15</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>September 15</td>
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)' }}>
-                    <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 1120</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>U.S. Corporation Income Tax Return (C-Corp)</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>April 15</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>October 15</td>
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--bg-main)' }}>
-                    <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 1041</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>U.S. Income Tax Return for Estates and Trusts</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>April 15</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>September 30</td>
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)' }}>
-                    <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 706</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>United States Estate (and Generation-Skipping Transfer)</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>9 months after date of death</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>6-month extension</td>
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--bg-main)' }}>
-                    <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 990</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>
-                      Return of Organization Exempt From Income Tax (Non-Profit)
-                    </td>
-                    <td style={{ padding: '1rem 1.25rem' }}>15th day of 5th month</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>6-month extension</td>
+                  <tr>
+                    <td data-label="IRS Form">Form 1040</td>
+                    <td data-label="Entity / Purpose">U.S. Individual Income Tax Return</td>
+                    <td data-label="Standard Due Date">April 15</td>
+                    <td data-label="Extended Date">October 15</td>
                   </tr>
                   <tr>
-                    <td style={{ padding: '1rem 1.25rem', fontWeight: 700, color: 'var(--primary)' }}>Form 709</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>United States Gift (and Generation-Skipping Transfer)</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>April 15</td>
-                    <td style={{ padding: '1rem 1.25rem' }}>October 15</td>
+                    <td data-label="IRS Form">Schedule C (1040)</td>
+                    <td data-label="Entity / Purpose">Sole Proprietorship Profit or Loss from Business</td>
+                    <td data-label="Standard Due Date">April 15</td>
+                    <td data-label="Extended Date">October 15</td>
+                  </tr>
+                  <tr>
+                    <td data-label="IRS Form">Form 1065</td>
+                    <td data-label="Entity / Purpose">U.S. Return of Partnership Income (LLCs / Partnerships)</td>
+                    <td data-label="Standard Due Date">March 15</td>
+                    <td data-label="Extended Date">September 15</td>
+                  </tr>
+                  <tr>
+                    <td data-label="IRS Form">Form 1120-S</td>
+                    <td data-label="Entity / Purpose">U.S. Income Tax Return for an S-Corporation</td>
+                    <td data-label="Standard Due Date">March 15</td>
+                    <td data-label="Extended Date">September 15</td>
+                  </tr>
+                  <tr>
+                    <td data-label="IRS Form">Form 1120</td>
+                    <td data-label="Entity / Purpose">U.S. Corporation Income Tax Return (C-Corp)</td>
+                    <td data-label="Standard Due Date">April 15</td>
+                    <td data-label="Extended Date">October 15</td>
+                  </tr>
+                  <tr>
+                    <td data-label="IRS Form">Form 1041</td>
+                    <td data-label="Entity / Purpose">U.S. Income Tax Return for Estates and Trusts</td>
+                    <td data-label="Standard Due Date">April 15</td>
+                    <td data-label="Extended Date">September 30</td>
+                  </tr>
+                  <tr>
+                    <td data-label="IRS Form">Form 706</td>
+                    <td data-label="Entity / Purpose">United States Estate (and Generation-Skipping Transfer)</td>
+                    <td data-label="Standard Due Date">9 months after date of death</td>
+                    <td data-label="Extended Date">6-month extension</td>
+                  </tr>
+                  <tr>
+                    <td data-label="IRS Form">Form 990</td>
+                    <td data-label="Entity / Purpose">
+                      Return of Organization Exempt From Income Tax (Non-Profit)
+                    </td>
+                    <td data-label="Standard Due Date">15th day of 5th month</td>
+                    <td data-label="Extended Date">6-month extension</td>
+                  </tr>
+                  <tr>
+                    <td data-label="IRS Form">Form 709</td>
+                    <td data-label="Entity / Purpose">United States Gift (and Generation-Skipping Transfer)</td>
+                    <td data-label="Standard Due Date">April 15</td>
+                    <td data-label="Extended Date">October 15</td>
                   </tr>
                 </tbody>
               </table>
