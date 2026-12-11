@@ -1,6 +1,7 @@
 import JsonLd from '@/components/JsonLd';
 import {
   buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
   buildPageMetadata,
   ORGANIZATION_ID,
   SITE_URL,
@@ -32,6 +33,8 @@ const contactJsonLd = {
       '@id': `${SITE_URL}/contact/#webpage`,
       url: `${SITE_URL}/contact`,
       name: 'Contact Abhishek Patel, CPA | Abhishek Patel, CPA, PLLC',
+      description:
+        'Call or text (860) 984-2150, email apatel@apcpa.us, or visit 13314 Columbia Key Dr, Tomball, TX 77377 by appointment. Business hours are in Central Standard Time (CST).',
       isPartOf: { '@id': WEBSITE_ID },
       mainEntity: { '@id': ORGANIZATION_ID },
       inLanguage: 'en-US',
@@ -39,6 +42,18 @@ const contactJsonLd = {
     buildBreadcrumbJsonLd([
       { name: 'Home', path: '/' },
       { name: 'Contact', path: '/contact' },
+    ]),
+    buildFaqJsonLd('/contact', [
+      {
+        question: 'What are the business hours and time zone for Abhishek Patel, CPA, PLLC?',
+        answer:
+          'Business hours in Central Standard Time (CST) are Monday through Friday 9:00 AM – 5:00 PM CST and Saturday through Sunday 10:00 AM – 6:00 PM CST.',
+      },
+      {
+        question: 'How can I contact or meet with Abhishek Patel, CPA?',
+        answer:
+          'You can call or text (860) 984-2150, email apatel@apcpa.us, or schedule a free consultation online via Calendly. In-person meetings at 13314 Columbia Key Dr, Tomball, TX 77377 are by appointment only.',
+      },
     ]),
   ],
 };
@@ -78,7 +93,7 @@ export default function ContactPage() {
             <div className="contact-details-grid">
               <div className="contact-detail-row">
                 <div className="contact-detail-icon">
-                  <i className="fa-solid fa-phone"></i>
+                  <i className="fa-solid fa-phone" aria-hidden="true"></i>
                 </div>
                 <div className="contact-detail-body">
                   <h3>Phone (Call or Text)</h3>
@@ -93,7 +108,7 @@ export default function ContactPage() {
 
               <div className="contact-detail-row">
                 <div className="contact-detail-icon">
-                  <i className="fa-solid fa-envelope"></i>
+                  <i className="fa-solid fa-envelope" aria-hidden="true"></i>
                 </div>
                 <div className="contact-detail-body">
                   <h3>Email Address</h3>
@@ -106,7 +121,7 @@ export default function ContactPage() {
 
               <div className="contact-detail-row">
                 <div className="contact-detail-icon">
-                  <i className="fa-solid fa-location-dot"></i>
+                  <i className="fa-solid fa-location-dot" aria-hidden="true"></i>
                 </div>
                 <div className="contact-detail-body">
                   <h3>Office Address</h3>
@@ -125,7 +140,7 @@ export default function ContactPage() {
 
               <div className="contact-detail-row">
                 <div className="contact-detail-icon">
-                  <i className="fa-solid fa-clock"></i>
+                  <i className="fa-solid fa-clock" aria-hidden="true"></i>
                 </div>
                 <div className="contact-detail-body">
                   <h3>Business Hours (Time Zone - CST)</h3>
@@ -146,7 +161,7 @@ export default function ContactPage() {
                 rel="noopener noreferrer"
                 className="btn btn-outline-red btn-lg"
               >
-                <i className="fa-solid fa-id-card"></i> Digital Business Card
+                <i className="fa-solid fa-id-card" aria-hidden="true"></i> Digital Business Card
               </a>
 
               <a
@@ -155,7 +170,7 @@ export default function ContactPage() {
                 rel="noopener noreferrer"
                 className="btn btn-outline-red btn-lg"
               >
-                <i className="fa-brands fa-linkedin"></i> LinkedIn
+                <i className="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
               </a>
             </div>
           </div>
@@ -189,7 +204,7 @@ export default function ContactPage() {
                 rel="noopener noreferrer"
                 className="btn btn-primary"
               >
-                <i className="fa-solid fa-diamond-turn-right"></i> Get Directions on Google Maps
+                <i className="fa-solid fa-diamond-turn-right" aria-hidden="true"></i> Get Directions on Google Maps
               </a>
             </div>
             <div className="contact-map-frame">

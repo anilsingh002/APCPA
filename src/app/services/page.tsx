@@ -18,8 +18,10 @@ export const metadata = buildPageMetadata({
     'Tax Return Preparation Tomball TX',
     'Form 1040 1065 1120S CPA',
     'QuickBooks Setup & Training',
-    'Small Business Bookkeeping Texas',
+    'Accounting Applications Implementation',
+    'Accounting Support Texas',
     'Payroll Processing CPA',
+    'Account Reconciliations CPA',
     'IRS Audit Representation',
     'LLC S-Corp Formation Texas',
   ],
@@ -36,6 +38,8 @@ const servicesJsonLd = {
       '@id': `${SITE_URL}/services/#webpage`,
       url: `${SITE_URL}/services`,
       name: 'Comprehensive CPA Services | Abhishek Patel, CPA, PLLC',
+      description:
+        'Tax return preparation and strategic planning, accounting applications implementation & QuickBooks setup, accounting support, payroll processing, account reconciliations, IRS representation, and business formations.',
       isPartOf: { '@id': WEBSITE_ID },
       about: { '@id': ORGANIZATION_ID },
       inLanguage: 'en-US',
@@ -150,6 +154,11 @@ const servicesJsonLd = {
         question: 'Can you help form an LLC or elect S-Corporation tax status?',
         answer:
           'Yes. We compare Sole Proprietorship, LLC, Partnership, S-Corp, and C-Corp structures, secure Federal EIN and Texas state tax ID registrations, file IRS Form 2553 S-elections, and set up QuickBooks from day one.',
+      },
+      {
+        question: 'What is included in your Payroll Processing and Account Reconciliations services?',
+        answer:
+          'Payroll Processing includes direct deposit, pay stub generation, payroll deductions, Federal Forms 941 and 940, state withholding and unemployment filings, and year-end W-2 and 1099 filings. Account Reconciliations includes monthly bank and credit card matching, accounts payable tracking, and general ledger verification.',
       },
     ]),
   ],

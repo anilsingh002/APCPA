@@ -35,9 +35,15 @@ const taxCenterJsonLd = {
       '@id': `${SITE_URL}/tax-center/#webpage`,
       url: `${SITE_URL}/tax-center`,
       name: 'Tax Deadlines & Client Resources | Abhishek Patel, CPA, PLLC',
+      description:
+        'Critical IRS tax filing and extension deadlines (March 15, April 15, September 15, October 15), IRS forms guide, and official IRS & Texas Comptroller links.',
       isPartOf: { '@id': WEBSITE_ID },
       about: { '@id': ORGANIZATION_ID },
       inLanguage: 'en-US',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['.page-banner-title', '#deadlines .section-title', '.tax-directory-box h3'],
+      },
     },
     buildBreadcrumbJsonLd([
       { name: 'Home', path: '/' },
@@ -124,13 +130,18 @@ export default function TaxCenterPage() {
                 flexDirection: 'column',
               }}
             >
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
                 <span style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--primary)' }}>March 15</span>
                 <span
                   style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    textAlign: 'center',
+                    lineHeight: 1.25,
                     background: 'var(--primary-light)',
                     color: 'var(--primary)',
-                    padding: '0.25rem 0.65rem',
+                    padding: '0.3rem 0.65rem',
                     borderRadius: 'var(--radius-full)',
                     fontSize: '0.75rem',
                     fontWeight: 700,
@@ -148,7 +159,7 @@ export default function TaxCenterPage() {
                 <strong>Form 1120-S</strong>). Schedule K-1s must be distributed to owners.
               </p>
               <small style={{ color: 'var(--text-muted)', fontWeight: 600, marginTop: 'auto' }}>
-                <i className="fa-regular fa-calendar-check text-red"></i> Extension Date: September 15
+                <i className="fa-regular fa-calendar-check text-red" aria-hidden="true"></i> Extension Date: September 15
               </small>
             </div>
 
@@ -165,13 +176,18 @@ export default function TaxCenterPage() {
                 flexDirection: 'column',
               }}
             >
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
                 <span style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--primary)' }}>April 15</span>
                 <span
                   style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    textAlign: 'center',
+                    lineHeight: 1.25,
                     background: 'var(--primary-light)',
                     color: 'var(--primary)',
-                    padding: '0.25rem 0.65rem',
+                    padding: '0.3rem 0.65rem',
                     borderRadius: 'var(--radius-full)',
                     fontSize: '0.75rem',
                     fontWeight: 700,
@@ -189,7 +205,7 @@ export default function TaxCenterPage() {
                 <strong>Form 1041</strong>), and C-Corps (<strong>Form 1120</strong>). Q1 estimated taxes due.
               </p>
               <small style={{ color: 'var(--text-muted)', fontWeight: 600, marginTop: 'auto' }}>
-                <i className="fa-regular fa-calendar-check text-red"></i> Extension Date: October 15
+                <i className="fa-regular fa-calendar-check text-red" aria-hidden="true"></i> Extension Date: October 15
               </small>
             </div>
 
@@ -206,13 +222,18 @@ export default function TaxCenterPage() {
                 flexDirection: 'column',
               }}
             >
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
                 <span style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--secondary)' }}>September 15</span>
                 <span
                   style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    textAlign: 'center',
+                    lineHeight: 1.25,
                     background: 'var(--bg-alt)',
                     color: 'var(--secondary)',
-                    padding: '0.25rem 0.65rem',
+                    padding: '0.3rem 0.65rem',
                     borderRadius: 'var(--radius-full)',
                     fontSize: '0.75rem',
                     fontWeight: 700,
@@ -230,7 +251,7 @@ export default function TaxCenterPage() {
                 payment for individuals and businesses.
               </p>
               <small style={{ color: 'var(--text-muted)', fontWeight: 600, marginTop: 'auto' }}>
-                <i className="fa-solid fa-flag-checkered text-red"></i> Final Extended Date
+                <i className="fa-solid fa-flag-checkered text-red" aria-hidden="true"></i> Final Extended Date
               </small>
             </div>
 
@@ -247,13 +268,18 @@ export default function TaxCenterPage() {
                 flexDirection: 'column',
               }}
             >
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
                 <span style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--secondary)' }}>October 15</span>
                 <span
                   style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    textAlign: 'center',
+                    lineHeight: 1.25,
                     background: 'var(--bg-alt)',
                     color: 'var(--secondary)',
-                    padding: '0.25rem 0.65rem',
+                    padding: '0.3rem 0.65rem',
                     borderRadius: 'var(--radius-full)',
                     fontSize: '0.75rem',
                     fontWeight: 700,
@@ -271,7 +297,7 @@ export default function TaxCenterPage() {
                 C-Corporation returns (<strong>Form 1120</strong>).
               </p>
               <small style={{ color: 'var(--text-muted)', fontWeight: 600, marginTop: 'auto' }}>
-                <i className="fa-solid fa-flag-checkered text-red"></i> Final Extended Date
+                <i className="fa-solid fa-flag-checkered text-red" aria-hidden="true"></i> Final Extended Date
               </small>
             </div>
           </div>
@@ -279,7 +305,7 @@ export default function TaxCenterPage() {
           {/* IRS Form Reference Directory */}
           <div className="tax-directory-box">
             <h3 style={{ fontSize: '1.8rem', marginBottom: '1.5rem', color: 'var(--secondary)' }}>
-              <i className="fa-solid fa-book-bookmark text-red"></i> Guide to IRS Tax Forms &amp; Returns We Prepare
+              <i className="fa-solid fa-book-bookmark text-red" aria-hidden="true"></i> Guide to IRS Tax Forms &amp; Returns We Prepare
             </h3>
 
             <div className="tax-forms-table-wrap">
@@ -372,7 +398,7 @@ export default function TaxCenterPage() {
               }}
             >
               <div style={{ fontSize: '1.8rem', color: 'var(--primary)', marginBottom: '0.75rem' }}>
-                <i className="fa-solid fa-magnifying-glass-dollar"></i>
+                <i className="fa-solid fa-magnifying-glass-dollar" aria-hidden="true"></i>
               </div>
               <h4 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Where&apos;s My Refund?</h4>
               <p style={{ fontSize: '0.95rem', marginBottom: '1.25rem' }}>
@@ -385,7 +411,7 @@ export default function TaxCenterPage() {
                 className="btn btn-outline-red"
                 style={{ fontSize: '0.9rem', padding: '0.5rem 1rem', marginTop: 'auto' }}
               >
-                Check IRS Refund Status <i className="fa-solid fa-arrow-up-right-from-square"></i>
+                Check IRS Refund Status <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
               </a>
             </div>
 
@@ -402,7 +428,7 @@ export default function TaxCenterPage() {
               }}
             >
               <div style={{ fontSize: '1.8rem', color: 'var(--primary)', marginBottom: '0.75rem' }}>
-                <i className="fa-solid fa-building-columns"></i>
+                <i className="fa-solid fa-building-columns" aria-hidden="true"></i>
               </div>
               <h4 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Texas Comptroller Portal</h4>
               <p style={{ fontSize: '0.95rem', marginBottom: '1.25rem' }}>
@@ -415,7 +441,7 @@ export default function TaxCenterPage() {
                 className="btn btn-outline-red"
                 style={{ fontSize: '0.9rem', padding: '0.5rem 1rem', marginTop: 'auto' }}
               >
-                Texas Comptroller <i className="fa-solid fa-arrow-up-right-from-square"></i>
+                Texas Comptroller <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
               </a>
             </div>
 
@@ -432,7 +458,7 @@ export default function TaxCenterPage() {
               }}
             >
               <div style={{ fontSize: '1.8rem', color: 'var(--primary)', marginBottom: '0.75rem' }}>
-                <i className="fa-solid fa-credit-card"></i>
+                <i className="fa-solid fa-credit-card" aria-hidden="true"></i>
               </div>
               <h4 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>IRS Direct Pay</h4>
               <p style={{ fontSize: '0.95rem', marginBottom: '1.25rem' }}>
@@ -445,7 +471,7 @@ export default function TaxCenterPage() {
                 className="btn btn-outline-red"
                 style={{ fontSize: '0.9rem', padding: '0.5rem 1rem', marginTop: 'auto' }}
               >
-                Make IRS Payment <i className="fa-solid fa-arrow-up-right-from-square"></i>
+                Make IRS Payment <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
               </a>
             </div>
           </div>

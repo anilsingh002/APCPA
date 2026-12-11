@@ -102,6 +102,8 @@ const testimonialsJsonLd = {
       '@id': `${SITE_URL}/testimonials/#webpage`,
       url: `${SITE_URL}/testimonials`,
       name: 'Client Testimonials | Abhishek Patel, CPA, PLLC',
+      description:
+        'Verified 5-star client testimonials for Abhishek Patel, CPA, PLLC from small businesses and individuals in Texas, Oregon, Washington, and nationwide.',
       isPartOf: { '@id': WEBSITE_ID },
       about: { '@id': ORGANIZATION_ID },
       inLanguage: 'en-US',
@@ -176,15 +178,16 @@ export default function TestimonialsPage() {
                       marginBottom: '1.25rem',
                     }}
                   >
-                    <div style={{ display: 'flex', gap: '0.25rem', color: 'var(--gold)', fontSize: '1.05rem' }}>
-                      <i className="fa-solid fa-star"></i>
-                      <i className="fa-solid fa-star"></i>
-                      <i className="fa-solid fa-star"></i>
-                      <i className="fa-solid fa-star"></i>
-                      <i className="fa-solid fa-star"></i>
+                    <div style={{ display: 'flex', gap: '0.25rem', color: 'var(--gold)', fontSize: '1.05rem' }} aria-label="5 out of 5 stars">
+                      <i className="fa-solid fa-star" aria-hidden="true"></i>
+                      <i className="fa-solid fa-star" aria-hidden="true"></i>
+                      <i className="fa-solid fa-star" aria-hidden="true"></i>
+                      <i className="fa-solid fa-star" aria-hidden="true"></i>
+                      <i className="fa-solid fa-star" aria-hidden="true"></i>
                     </div>
                     <i
                       className="fa-solid fa-quote-right"
+                      aria-hidden="true"
                       style={{ fontSize: '1.6rem', color: 'var(--primary-light)', WebkitTextStroke: '1px var(--primary)' }}
                     ></i>
                   </div>
@@ -238,7 +241,7 @@ export default function TestimonialsPage() {
                       justifySelf: 'end',
                     }}
                   >
-                    <i className="fa-solid fa-location-dot text-red"></i> {item.location}
+                    <i className="fa-solid fa-location-dot text-red" aria-hidden="true"></i> {item.location}
                   </span>
                 </div>
               </article>

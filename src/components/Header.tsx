@@ -16,7 +16,7 @@ export default function Header() {
       setScrolled(window.scrollY > 40);
     };
     handleScroll();
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 

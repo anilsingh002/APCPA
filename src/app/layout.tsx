@@ -36,7 +36,9 @@ export const metadata: Metadata = {
     'Certified Public Accountant Tomball',
     'Tax Preparation Houston',
     'Small Business CPA Texas',
-    'QuickBooks Setup Specialist',
+    'QuickBooks Setup',
+    'Accounting Applications Implementation',
+    'Account Reconciliations CPA',
     'IRS Representation CPA',
     'Form 1040 1065 1120S Tax Preparer',
     'Nationwide Virtual CPA',
@@ -150,14 +152,20 @@ const jsonLd = {
         { '@type': 'State', name: 'Washington' },
         { '@type': 'State', name: 'Oregon' },
         { '@type': 'State', name: 'Arizona' },
+        { '@type': 'State', name: 'Louisiana' },
+        { '@type': 'State', name: 'Virginia' },
+        { '@type': 'State', name: 'New York' },
+        { '@type': 'State', name: 'Kansas' },
         { '@type': 'Country', name: 'United States' },
       ],
       knowsAbout: [
         'Federal and Multi-State Tax Preparation',
+        'Proactive Tax Planning for Individuals and Small Businesses',
         'IRS Form 1040, Schedule C, Form 1065, Form 1120-S, Form 1120, Form 1041, Form 706, Form 990, Form 709',
-        'QuickBooks Online and Desktop Implementation',
-        'Small Business Bookkeeping and Financial Write-Up',
-        'Payroll Processing and Tax Filings (Forms 941 and 940)',
+        'Accounting Applications Implementation and QuickBooks Setup',
+        'Accounting Support, Bookkeeping and Financial Statement Analysis',
+        'Payroll Processing and Tax Filings (Forms 941, 940, W-2, 1099)',
+        'Bank and Credit Card Account Reconciliations',
         'IRS Audit Representation and Penalty Abatement',
         'LLC, S-Corporation (Form 2553), and C-Corporation Formation',
       ],
@@ -177,7 +185,7 @@ const jsonLd = {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              name: 'QuickBooks & Systems Implementation',
+              name: 'Accounting Applications Implementation & QuickBooks Setup',
               url: `${SITE_URL}/services#quickbooks`,
             },
           },
@@ -185,7 +193,7 @@ const jsonLd = {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              name: 'Accounting, Bookkeeping & Write-up',
+              name: 'Accounting Support',
               url: `${SITE_URL}/services#bookkeeping`,
             },
           },
@@ -193,8 +201,16 @@ const jsonLd = {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              name: 'Payroll & Account Reconciliations',
+              name: 'Payroll Processing',
               url: `${SITE_URL}/services#payroll`,
+            },
+          },
+          {
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Service',
+              name: 'Account Reconciliations',
+              url: `${SITE_URL}/services#reconciliations`,
             },
           },
           {
@@ -241,7 +257,7 @@ const jsonLd = {
       honorificSuffix: 'CPA, MSAT',
       jobTitle: 'Certified Public Accountant (CPA)',
       description:
-        'Licensed Texas Certified Public Accountant (CPA) with over 12 years of experience in financial accounting, corporate analysis, multi-state tax planning, QuickBooks implementation, and IRS representation.',
+        'Licensed Texas Certified Public Accountant (CPA) with over 12 years of extensive experience in accounting, financial statement analysis, multi-state tax planning, enterprise finance application implementation, QuickBooks setup, and IRS representation.',
       image: `${SITE_URL}/assets/images/abhishek-patel-portrait.jpg`,
       url: `${SITE_URL}/about`,
       worksFor: { '@id': ORGANIZATION_ID },
@@ -264,6 +280,8 @@ const jsonLd = {
       '@id': WEBSITE_ID,
       url: SITE_URL,
       name: SITE_NAME,
+      description:
+        'Abhishek Patel, CPA, PLLC provides tax planning and preparation, QuickBooks setup, accounting support, payroll processing, account reconciliations, and IRS representation nationwide from Tomball, TX.',
       inLanguage: 'en-US',
       publisher: { '@id': ORGANIZATION_ID },
     },
@@ -288,6 +306,7 @@ export default function RootLayout({
           referrerPolicy="no-referrer"
         />
         <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt" />
+        <link rel="alternate" type="text/plain" title="LLMs Full Reference" href="/llms-full.txt" />
         <JsonLd data={jsonLd} />
       </head>
       <body>

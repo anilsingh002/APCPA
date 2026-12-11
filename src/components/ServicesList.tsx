@@ -72,7 +72,7 @@ export default function ServicesList() {
                   fontSize: '1.5rem',
                 }}
               >
-                <i className="fa-solid fa-file-invoice-dollar"></i>
+                <i className="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i>
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
@@ -233,7 +233,7 @@ export default function ServicesList() {
                   fontSize: '1.5rem',
                 }}
               >
-                <i className="fa-solid fa-laptop-code"></i>
+                <i className="fa-solid fa-laptop-code" aria-hidden="true"></i>
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
@@ -265,28 +265,28 @@ export default function ServicesList() {
               }}
             >
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>General Ledger Setup:</strong> Configuring the backbone chart of accounts tailored to your
                   industry.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Process Automation:</strong> Establishing standardized invoicing, payment collection, and
                   expense categorization.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Bank Feeds &amp; Integrations:</strong> Linking merchant processors (Stripe, Square), credit
                   cards, and checking accounts.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Client Troubleshooting &amp; Training:</strong> Empowering you and your team with practical,
                   step-by-step guidance.
@@ -322,7 +322,7 @@ export default function ServicesList() {
                   fontSize: '1.5rem',
                 }}
               >
-                <i className="fa-solid fa-calculator"></i>
+                <i className="fa-solid fa-calculator" aria-hidden="true"></i>
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
@@ -410,7 +410,7 @@ export default function ServicesList() {
                   fontSize: '1.5rem',
                 }}
               >
-                <i className="fa-solid fa-money-check-dollar"></i>
+                <i className="fa-solid fa-money-check-dollar" aria-hidden="true"></i>
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
@@ -441,21 +441,21 @@ export default function ServicesList() {
               }}
             >
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Full Payroll Processing:</strong> Direct deposit, pay stub generation, payroll deductions,
                   and retirement contributions.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Payroll Tax Compliance:</strong> Timely filing of Federal Forms 941, 940, state unemployment,
                   and state withholding.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Year-End W-2 &amp; 1099 Filings:</strong> Preparation and timely filing of employee W-2s and
                   contractor 1099s.
@@ -491,7 +491,7 @@ export default function ServicesList() {
                   fontSize: '1.5rem',
                 }}
               >
-                <i className="fa-solid fa-scale-balanced"></i>
+                <i className="fa-solid fa-scale-balanced" aria-hidden="true"></i>
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
@@ -522,21 +522,21 @@ export default function ServicesList() {
               }}
             >
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Bank &amp; Credit Card Reconciliations:</strong> Monthly matching to spot missed expenses,
                   duplicate charges, or unauthorized activity.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Accounts Payable:</strong> Systematic recording and tracking of vendor invoices and cash flow
                   scheduling.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>General Ledger Verification:</strong> Ongoing balance sheet tie-outs and discrepancy
                   resolution for clean, audit-ready records.
@@ -572,7 +572,7 @@ export default function ServicesList() {
                   fontSize: '1.5rem',
                 }}
               >
-                <i className="fa-solid fa-shield-halved"></i>
+                <i className="fa-solid fa-shield-halved" aria-hidden="true"></i>
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
@@ -658,7 +658,7 @@ export default function ServicesList() {
                   fontSize: '1.5rem',
                 }}
               >
-                <i className="fa-solid fa-chart-line"></i>
+                <i className="fa-solid fa-chart-line" aria-hidden="true"></i>
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
@@ -690,28 +690,28 @@ export default function ServicesList() {
               }}
             >
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Entity Comparison:</strong> Detailed analysis between Sole Proprietorship, Partnership,
                   S-Corporation, and C-Corporation.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>EIN &amp; State Registrations:</strong> Securing Federal Employer Identification Numbers and
                   Texas State tax registrations.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>S-Election Filings:</strong> Timely submission of IRS Form 2553 for qualified LLCs seeking
                   S-Corp tax status.
                 </span>
               </li>
               <li style={{ display: 'flex', gap: '0.75rem' }}>
-                <i className="fa-solid fa-check text-red"></i>{' '}
+                <i className="fa-solid fa-check text-red" aria-hidden="true"></i>{' '}
                 <span>
                   <strong>Accounting Setup:</strong> Implementing QuickBooks and chart of accounts from day one.
                 </span>

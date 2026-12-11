@@ -20,7 +20,10 @@ export const metadata = buildPageMetadata({
     'CPA Tomball TX',
     'Abhishek Patel CPA',
     'Tax Preparation Tomball TX',
-    'QuickBooks Setup Specialist',
+    'QuickBooks Setup',
+    'Accounting Applications Implementation',
+    'Payroll Processing CPA',
+    'Account Reconciliations',
     'Small Business CPA Houston',
     'IRS Representation CPA',
   ],
@@ -34,21 +37,27 @@ const homeJsonLd = {
       '@id': `${SITE_URL}/#webpage`,
       url: SITE_URL,
       name: 'Abhishek Patel, CPA, PLLC | Tax Preparation, Accounting & QuickBooks Services | Tomball, TX',
+      description:
+        'Licensed CPA in Tomball, TX serving clients nationwide with proactive tax planning, business and individual returns, QuickBooks setup, accounting support, payroll processing, account reconciliations, and IRS representation.',
       isPartOf: { '@id': WEBSITE_ID },
       about: { '@id': ORGANIZATION_ID },
       inLanguage: 'en-US',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['.hero-title', '.hero-subtitle', '.geographic-box .section-title'],
+      },
     },
     buildBreadcrumbJsonLd([{ name: 'Home', path: '/' }]),
     buildFaqJsonLd('/', [
       {
         question: 'What tax and accounting services does Abhishek Patel, CPA, PLLC provide?',
         answer:
-          'Abhishek Patel, CPA, PLLC provides federal and multi-state tax preparation and planning (Forms 1040, Schedule C, 1065, 1120-S, 1120, 1041, 706, 990, and 709), QuickBooks Online and Desktop implementation, monthly and quarterly bookkeeping, payroll processing and filings (Forms 941 and 940), IRS audit representation, and LLC/S-Corp/C-Corp business formation.',
+          'Abhishek Patel, CPA, PLLC provides federal and multi-state tax preparation and proactive planning (Forms 1040, Schedule C, 1065, 1120-S, 1120, 1041, 706, 990, and 709), accounting applications implementation and QuickBooks setup, ongoing accounting support, payroll processing (Forms 941, 940, W-2, and 1099), bank and credit card account reconciliations, IRS audit representation, and LLC/S-Corp/C-Corp business formation.',
       },
       {
         question: 'Where is Abhishek Patel, CPA, PLLC located and which areas do you serve?',
         answer:
-          'The firm is located at 13314 Columbia Key Dr, Tomball, TX 77377 (in-person meetings by appointment) and serves Greater Houston communities including Tomball, The Woodlands, Spring, Cypress, Magnolia, Pinehurst, Katy, Waller, and Hockley, as well as clients across Texas, California, Washington, Oregon, Arizona, and all 50 US states virtually.',
+          'The firm is located at 13314 Columbia Key Dr, Tomball, TX 77377 (in-person meetings by appointment) and serves Greater Houston communities including Tomball, The Woodlands, Spring, Cypress, Magnolia, Pinehurst, Katy, Waller, and Hockley, as well as active clients across Texas, California, Washington, Oregon, Arizona, Louisiana, Virginia, New York, Kansas, and all 50 US states virtually.',
       },
       {
         question: 'Can Abhishek Patel, CPA represent clients before the IRS?',
@@ -58,12 +67,12 @@ const homeJsonLd = {
       {
         question: 'What are Abhishek Patel’s CPA credentials and experience?',
         answer:
-          'Abhishek Patel is a licensed Texas CPA with over 12 years of experience in financial accounting, corporate analysis, multi-state tax planning, and QuickBooks implementation. He holds a Master’s in Accounting & Taxation (MSAT) from the University of Hartford and a Bachelor’s in Accounting from Eastern Connecticut State University.',
+          'Abhishek Patel is a licensed Texas CPA with over 12 years of extensive experience in accounting, financial statement analysis, multi-state tax planning, and enterprise finance application implementation. He holds a Master’s in Accounting & Taxation (MSAT) from the University of Hartford and a Bachelor’s in Accounting (minor in Mathematics) from Eastern Connecticut State University.',
       },
       {
         question: 'How do I contact or schedule a consultation with Abhishek Patel, CPA?',
         answer:
-          'You can call or text (860) 984-2150, email apatel@apcpa.us, or schedule a free consultation online via Calendly. Business hours are Monday through Friday 9:00 AM–5:00 PM and Saturday through Sunday 10:00 AM–6:00 PM.',
+          'You can call or text (860) 984-2150, email apatel@apcpa.us, or schedule a free consultation online via Calendly. Business hours (CST) are Monday through Friday 9:00 AM–5:00 PM and Saturday through Sunday 10:00 AM–6:00 PM.',
       },
     ]),
   ],
@@ -96,7 +105,7 @@ export default function HomePage() {
         <div className="container">
           <div className="hero-content">
             <div className="hero-tagline-badge">
-              <i className="fa-solid fa-certificate text-red"></i> Licensed CPA • Serving Client Nationwide from Tomball, TX
+              <i className="fa-solid fa-certificate text-red" aria-hidden="true"></i> Licensed CPA • Serving Client Nationwide from Tomball, TX
             </div>
 
             <h1 className="hero-title">
@@ -113,13 +122,13 @@ export default function HomePage() {
 
             <div className="hero-trust-chips">
               <span className="trust-chip">
-                <i className="fa-solid fa-shield-halved"></i> 12+ Years Accounting Experience
+                <i className="fa-solid fa-shield-halved" aria-hidden="true"></i> 12+ Years Accounting Experience
               </span>
               <span className="trust-chip">
-                <i className="fa-solid fa-graduation-cap"></i> MS in Accounting &amp; Taxation
+                <i className="fa-solid fa-graduation-cap" aria-hidden="true"></i> MS in Accounting &amp; Taxation
               </span>
               <span className="trust-chip">
-                <i className="fa-solid fa-laptop-code"></i> QuickBooks Setup
+                <i className="fa-solid fa-laptop-code" aria-hidden="true"></i> QuickBooks Setup
               </span>
             </div>
           </div>
@@ -142,7 +151,7 @@ export default function HomePage() {
                 className="section-eyebrow"
                 style={{ background: 'rgba(239, 68, 68, 0.2)', color: '#fca5a5' }}
               >
-                <i className="fa-solid fa-globe"></i> Virtual &amp; Local CPA Services
+                <i className="fa-solid fa-globe" aria-hidden="true"></i> Virtual &amp; Local CPA Services
               </span>
               <h2 className="section-title" style={{ color: '#ffffff', marginTop: '0.5rem' }}>
                 Serving Clients All Over The Country From Tomball, TX
@@ -157,7 +166,7 @@ export default function HomePage() {
             {/* Current Active States */}
             <div className="geo-coverage-block">
               <h4 className="geo-subheading">
-                <i className="fa-solid fa-location-crosshairs text-red"></i> Active Client Coverage
+                <i className="fa-solid fa-location-crosshairs text-red" aria-hidden="true"></i> Active Client Coverage
               </h4>
               <div className="geo-states-grid">
                 <div className="state-badge-card">
@@ -201,7 +210,7 @@ export default function HomePage() {
                   style={{ borderColor: 'rgba(239, 68, 68, 0.6)', background: 'rgba(185, 28, 28, 0.25)' }}
                 >
                   <span className="state-code">
-                    <i className="fa-solid fa-plus"></i>
+                    <i className="fa-solid fa-plus" aria-hidden="true"></i>
                   </span>
                   <span className="state-name">All 50 US States</span>
                 </div>
@@ -213,7 +222,7 @@ export default function HomePage() {
               {/* Greater Houston Local Suburbs */}
               <div className="geo-subpanel">
                 <h4 className="geo-panel-title">
-                  <i className="fa-solid fa-map-pin text-red"></i> Greater Houston Communities We Serve
+                  <i className="fa-solid fa-map-pin text-red" aria-hidden="true"></i> Greater Houston Communities We Serve
                 </h4>
                 <p style={{ color: '#94a3b8', fontSize: '0.95rem', marginBottom: '1.15rem' }}>
                   Serving local clients from our Tomball office (in-person meetings by appointment):
@@ -235,7 +244,7 @@ export default function HomePage() {
               {/* Diverse Clientele */}
               <div className="geo-subpanel">
                 <h4 className="geo-panel-title">
-                  <i className="fa-solid fa-briefcase text-red"></i> Diverse Industries &amp; Professions We Advise
+                  <i className="fa-solid fa-briefcase text-red" aria-hidden="true"></i> Diverse Industries &amp; Professions We Advise
                 </h4>
                 <p style={{ color: '#94a3b8', fontSize: '0.95rem', marginBottom: '1.15rem' }}>
                   Whether you are a real estate investor, independent medical practitioner, contractor, or creative
@@ -243,52 +252,52 @@ export default function HomePage() {
                 </p>
                 <div className="clientele-tags">
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Rental Property Landlords
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Rental Property Landlords
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Physicians &amp; Dentists
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Physicians &amp; Dentists
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Architects &amp; Engineers
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Architects &amp; Engineers
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Attorneys &amp; Legal Offices
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Attorneys &amp; Legal Offices
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> General Contractors &amp; Builders
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> General Contractors &amp; Builders
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Remodelers &amp; Carpenters
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Remodelers &amp; Carpenters
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Handymen &amp; Mechanics
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Handymen &amp; Mechanics
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Manufacturers &amp; Fabricators
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Manufacturers &amp; Fabricators
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Insurance Agents
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Insurance Agents
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Financial Advisors
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Financial Advisors
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Hotels &amp; Hospitality
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Hotels &amp; Hospitality
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Retailers &amp; E-Commerce
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Retailers &amp; E-Commerce
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Not-for-Profit Organizations
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Not-for-Profit Organizations
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Consultants &amp; Sales Professionals
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Consultants &amp; Sales Professionals
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Service Members &amp; First Responders
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Service Members &amp; First Responders
                   </span>
                   <span className="clientele-tag">
-                    <i className="fa-solid fa-check text-red"></i> Creative Artists &amp; Retirees
+                    <i className="fa-solid fa-check text-red" aria-hidden="true"></i> Creative Artists &amp; Retirees
                   </span>
                 </div>
               </div>
@@ -315,7 +324,7 @@ export default function HomePage() {
             {/* Service 1: Tax Preparation & Planning */}
             <div className="service-card">
               <div className="service-icon-box">
-                <i className="fa-solid fa-file-invoice-dollar"></i>
+                <i className="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i>
               </div>
               <h3 className="service-title">Tax Preparation &amp; Planning</h3>
               <p className="service-desc">
@@ -324,30 +333,30 @@ export default function HomePage() {
               </p>
               <ul className="service-features-list">
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Individual Returns (IRS Form 1040)
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Individual Returns (IRS Form 1040)
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Partnerships &amp; LLCs (IRS Form 1065)
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Partnerships &amp; LLCs (IRS Form 1065)
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> S-Corporations (IRS Form 1120-S)
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> S-Corporations (IRS Form 1120-S)
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> C-Corporations (IRS Form 1120)
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> C-Corporations (IRS Form 1120)
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Trusts (1041), Estates (706) &amp; Gifts (709)
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Trusts (1041), Estates (706) &amp; Gifts (709)
                 </li>
               </ul>
               <Link href="/services#tax-preparation" className="service-link">
-                Explore Tax Services <i className="fa-solid fa-chevron-right"></i>
+                Explore Tax Services <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
               </Link>
             </div>
 
             {/* Service 2: QuickBooks & Other Accounting Systems Implementation */}
             <div className="service-card">
               <div className="service-icon-box">
-                <i className="fa-solid fa-laptop-code"></i>
+                <i className="fa-solid fa-laptop-code" aria-hidden="true"></i>
               </div>
               <h3 className="service-title">QuickBooks &amp; Other Accounting Systems Implementation</h3>
               <p className="service-desc">
@@ -356,30 +365,30 @@ export default function HomePage() {
               </p>
               <ul className="service-features-list">
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> QuickBooks Online &amp; Desktop Setup
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> QuickBooks Online &amp; Desktop Setup
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> General Ledger &amp; Chart of Accounts
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> General Ledger &amp; Chart of Accounts
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Workflow Automation &amp; Invoicing
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Workflow Automation &amp; Invoicing
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Financial App &amp; Bank Integrations
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Financial App &amp; Bank Integrations
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> 1-on-1 Client Training &amp; Ongoing Help
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> 1-on-1 Client Training &amp; Ongoing Help
                 </li>
               </ul>
               <Link href="/services#quickbooks" className="service-link">
-                Learn About QuickBooks <i className="fa-solid fa-chevron-right"></i>
+                Learn About QuickBooks <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
               </Link>
             </div>
 
             {/* Service 3: Accounting Support */}
             <div className="service-card">
               <div className="service-icon-box">
-                <i className="fa-solid fa-calculator"></i>
+                <i className="fa-solid fa-calculator" aria-hidden="true"></i>
               </div>
               <h3 className="service-title">Accounting Support</h3>
               <p className="service-desc">
@@ -388,30 +397,30 @@ export default function HomePage() {
               </p>
               <ul className="service-features-list">
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Monthly &amp; Quarterly Bookkeeping
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Monthly &amp; Quarterly Bookkeeping
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Financial Statements (P&amp;L, Balance Sheet)
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Financial Statements (P&amp;L, Balance Sheet)
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Cash Flow Analysis &amp; Budgeting
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Cash Flow Analysis &amp; Budgeting
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> General Ledger Maintenance
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> General Ledger Maintenance
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Year-End Tax-Ready Books
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Year-End Tax-Ready Books
                 </li>
               </ul>
               <Link href="/services#bookkeeping" className="service-link">
-                Explore Bookkeeping <i className="fa-solid fa-chevron-right"></i>
+                Explore Bookkeeping <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
               </Link>
             </div>
 
             {/* Service 4: Payroll Processing */}
             <div className="service-card">
               <div className="service-icon-box">
-                <i className="fa-solid fa-money-check-dollar"></i>
+                <i className="fa-solid fa-money-check-dollar" aria-hidden="true"></i>
               </div>
               <h3 className="service-title">Payroll Processing</h3>
               <p className="service-desc">
@@ -420,30 +429,30 @@ export default function HomePage() {
               </p>
               <ul className="service-features-list">
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> On-Time Payroll Processing &amp; Direct Deposit
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> On-Time Payroll Processing &amp; Direct Deposit
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Pay Stubs &amp; Payroll Deductions Management
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Pay Stubs &amp; Payroll Deductions Management
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Payroll Tax Filings (941, 940, State)
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Payroll Tax Filings (941, 940, State)
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Federal &amp; State Unemployment Compliance
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Federal &amp; State Unemployment Compliance
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> 1099 &amp; W-2 Year-End Filings
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> 1099 &amp; W-2 Year-End Filings
                 </li>
               </ul>
               <Link href="/services#payroll" className="service-link">
-                Explore Payroll Support <i className="fa-solid fa-chevron-right"></i>
+                Explore Payroll Support <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
               </Link>
             </div>
 
             {/* Service 5: Account Reconciliations */}
             <div className="service-card">
               <div className="service-icon-box">
-                <i className="fa-solid fa-scale-balanced"></i>
+                <i className="fa-solid fa-scale-balanced" aria-hidden="true"></i>
               </div>
               <h3 className="service-title">Account Reconciliations</h3>
               <p className="service-desc">
@@ -452,30 +461,30 @@ export default function HomePage() {
               </p>
               <ul className="service-features-list">
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Bank &amp; Credit Card Reconciliations
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Bank &amp; Credit Card Reconciliations
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> General Ledger Transaction Matching
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> General Ledger Transaction Matching
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Duplicate Charge &amp; Discrepancy Detection
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Duplicate Charge &amp; Discrepancy Detection
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Accounts Payable &amp; Vendor Management
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Accounts Payable &amp; Vendor Management
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Audit-Ready Monthly Reconciliation Reports
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Audit-Ready Monthly Reconciliation Reports
                 </li>
               </ul>
               <Link href="/services#reconciliations" className="service-link">
-                Explore Reconciliations <i className="fa-solid fa-chevron-right"></i>
+                Explore Reconciliations <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
               </Link>
             </div>
 
             {/* Service 5: IRS Representation & Problem Resolution */}
             <div className="service-card">
               <div className="service-icon-box">
-                <i className="fa-solid fa-shield-halved"></i>
+                <i className="fa-solid fa-shield-halved" aria-hidden="true"></i>
               </div>
               <h3 className="service-title">IRS Representation &amp; Tax Relief</h3>
               <p className="service-desc">
@@ -484,30 +493,30 @@ export default function HomePage() {
               </p>
               <ul className="service-features-list">
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> IRS Audit Representation &amp; Defense
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> IRS Audit Representation &amp; Defense
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Penalty Abatement Requests
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Penalty Abatement Requests
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Unfiled Prior Year Returns
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Unfiled Prior Year Returns
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> IRS Notice &amp; Letter Resolution
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> IRS Notice &amp; Letter Resolution
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Installment Agreements &amp; Settlements
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Installment Agreements &amp; Settlements
                 </li>
               </ul>
               <Link href="/services#irs-representation" className="service-link">
-                Explore IRS Relief <i className="fa-solid fa-chevron-right"></i>
+                Explore IRS Relief <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
               </Link>
             </div>
 
             {/* Service 6: Business Formations & Strategic Advisory */}
             <div className="service-card">
               <div className="service-icon-box">
-                <i className="fa-solid fa-chart-line"></i>
+                <i className="fa-solid fa-chart-line" aria-hidden="true"></i>
               </div>
               <h3 className="service-title">Business Formations &amp; Advisory</h3>
               <p className="service-desc">
@@ -516,23 +525,23 @@ export default function HomePage() {
               </p>
               <ul className="service-features-list">
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> LLC, S-Corp &amp; C-Corp Formation
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> LLC, S-Corp &amp; C-Corp Formation
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Federal EIN &amp; State Tax ID Registration
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Federal EIN &amp; State Tax ID Registration
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Entity Classification Election (Form 2553)
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Entity Classification Election (Form 2553)
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Financial Systems Architecture
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Financial Systems Architecture
                 </li>
                 <li>
-                  <i className="fa-solid fa-check-circle"></i> Strategic Growth Advisory
+                  <i className="fa-solid fa-check-circle" aria-hidden="true"></i> Strategic Growth Advisory
                 </li>
               </ul>
               <Link href="/services#business-formations" className="service-link">
-                Explore Business Setup <i className="fa-solid fa-chevron-right"></i>
+                Explore Business Setup <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
               </Link>
             </div>
           </div>
@@ -564,7 +573,7 @@ export default function HomePage() {
               }}
             >
               <div style={{ fontSize: '2rem', color: 'var(--primary)', marginBottom: '1rem' }}>
-                <i className="fa-solid fa-user-tie"></i>
+                <i className="fa-solid fa-user-tie" aria-hidden="true"></i>
               </div>
               <h3 style={{ fontSize: '1.3rem', marginBottom: '0.5rem' }}>Direct Access to Your CPA</h3>
               <p style={{ fontSize: '1rem' }}>
@@ -583,7 +592,7 @@ export default function HomePage() {
               }}
             >
               <div style={{ fontSize: '2rem', color: 'var(--primary)', marginBottom: '1rem' }}>
-                <i className="fa-solid fa-chart-pie"></i>
+                <i className="fa-solid fa-chart-pie" aria-hidden="true"></i>
               </div>
               <h3 style={{ fontSize: '1.3rem', marginBottom: '0.5rem' }}>Proactive Tax Planning</h3>
               <p style={{ fontSize: '1rem' }}>
@@ -602,7 +611,7 @@ export default function HomePage() {
               }}
             >
               <div style={{ fontSize: '2rem', color: 'var(--primary)', marginBottom: '1rem' }}>
-                <i className="fa-solid fa-shield-virus"></i>
+                <i className="fa-solid fa-shield-virus" aria-hidden="true"></i>
               </div>
               <h3 style={{ fontSize: '1.3rem', marginBottom: '0.5rem' }}>IRS Representation Rights</h3>
               <p style={{ fontSize: '1rem' }}>
@@ -621,7 +630,7 @@ export default function HomePage() {
               }}
             >
               <div style={{ fontSize: '2rem', color: 'var(--primary)', marginBottom: '1rem' }}>
-                <i className="fa-solid fa-mobile-screen-button"></i>
+                <i className="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
               </div>
               <h3 style={{ fontSize: '1.3rem', marginBottom: '0.5rem' }}>Call or Text Accessibility</h3>
               <p style={{ fontSize: '1rem' }}>

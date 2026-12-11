@@ -12,6 +12,7 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: [
           'Googlebot',
           'Bingbot',
+          'Applebot',
           'OAI-SearchBot',
           'GPTBot',
           'ChatGPT-User',
@@ -20,6 +21,8 @@ export default function robots(): MetadataRoute.Robots {
           'anthropic-ai',
           'Google-Extended',
           'Applebot-Extended',
+          'Meta-ExternalAgent',
+          'DuckAssistBot',
         ],
         allow: '/',
       },

@@ -73,7 +73,7 @@ export default function TaxCountdown() {
         <div className="deadline-content">
           <div className="deadline-info">
             <span className="deadline-badge">
-              <i className="fa-regular fa-clock"></i> Tax Alert
+              <i className="fa-regular fa-clock" aria-hidden="true"></i> Tax Alert
             </span>
             <div className="deadline-title" id="cd-label">
               {labelPrefix} <strong>{targetName}</strong>
@@ -102,7 +102,7 @@ export default function TaxCountdown() {
               href="/tax-center"
               className="btn btn-outline-white deadline-view-btn"
             >
-              View Deadlines <i className="fa-solid fa-arrow-right"></i>
+              View Deadlines <i className="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </Link>
           </div>
         </div>

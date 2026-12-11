@@ -1,6 +1,7 @@
 import JsonLd from '@/components/JsonLd';
 import {
   buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
   buildPageMetadata,
   ORGANIZATION_ID,
   PERSON_ID,
@@ -41,14 +42,29 @@ const aboutJsonLd = {
       '@id': `${SITE_URL}/about/#webpage`,
       url: `${SITE_URL}/about`,
       name: 'About Abhishek Patel, CPA | Abhishek Patel, CPA, PLLC',
+      description:
+        'Background, CPA credentials, MSAT education, and practice principles of Abhishek Patel, CPA — serving Tomball, Greater Houston, and clients nationwide.',
       isPartOf: { '@id': WEBSITE_ID },
       mainEntity: { '@id': PERSON_ID },
       about: { '@id': ORGANIZATION_ID },
+      primaryImageOfPage: `${SITE_URL}/assets/images/abhishek-patel-portrait.jpg`,
       inLanguage: 'en-US',
     },
     buildBreadcrumbJsonLd([
       { name: 'Home', path: '/' },
       { name: 'About Me', path: '/about' },
+    ]),
+    buildFaqJsonLd('/about', [
+      {
+        question: 'What are Abhishek Patel’s accounting credentials and education?',
+        answer:
+          'Abhishek Patel is a Certified Public Accountant (CPA) licensed in the State of Texas with over 12 years of extensive experience in accounting, financial statement analysis, multi-state tax planning, and enterprise finance application implementation. He holds a Master’s degree in Accounting & Taxation (MSAT) from the University of Hartford and a Bachelor’s degree in Accounting (minor in Mathematics) from Eastern Connecticut State University.',
+      },
+      {
+        question: 'Where does Abhishek Patel, CPA serve clients?',
+        answer:
+          'Based in Tomball, TX (Greater Houston), Abhishek Patel serves local clients in Tomball, The Woodlands, Spring, Cypress, Magnolia, and Katy, and virtually advises individuals and businesses across Texas, California, Washington, Oregon, Arizona, Louisiana, Virginia, New York, Kansas, and nationwide.',
+      },
     ]),
   ],
 };
@@ -175,7 +191,7 @@ export default function AboutPage() {
                     }}
                   >
                     <div style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>
-                      <i className="fa-solid fa-handshake"></i>
+                      <i className="fa-solid fa-handshake" aria-hidden="true"></i>
                     </div>
                     <div>
                       <h4 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.25rem' }}>
@@ -200,7 +216,7 @@ export default function AboutPage() {
                     }}
                   >
                     <div style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>
-                      <i className="fa-solid fa-bullseye"></i>
+                      <i className="fa-solid fa-bullseye" aria-hidden="true"></i>
                     </div>
                     <div>
                       <h4 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.25rem' }}>
@@ -225,7 +241,7 @@ export default function AboutPage() {
                     }}
                   >
                     <div style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>
-                      <i className="fa-solid fa-user-check"></i>
+                      <i className="fa-solid fa-user-check" aria-hidden="true"></i>
                     </div>
                     <div>
                       <h4 style={{ fontSize: '1.15rem', color: 'var(--secondary)', marginBottom: '0.25rem' }}>

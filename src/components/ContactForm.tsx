@@ -71,7 +71,7 @@ export default function ContactForm({ variant = 'home' }: ContactFormProps) {
           fontWeight: 600,
         }}
       >
-        <i className="fa-solid fa-circle-check"></i>{' '}
+        <i className="fa-solid fa-circle-check" aria-hidden="true"></i>{' '}
         {isHome
           ? 'Thank you! Your message has been sent successfully. We will get back to you shortly.'
           : 'Thank you! Your message has been received. Abhishek Patel will contact you shortly.'}
@@ -181,7 +181,7 @@ export default function ContactForm({ variant = 'home' }: ContactFormProps) {
             'Sending Message...'
           ) : (
             <>
-              <i className="fa-solid fa-paper-plane"></i>{' '}
+              <i className="fa-solid fa-paper-plane" aria-hidden="true"></i>{' '}
               {isHome ? 'Send Message Directly to CPA' : 'Submit Inquiry'}
             </>
           )}
