@@ -5,7 +5,7 @@ import { useState } from 'react';
 const FILTERS = [
   { id: 'all', label: 'All Services' },
   { id: 'tax', label: 'Tax Preparation & Planning' },
-  { id: 'quickbooks', label: 'QuickBooks Implementation' },
+  { id: 'quickbooks', label: 'Accounting Applications & QuickBooks' },
   { id: 'bookkeeping', label: 'Accounting/Bookkeeping' },
   { id: 'payroll', label: 'Payroll Processing' },
   { id: 'reconciliations', label: 'Account Reconciliations' },
