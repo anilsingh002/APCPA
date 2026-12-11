@@ -139,15 +139,15 @@ export default function AboutPage() {
 
               <p style={{ marginBottom: '1.25rem' }}>
                 I am a <strong>Certified Public Accountant (CPA)</strong> licensed in the State of Texas with{' '}
-                <strong>over 12 years of extensive experience</strong> in accounting, Financial statement analysis,
+                <strong>over 12 years of extensive experience</strong> in accounting, financial statement analysis,
                 multi-state tax planning, and enterprise finance application implementation.
               </p>
 
               <p style={{ marginBottom: '1.25rem' }}>
                 My academic foundation began at <strong>Eastern Connecticut State University</strong>, where I earned my
-                Bachelor’s degree in Accounting with a minor in Mathematics. I further advanced my technical tax knowledge
-                by obtaining a Master’s degree in Accounting &amp; Taxation (MSAT) from the prestigious{' '}
-                <strong>University of Hartford</strong>.
+                Bachelor’s degree in Accounting with a minor in Mathematics. I further advanced my technical tax &amp;
+                accounting knowledge by obtaining a Master’s degree in Accounting &amp; Taxation (MSAT) from the
+                prestigious <strong>University of Hartford</strong>.
               </p>
 
               <p style={{ marginBottom: '1.5rem' }}>
