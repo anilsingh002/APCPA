@@ -66,7 +66,7 @@ const servicesJsonLd = {
           position: 2,
           item: {
             '@type': 'Service',
-            name: 'Miscellaneous Accounting Applications/Systems Implementation & QuickBooks Setup',
+            name: 'Accounting Applications Implementation & QuickBooks Setup',
             description:
               'QuickBooks Online and Desktop setup, general ledger and chart of accounts configuration, workflow automation, bank integrations, and client training.',
             provider: { '@id': ORGANIZATION_ID },

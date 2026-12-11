@@ -237,7 +237,7 @@ export default function ServicesList() {
               </div>
               <div>
                 <h2 style={{ fontSize: '2rem', color: 'var(--secondary)', margin: 0 }}>
-                  Miscellaneous Accounting Applications/Systems Implementation &amp; QuickBooks Setup
+                  Accounting Applications Implementation &amp; QuickBooks Setup
                 </h2>
                 <span
                   style={{
@@ -248,7 +248,7 @@ export default function ServicesList() {
                     letterSpacing: '0.05em',
                   }}
                 >
-                  Streamlined Systems &amp; Workflow Setup
+                  Streamlined System &amp; Workflow
                 </span>
               </div>
             </div>
